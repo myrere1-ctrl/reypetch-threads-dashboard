@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-11-28T13:15:01.765Z",
+  "updated_at": "2026-11-28T21:02:53.847Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=et1XsgZm89gQ7kNvwH8QLQ0&_nc_oc=Adoa05sH-C3zsUVfLV9HHORdTq4_e4RcVxtp_MC_BK86Guh2ZsMQs-yf9_q_9cREynM&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=M_EvZ7XOZHSjvpMdgefgsA&_nc_tpa=Q5bMBQLnHHSFQtoQGETzjABa9lC7W5BqQb5AbDzrQOov7IRTomcOB3TlGLjzIh5xhKJYOthTF0Yie5N6XA&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVBYaHLBQ0tsRBQcYSnW8F2-q3_ua-Kog4C23sbXzulFA&oe=6B10AE1E"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=et1XsgZm89gQ7kNvwGJzjgF&_nc_oc=AdpUdvpuX_NJo_OlORAmlUyYxUudgnL4lEbRVf49eRXLE34GzId0-cmJKDK4Q7Sy2YY&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=94Qrlw8YnKP9jP0cSbKF4Q&_nc_tpa=Q5bMBQI5Jjin6p7vN8BUmDyAC2Ge8XXm1e9auZQ0jsYOP63Kce59kpurhfQvIfD8jzzriVo74hO2GaNPPg&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWorpBtTrZ6QhYuQ7f020yGCBIcpxwIrMLkqg5YmtPg3g&oe=6B111E9E"
   },
   "summary": {
     "followers_count": 1401,
-    "views": 35,
+    "views": 72,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 26,
-    "engagement_rate": 74.29,
+    "engagement_rate": 36.11,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -98,6 +98,21 @@
     }
   ],
   "recent_posts": [
+    {
+      "id": "18040499438900193",
+      "text": "Hervey Bay isn't just a Fraser Island pit stop and I will fight anyone about it. Walk the Esplanade at sunrise with a co",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgTK4PeDLip",
+      "timestamp": "2026-11-28T20:59:56+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "17945847447098753",
       "text": "7pm on a Tuesday and Burleigh Heads is doing that thing where the light goes completely golden for like 11 minutes.\nStop",
@@ -232,21 +247,6 @@
         "shares": 0
       },
       "engagement": 2
-    },
-    {
-      "id": "17994812891862119",
-      "text": "Osaka had me eating michelin-starred kappo omakase one night and takoyaki off a paper tray on Dotonbori the next.\nBoth t",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgL-6-_m0tA",
-      "timestamp": "2026-11-26T02:01:18+0000",
-      "metrics": {
-        "views": 14,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
     }
   ]
 }
