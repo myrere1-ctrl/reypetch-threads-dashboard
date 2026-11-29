@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-11-29T10:40:48.746Z",
+  "updated_at": "2026-11-29T19:25:55.485Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=8Hoiv5rvo-8Q7kNvwEC0m-h&_nc_oc=AdrwmcGXQBpVtJnMyztfgVfz8M6MG9fpf1ncVN3VXl7XlMsOGoHlV2mVtx4TLxYO-to&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=zPrhqmO0dDwsAfDQK6b3og&_nc_tpa=Q5bMBQJV4nUTbuJpJEeTsajYx4mhssWlbmzEMgsABa2kqi0y9eTQRZLRX2ogPfMBZ0WHZ8C6tURfMGgPhQ&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWnF9QLJiIqDEOyY1MSbDhfiq7e5KYKSkqn4KCeRFAuuw&oe=6B11C29D"
+    "picture": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=8Hoiv5rvo-8Q7kNvwEiUWfb&_nc_oc=AdotUfIn7VPy6TnWWfcLujac5fg6hGt6Z2unD-eWj_cKRaGIhEEyxHMgCzyHOrfr5Uk&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=mjj29GW3iztCIzdVedJxXA&_nc_tpa=Q5bMBQLsULNnGV1vN8-Ll8QY4D-U-CGpVCJ8gBemH6BED9evT4DxLgiRCJEqg74qoPk321dD-f0n8hHAOg&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQUl0e7wrkuZC8TGUzmxafjwyYTGjPOcQ1lM7e2ZgxXmpA&oe=6B12331D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 4,
+    "views": 8,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 11,
-    "engagement_rate": 275,
+    "engagement_rate": 137.5,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -56,7 +56,7 @@
       "permalink": "https://www.threads.com/@momalexas/post/DgSvczHk5Lh",
       "timestamp": "2026-11-28T17:00:16+0000",
       "metrics": {
-        "views": 14,
+        "views": 16,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -98,6 +98,36 @@
   ],
   "recent_posts": [
     {
+      "id": "18092088377294375",
+      "text": "One crayon, one sibling, one piece of paper.\nTake turns drawing a clue — the other has to guess the word it starts with.",
+      "permalink": "https://www.threads.com/@momalexas/post/DgVUTzzHIfF",
+      "timestamp": "2026-11-29T17:01:23+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17943615963399797",
+      "text": "Write a word on a slip of paper. Hide it somewhere in the house — under a cup, behind a pillow, tucked in a shoe.\nThey f",
+      "permalink": "https://www.threads.com/@momalexas/post/DgU_tlRILJA",
+      "timestamp": "2026-11-29T14:01:25+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "17892503673477377",
       "text": "Looking for an ocean coloring page that isn't too busy?\n\nThis big sea turtle has a shell full of simple shapes to fill w",
       "permalink": "https://www.threads.com/@momalexas/post/DgT0F28kVHp",
@@ -118,7 +148,7 @@
       "permalink": "https://www.threads.com/@momalexas/post/DgTfjAEAJ0k",
       "timestamp": "2026-11-29T00:00:32+0000",
       "metrics": {
-        "views": 14,
+        "views": 15,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -193,7 +223,7 @@
       "permalink": "https://www.threads.com/@momalexas/post/DgSvczHk5Lh",
       "timestamp": "2026-11-28T17:00:16+0000",
       "metrics": {
-        "views": 14,
+        "views": 16,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -216,36 +246,6 @@
         "shares": 0
       },
       "engagement": 0
-    },
-    {
-      "id": "17969884797203320",
-      "text": "Coloring time 🧑‍🧑‍🧒‍🧒🤗",
-      "permalink": "https://www.threads.com/@momalexas/post/DgST_CvCa9w",
-      "timestamp": "2026-11-28T13:00:16+0000",
-      "metrics": {
-        "views": 26,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17924692704449772",
-      "text": "4 toothbrushes are hiding. Can you find them? 🪥\n\nA little hidden-objects game for kids who need a nudge to love tooth b",
-      "permalink": "https://www.threads.com/@momalexas/post/DgSGQ1EiA4n",
-      "timestamp": "2026-11-28T11:00:22+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
     }
   ]
 }
