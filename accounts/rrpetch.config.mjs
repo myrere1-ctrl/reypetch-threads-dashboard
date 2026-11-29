@@ -48,6 +48,7 @@ export const config = {
     'Sebutkan produk (Safar AI / Tomodachi AI / ViaAI) di tempat natural',
     'Emoji SPARING (max 1-2 per post)',
     'CTA arahkan ke "link di bio" — JANGAN tulis URL (reypetch-ai.com, safarai.reypetch-ai.com, dll) di dalam post. Reach turun kalau ada link. Link biar ditambah manual di DM/message.',
+    'VARIASIKAN gaya buka & struktur tiap post — jangan selalu mulai dari pain point generik. Kadang buka dengan data/angka, kadang pertanyaan langsung, kadang pernyataan tegas.',
   ],
 
   antiPatterns: [

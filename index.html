@@ -250,7 +250,7 @@
 
         <div class="fg">
           <label class="flabel">Angle post</label>
-          <select class="fcontrol" id="contentType">
+          <select class="fcontrol" id="contentType" onchange="toggleCustomAngle()">
             <option value="unpopular_opinion">Unpopular opinion</option>
             <option value="myth_busting">Myth-busting</option>
             <option value="personal_reveal">Personal reveal (Dulu mikir X, ternyata Y)</option>
@@ -260,6 +260,15 @@
             <option value="real_time_reactive">Real-time reactive (jam X di Y...)</option>
             <option value="subtle_mention_tips">+ Subtle mention (sebut app di ujung)</option>
           </select>
+        </div>
+
+        <div class="fg" id="customAngleGroup" style="display:none">
+          <label class="flabel">Angle custom (bebas)</label>
+          <textarea class="fcontrol" id="customAngleText" placeholder="Tulis instruksi angle/topik sendiri buat post ini..."></textarea>
+          <label style="display:flex;align-items:center;gap:6px;margin-top:6px;font-size:12px;color:var(--muted);cursor:pointer">
+            <input type="checkbox" id="customAngleSubtle" style="margin:0" />
+            Boleh sebut produk/app (subtle mention)
+          </label>
         </div>
 
         <div class="fg">
@@ -450,6 +459,12 @@ insight yang bikin mikir.</div>
     el.classList.add('active');
   }
 
+  function toggleCustomAngle() {
+    const sel = document.getElementById('contentType');
+    const grp = document.getElementById('customAngleGroup');
+    if (sel && grp) grp.style.display = sel.value === '__custom__' ? '' : 'none';
+  }
+
   function showToast(msg) {
     const t = document.getElementById('toast');
     t.textContent = msg;
@@ -475,7 +490,19 @@ insight yang bikin mikir.</div>
     const theme = ACCOUNT_THEME[currentAccount] || ACCOUNT_THEME.iams;
     const isEN = theme.language === 'en';
     const type = document.getElementById('contentType').value;
-    const angle = theme.angles.find(a => a.value === type) || theme.angles[0];
+    let angle;
+    if (type === '__custom__') {
+      const customText = document.getElementById('customAngleText').value.trim();
+      if (!customText) {
+        showToast('⚠️ Isi dulu angle custom-nya!');
+        document.getElementById('customAngleText').focus();
+        return;
+      }
+      const customSubtle = document.getElementById('customAngleSubtle').checked;
+      angle = { name: 'custom', mention: customSubtle ? 'subtle' : 'none', instr: customText };
+    } else {
+      angle = theme.angles.find(a => a.value === type) || theme.angles[0];
+    }
     const negara = document.getElementById('negara').value || (isEN ? 'general' : 'umum');
     const catatan = document.getElementById('catatan').value;
     const toneRaw = document.querySelector('.tone-btn.active').textContent;
@@ -1100,7 +1127,7 @@ BALAS HANYA JSON VALID berisi ${count} post. Gunakan pipe | untuk jeda baris dal
         { value:'myth_travel', label:'Myth travel/Umroh', mention:'subtle', instr:'Debunk myth traveling/Umroh + reframe.' },
         { value:'stat_awareness', label:'Stat / awareness', mention:'subtle', instr:'Angka mengejutkan / industry insight.' },
       ],
-      formatRules: '- 3-5 baris pendek\n- Bahasa formal-friendly, ga terlalu casual\n- Sebut produk (Safar AI/Tomodachi AI/ViaAI) di tempat natural\n- Emoji SPARING (max 1-2)\n- CTA "cek link di bio" — JANGAN tulis URL (reach turun)\n- Total karakter MAX 450',
+      formatRules: '- 3-5 baris pendek\n- Bahasa formal-friendly, ga terlalu casual\n- Sebut produk (Safar AI/Tomodachi AI/ViaAI) di tempat natural\n- Emoji SPARING (max 1-2)\n- CTA "cek link di bio" — JANGAN tulis URL (reach turun)\n- Total karakter MAX 450\n- VARIASIKAN gaya buka & struktur tiap post — jangan selalu mulai dari pain point generik. Kadang buka dengan data/angka, kadang pertanyaan langsung, kadang pernyataan tegas.',
       avoid: 'terlalu casual kayak akun personal, emoji spam, hard-sell agresif ("beli sekarang!"), klaim berlebihan tanpa proof, NEMPELIN URL/link di post (cukup "cek link di bio").',
       examples: '"70% pertanyaan jamaah Umroh sebenarnya bisa dijawab tanpa staff angkat telepon. Soal niat ihram, jadwal, manasik — bisa auto lewat AI companion. cek link di bio ya"',
       subtleMode: 'Sebut produk (Safar/Tomodachi/ViaAI) natural + tutup "cek link di bio". JANGAN tulis URL.',
@@ -1127,7 +1154,7 @@ BALAS HANYA JSON VALID berisi ${count} post. Gunakan pipe | untuk jeda baris dal
         { value:'list_amalan', label:'List amalan (bernomor, hook)', mention:'none', instr:'LIST bernomor pendek (3-4 poin) + judul HOOK curiosity (mis. "3 amalan yang bikin hati lebih tenang, yang ke-2 sering dilupain"). Tiap poin 1 baris: nama amalan/surah + kesan personal singkat. WAJIB: tanpa teks Arab, tanpa nomor ayat, tanpa "HR.", tanpa janji materi.' },
         { value:'subtle_safar_umroh', label:'+ Subtle Safar AI (Umroh only)', mention:'subtle', instr:'Cerita persiapan Umroh / rindu Tanah Suci (2-3 baris) — ABAIKAN topik lain kalau bukan Umroh. Lalu 1 baris sebut Safar AI sebagai app yang nemenin ibadah DI TANAH SUCI (panduan ritual/kiblat/jadwal shalat). "ada di bio" boleh.' },
       ],
-      formatRules: '- BARIS PERTAMA = HOOK bikin berhenti scroll (pertanyaan relatable/pernyataan berani/curiosity gap), jangan buka datar\n- 2-4 baris pendek, personal (curhat ke temen, BUKAN ceramah)\n- "insyaAllah/alhamdulillah/aamiin" natural, jangan tiap kalimat\n- Emoji SPARING di ujung (🤍✨🙏) max 1-2\n- Sebut surah/doa CUKUP NAMA POPULERNYA + framing pengalaman\n- Total karakter MAX 450',
+      formatRules: '- BARIS PERTAMA = HOOK bikin berhenti scroll (pertanyaan relatable/pernyataan berani/curiosity gap), jangan buka datar\n- 2-4 baris pendek, personal (curhat ke temen, BUKAN ceramah)\n- "insyaAllah/alhamdulillah/aamiin" natural, jangan tiap kalimat\n- Emoji SPARING di ujung (🤍✨🙏) max 1-2\n- Sebut surah/doa CUKUP NAMA POPULERNYA + framing pengalaman\n- Total karakter MAX 450\n- VARIASIKAN gaya hook & struktur tiap post — jangan default ke pola yang sama terus (mis. selalu "dulu aku mikir X ternyata Y"). Coba juga pertanyaan langsung, pernyataan berani, atau momen spesifik.',
       avoid: 'CERAMAH/menggurui, MENGHAKIMI orang, klaim fakta absolut, corporate/hard-sell.',
       safety: '- JANGAN nulis teks ayat/doa huruf Arab. JANGAN kutip terjemahan ayat kata-per-kata.\n- JANGAN kutip hadits dengan atribusi (HR. Bukhari/Muslim/dst) — cukup pesan umumnya.\n- JANGAN kasih nomor ayat/surat spesifik (rawan salah).\n- JANGAN janji hasil pasti/materi ("dijamin kaya","pasti terkabul","anti miskin"). Framing ketenangan/harapan + insyaAllah.\n- SAFAR AI itu companion IBADAH DI TANAH SUCI (Umroh/Hajj) — BUKAN app baca Quran/murottal/baca surat harian di rumah. Cuma sebut pas konteks Umroh/Tanah Suci.',
       examples: '"Nenek aku selalu bilang, jangan tinggalin Al-Waqiah tiap malam. Dulu aku iya-iya aja. Sekarang tiap habis Maghrib aku baca — bukan karena takut kekurangan, tapi hati jadi lebih tenang. InsyaAllah cukup itu 🤍"\n"Unpopular opinion: makin sibuk ngejar dunia, aku malah makin gampang cemas. Baru berasa penuh lagi pas mulai jaga sholat 5 waktu beneran."',
@@ -1212,9 +1239,13 @@ BALAS HANYA JSON VALID berisi ${count} post. Gunakan pipe | untuk jeda baris dal
     const meta = ACCOUNT_META[acc] || ACCOUNT_META.iams;
     renderSchedCard(slots);
 
-    // Angle dropdown → sesuai akun
+    // Angle dropdown → sesuai akun, + 1 opsi custom/bebas di paling bawah (sama buat semua akun)
     const sel = document.getElementById('contentType');
-    if (sel) sel.innerHTML = theme.angles.map(a => `<option value="${a.value}">${a.label}</option>`).join('');
+    if (sel) {
+      sel.innerHTML = theme.angles.map(a => `<option value="${a.value}">${a.label}</option>`).join('')
+        + '<option value="__custom__">+ Custom (ketik sendiri)</option>';
+    }
+    toggleCustomAngle();
 
     // Produk/destinasi — dropdown kalau akun punya daftar produk tetap (theme.productOptions,
     // mis. momalexas/thelittlechicco), free-text kalau destinasi bebas (iams/iamehijrah).

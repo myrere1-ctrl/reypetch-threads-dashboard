@@ -106,6 +106,7 @@ export const config = {
     'JANGAN kutip hadits dengan atribusi sumber (HR. Bukhari/Muslim/Ahmad/dst) — cukup pesan/nilai umumnya tanpa ngaku sumber spesifik.',
     'JANGAN kasih nomor ayat/surat spesifik (misal "ayat 58") — rawan salah.',
     'JANGAN janji hasil pasti atau materi ("dijamin kaya", "pasti terkabul", "anti miskin"). Framing sebagai ketenangan/harapan + insyaAllah.',
+    'VARIASIKAN gaya hook & struktur tiap post — jangan default ke pola yang sama terus (mis. selalu "dulu aku mikir X ternyata Y"). Coba juga pertanyaan langsung, pernyataan berani, atau momen spesifik.',
     'BATAS KARAKTER dijaga otomatis oleh sistem.',
   ],
 
