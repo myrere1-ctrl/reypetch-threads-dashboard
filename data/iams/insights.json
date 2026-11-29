@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-11-28T21:02:53.847Z",
+  "updated_at": "2026-11-29T02:16:39.171Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=et1XsgZm89gQ7kNvwGJzjgF&_nc_oc=AdpUdvpuX_NJo_OlORAmlUyYxUudgnL4lEbRVf49eRXLE34GzId0-cmJKDK4Q7Sy2YY&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=94Qrlw8YnKP9jP0cSbKF4Q&_nc_tpa=Q5bMBQI5Jjin6p7vN8BUmDyAC2Ge8XXm1e9auZQ0jsYOP63Kce59kpurhfQvIfD8jzzriVo74hO2GaNPPg&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWorpBtTrZ6QhYuQ7f020yGCBIcpxwIrMLkqg5YmtPg3g&oe=6B111E9E"
+    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzIifQ%3D%3D&_nc_ohc=et1XsgZm89gQ7kNvwG4tZNO&_nc_oc=AdpfnrHqbvLQGwptpZZSIZemh-68uBxqFArjh6M-D0JbixAuucgC9jpv2fnBePsEgHM&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=QWHl7Xj4g7Nd09cV4a8n5w&_nc_tpa=Q5bMBQLOwTdQ9cJTUlcvCjHq7f1y4GdXzCazFDMBadQPPuZ6kVqoG0lxWNW4E5Khlt536OJTFUrBobagzw&_nc_ct=RQgsPBUCFQIAAAA&oh=00_AQV_O6kmEZlQWabiJ-MAUyvX6N0bIWwWJdxeJWLNBAEbHw&oe=6B1156DE"
   },
   "summary": {
     "followers_count": 1401,
-    "views": 72,
+    "views": 129,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 26,
-    "engagement_rate": 36.11,
+    "engagement_rate": 20.16,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -99,12 +99,57 @@
   ],
   "recent_posts": [
     {
+      "id": "18121211582083249",
+      "text": "Small town markets hit different when the mango guy remembers your name. Found my weekend ritual in Hervey Bay: fruit, f",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgTtyUdE2eS",
+      "timestamp": "2026-11-29T02:04:58+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "18128043112913532",
+      "text": "Urangan Pier at golden hour is the cheapest date I've ever been on. Walk to the end, watch the fishermen, argue about wh",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgTfeorjo30",
+      "timestamp": "2026-11-28T23:59:57+0000",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17970530553239202",
+      "text": "Fun fact I wish I knew sooner: Hervey Bay is the whale watching capital of Australia. Humpbacks literally stop by to res",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgTYnIbgGV8",
+      "timestamp": "2026-11-28T22:59:56+0000",
+      "metrics": {
+        "views": 27,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18040499438900193",
       "text": "Hervey Bay isn't just a Fraser Island pit stop and I will fight anyone about it. Walk the Esplanade at sunrise with a co",
       "permalink": "https://www.threads.com/@iams_ichi/post/DgTK4PeDLip",
       "timestamp": "2026-11-28T20:59:56+0000",
       "metrics": {
-        "views": 0,
+        "views": 21,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -202,51 +247,6 @@
         "shares": 0
       },
       "engagement": 0
-    },
-    {
-      "id": "18103091099396230",
-      "text": "Assumed \"work property checks\" meant boring admin runs.\nShowed up to a site two hours from anywhere, no signal, creek ou",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgNRUjbmzcO",
-      "timestamp": "2026-11-26T14:01:21+0000",
-      "metrics": {
-        "views": 2,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18149703424607738",
-      "text": "Unpopular opinion: Trastevere is overrated — but only if you go at the wrong time.\nHit it past 9pm on a weeknight and it",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgM1258lSfn",
-      "timestamp": "2026-11-26T10:01:21+0000",
-      "metrics": {
-        "views": 12,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18108915155365614",
-      "text": "I just realized I spent years lowkey dismissing Melbourne as \"just a city trip\" whenever people raved about it.\nWent las",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgMaZmHG1go",
-      "timestamp": "2026-11-26T06:01:25+0000",
-      "metrics": {
-        "views": 41,
-        "likes": 1,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 2
     }
   ]
 }
