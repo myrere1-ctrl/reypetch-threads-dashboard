@@ -1,21 +1,21 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-11-30T02:01:42.838Z",
+  "updated_at": "2026-11-30T11:53:06.717Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=RjfMJy2nlhAQ7kNvwHRzEJl&_nc_oc=Adr6k8-sLSA6AnWyNtfoLv4akQkSeshZsQElWkqxqiQ7nE-ssdj7HynOkzkWVAotQkI&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Ozdh9IdFp6iA9oqwpTSCLg&_nc_tpa=Q5bMBQItFTIuo0HsVmzPj6wegxvKcsWbRD9pBeEfxYDMQkVC2DgisAi7npu20CLYcYOJw4zett9rK49JYA&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVrldV2XVqDdoPLYjfFDchspP7zAdwa1-R7slphbqevXw&oe=6B1299D3"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=RjfMJy2nlhAQ7kNvwG_6LCa&_nc_oc=Adr9jgLCI3wGfEbO7EX2Zr7anzMrU5N2sgiLwU_IKbjM3_kFD8cTIYeXo7HnuE-JWGY&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=kS1UVz7ufjAE4fOxjrcuXw&_nc_tpa=Q5bMBQL_Js55wUfgyG_5MQdMjimqWvt6f3IYGtd8Ig1-NtJGmO-XN0HOPw0OclTxHXWgRDsyHwXmWzQAEA&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVmgLZnS2FjBcBAb7i8UjewGzrig3rXAchoKgapqc4I2g&oe=6B134293"
   },
   "summary": {
     "followers_count": 10,
-    "views": 11,
+    "views": 4,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 22,
-    "engagement_rate": 200,
+    "engagement_rate": 550,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -66,6 +66,21 @@
       "engagement": 3
     },
     {
+      "id": "17994860148120508",
+      "text": "4 kalimat yang diam-diam sering bikin hati lega (yang ke-3 paling sering aku lupa padahal yang paling dibutuhin):\n1. La ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgWqJpEFr5p",
+      "timestamp": "2026-11-30T05:31:27+0000",
+      "metrics": {
+        "views": 29,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
       "id": "18082191950418935",
       "text": "3 cara aku latih husnudzon sama Allah (yang ke-2 paling susah tapi paling ngefek):\n1. Istighfar — tiap ngerasa pikiran b",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DgP5kTLG90g",
@@ -79,14 +94,46 @@
         "shares": 0
       },
       "engagement": 1
+    }
+  ],
+  "recent_posts": [
+    {
+      "id": "18500128381106104",
+      "text": "Habis Subuh, aku sering duduk sebentar dan diam.\nBukan karena khusyuk banget — tapi karena di situ aku inget doa buat or",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgXTWmBoPSb",
+      "timestamp": "2026-11-30T11:31:29+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
-      "id": "18360815026175830",
-      "text": "Ada yang jarang ngeh soal tahajjud — bukan soal panjang sholatnya, tapi soal 1 doa yang dibaca sebelum mulai.\nDoa Iftita",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgKlsE9m7fz",
-      "timestamp": "2026-11-25T13:01:36+0000",
+      "id": "17956914375284543",
+      "text": "4 amalan yang diem-diem ngajarin aku sabar (yang ke-2 paling sering dilupain):\n1. Istighfar — pas lagi frustrasi, ini ya",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgW-xDrlhO5",
+      "timestamp": "2026-11-30T08:31:36+0000",
       "metrics": {
-        "views": 42,
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17994860148120508",
+      "text": "4 kalimat yang diam-diam sering bikin hati lega (yang ke-3 paling sering aku lupa padahal yang paling dibutuhin):\n1. La ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgWqJpEFr5p",
+      "timestamp": "2026-11-30T05:31:27+0000",
+      "metrics": {
+        "views": 29,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +141,14 @@
         "shares": 0
       },
       "engagement": 1
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18139026211710484",
       "text": "Nenek aku selalu nyebut sholawat sebelum apapun — sebelum keluar rumah, sebelum minta sesuatu, bahkan pas lagi khawatir.",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DgWLP_VlPWy",
       "timestamp": "2026-11-30T01:01:26+0000",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -178,7 +223,7 @@
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DgQD3VTkci2",
       "timestamp": "2026-11-27T16:01:28+0000",
       "metrics": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -201,51 +246,6 @@
         "shares": 0
       },
       "engagement": 1
-    },
-    {
-      "id": "18662755135017133",
-      "text": "Dulu aku mikir syukur itu soal ngucap alhamdulillah pas dapet hal bagus.\nTernyata syukur yang beneran justru pas lagi su",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgPvRHLkYWt",
-      "timestamp": "2026-11-27T13:01:29+0000",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18122871287106373",
-      "text": "4 amalan malam yang aku syukurin sekarang (yang ke-3 sering aku skip dulu):\n1. Tahajjud — dua rakaat itu beratnya luar b",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgPk94xoHuB",
-      "timestamp": "2026-11-27T11:31:29+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18133684069836376",
-      "text": "Jarang orang sadar — dzikir pagi & petang itu bukan ritual, tapi semacam \"nge-reset\" hati sebelum dunia masuk terlalu da",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgPQXv1lbVD",
-      "timestamp": "2026-11-27T08:31:32+0000",
-      "metrics": {
-        "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
     }
   ]
 }
