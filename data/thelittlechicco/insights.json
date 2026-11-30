@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-11-30T02:02:41.940Z",
+  "updated_at": "2026-11-30T11:54:00.486Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=pyiKVL180aYQ7kNvwF_WSnS&_nc_oc=AdrEPWtGL9bkahD9p-tsY0hNtEO-geDiTpsxAy0Z1k2g74eGJ9OS9ylRbDAN9P5ESBo&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=S1rFzYp1tEXi4Bk1yx0f1Q&_nc_tpa=Q5bMBQIuRwL47MUR66ag1cjDTyXm1xubNoFBDTiNKtP3bMTZ5Gr9xyoTyOELxCez4GJWAy6nMpaXYuIDlg&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQXoccVCMum6itiPX818lcRrgJrOlsU19XgE2B4pFQwBMQ&oe=6B12BE0A"
+    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=pyiKVL180aYQ7kNvwGFZyzW&_nc_oc=AdqfkrW2rF_rbgsnNbYdbI03v4S6SjId_CT2xduuy733IN5CYoXBtbb5l2_7SkJ_Ktw&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=f3A5D6wPCo9z3SNFB-zx4g&_nc_tpa=Q5bMBQIBVzGplZhiFSS-qXyL4CeKBsQmFk8B1eaQfl1U_7qthyeUaOcPgLuAW6ciUQWrCJrxyDk4ChaU-g&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVz9qbSuqH2JhnWTcO68xnjKi_epXu3KAD0Orvmf5ye9A&oe=6B132E8A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 139,
+    "views": 33,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "17977098663174118",
+      "text": "The challenge with classroom review materials is that they often work great when a teacher is explaining — and fall apar",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DgW7UmiFljF",
+      "timestamp": "2026-11-30T08:01:30+0000",
+      "metrics": {
+        "views": 33,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18113790740258294",
       "text": "Pick a word — any word — and make it the theme for the whole day.\nEvery snack, game, or walk outside has to somehow conn",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18133148918477257",
-      "text": "The tricky part of designing grammar study notes isn't the content — it's the layout.\nToo much white space and it feels ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DgUx_G5Gz3b",
-      "timestamp": "2026-11-29T12:01:28+0000",
+      "id": "17977098663174118",
+      "text": "The challenge with classroom review materials is that they often work great when a teacher is explaining — and fall apar",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DgW7UmiFljF",
+      "timestamp": "2026-11-30T08:01:30+0000",
       "metrics": {
-        "views": 16,
+        "views": 33,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18113790740258294",
       "text": "Pick a word — any word — and make it the theme for the whole day.\nEvery snack, game, or walk outside has to somehow conn",
@@ -193,7 +208,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DgTYt-DI2FI",
       "timestamp": "2026-11-28T23:01:25+0000",
       "metrics": {
-        "views": 8,
+        "views": 9,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-11-28T17:01:26+0000",
       "metrics": {
         "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18151130776576579",
-      "text": "Structured study habits don't usually stick because a child decided to be disciplined.\nThey stick because someone made t",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DgScmT6EZUr",
-      "timestamp": "2026-11-28T14:16:05+0000",
-      "metrics": {
-        "views": 27,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
