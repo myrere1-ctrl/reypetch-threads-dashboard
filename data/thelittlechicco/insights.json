@@ -1,39 +1,54 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-11-29T19:26:24.887Z",
+  "updated_at": "2026-11-30T02:02:41.940Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=pyiKVL180aYQ7kNvwHgkztk&_nc_oc=AdrY16GAzJStdFEUvUNl_DzoqHK9pJE0Mrwacq4L9YlNIk-5ukVVW35U7cwJA9HbKCA&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=LLSrPNLZqRxR1A0k8xJ7wg&_nc_tpa=Q5bMBQJ5ZpQora3Fd4-vd9_hm9g3lUBHC1n6kgDZcGxQKSUPtdRQSd6jRiqRADV8ykgSng1FuPxWuALN2g&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQUjkWzYfZbz_Z2mggEpUaF25aPWMUOWNbG1CNerchGnhg&oe=6B124D8A"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=pyiKVL180aYQ7kNvwF_WSnS&_nc_oc=AdrEPWtGL9bkahD9p-tsY0hNtEO-geDiTpsxAy0Z1k2g74eGJ9OS9ylRbDAN9P5ESBo&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=S1rFzYp1tEXi4Bk1yx0f1Q&_nc_tpa=Q5bMBQIuRwL47MUR66ag1cjDTyXm1xubNoFBDTiNKtP3bMTZ5Gr9xyoTyOELxCez4GJWAy6nMpaXYuIDlg&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQXoccVCMum6itiPX818lcRrgJrOlsU19XgE2B4pFQwBMQ&oe=6B12BE0A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 101,
+    "views": 139,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 1,
-    "engagement_rate": 0.99,
+    "engagement_total": 0,
+    "engagement_rate": 0,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
     {
-      "id": "18130860643920828",
-      "text": "Classroom review works best when kids don't realize they're reviewing.\nRepackage the same concept three different ways —",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DgMoIFJlV0S",
-      "timestamp": "2026-11-26T08:01:22+0000",
+      "id": "18113790740258294",
+      "text": "Pick a word — any word — and make it the theme for the whole day.\nEvery snack, game, or walk outside has to somehow conn",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DgV9gsYFoAJ",
+      "timestamp": "2026-11-29T23:01:24+0000",
       "metrics": {
-        "views": 42,
-        "likes": 1,
+        "views": 11,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 1
+      "engagement": 0
+    },
+    {
+      "id": "18119106895832311",
+      "text": "A child who goes still right before crying isn't being dramatic.\nThey're often trying very hard not to feel it in front ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DgVo59koPoO",
+      "timestamp": "2026-11-29T20:01:21+0000",
+      "metrics": {
+        "views": 27,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
       "id": "18117879122147701",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "17915088672664492",
-      "text": "Summer is the worst time to drill grammar — and also the best time to let it sneak back in.\nKids absorb more during low-",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DgUWhO4kUVF",
-      "timestamp": "2026-11-29T08:01:28+0000",
+      "id": "18113790740258294",
+      "text": "Pick a word — any word — and make it the theme for the whole day.\nEvery snack, game, or walk outside has to somehow conn",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DgV9gsYFoAJ",
+      "timestamp": "2026-11-29T23:01:24+0000",
       "metrics": {
-        "views": 20,
+        "views": 11,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,22 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
+    {
+      "id": "18119106895832311",
+      "text": "A child who goes still right before crying isn't being dramatic.\nThey're often trying very hard not to feel it in front ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DgVo59koPoO",
+      "timestamp": "2026-11-29T20:01:21+0000",
+      "metrics": {
+        "views": 27,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18117879122147701",
       "text": "The hardest part of designing grammar notes for tutoring use is making them work without a teacher talking over them.\nTh",
@@ -209,36 +239,6 @@
       "timestamp": "2026-11-28T14:16:05+0000",
       "metrics": {
         "views": 27,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17897121606434763",
-      "text": "Tape a word to the fridge in the morning. By dinner, everyone in the house has to use it in a real sentence — no definit",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DgSa64KFo2b",
-      "timestamp": "2026-11-28T14:01:26+0000",
-      "metrics": {
-        "views": 12,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18110782715638035",
-      "text": "Kids learn grammar the way they learn a route home — not by reading a map, but by walking it enough times that it stops ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DgSNMC2ll-Y",
-      "timestamp": "2026-11-28T12:01:25+0000",
-      "metrics": {
-        "views": 25,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
