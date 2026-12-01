@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-11-30T11:53:32.941Z",
+  "updated_at": "2026-12-01T02:37:18.487Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NkJjyPpcuvQQ7kNvwFNOOZ8&_nc_oc=AdpFZuLyiJifgAn9bQygBDKLd5WMhpaF4osdA8-ZQTK88wt47P9Auyxgqd7fpeSGLMM&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=X61Ru6n8AOaQuvpa1sSEoA&_nc_tpa=Q5bMBQJ-KeMuPj4ZqbMI4VkKoQYEkDhfVr82Go6A3B1CB3Sbpq_sZJsxEPXbDG2hf_hecwJKMYmrkNlHIQ&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQXuK4wY-G93mOJ0MBaaNhpGx-Lci2NJN8KpLWioLj2wnQ&oe=6B134C5D"
+    "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NkJjyPpcuvQQ7kNvwFpEq5p&_nc_oc=Ado_qPs7ra-QfK4qnsPlHH_pKtXsbkGk8lHl4y9nvEDvqAfUTPfO7GLTRExVCwMI3m4&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=BNuYU6u2i7tqNu2YJK0T4w&_nc_tpa=Q5bMBQI0HIQQvas0zU2sOmRlK3PRvY1bKuOyenATIckAHbgHN3EE0GxnLq4pGF8BSz3qjXCRugqGHaREVw&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWVg_goMv2C4C1UAVrtT6mcTZyLD-2UX9vI5pYmPXXjCQ&oe=6B13F51D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 0,
-    "likes": 0,
+    "views": 33,
+    "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 11,
-    "engagement_rate": 0,
+    "engagement_total": 10,
+    "engagement_rate": 30.3,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -34,6 +34,21 @@
         "shares": 0
       },
       "engagement": 2
+    },
+    {
+      "id": "18103954622450384",
+      "text": "My youngest once asked if she could decide how to spend a free Saturday — no input from me.\nI almost jumped in with sugg",
+      "permalink": "https://www.threads.com/@momalexas/post/DgXkgvkFany",
+      "timestamp": "2026-11-30T14:01:27+0000",
+      "metrics": {
+        "views": 16,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
     },
     {
       "id": "17919518670542857",
@@ -79,24 +94,39 @@
         "shares": 0
       },
       "engagement": 1
+    }
+  ],
+  "recent_posts": [
+    {
+      "id": "18123558154958270",
+      "text": "Pick a fable — any one. Read it together, then ask: what should the character have done instead?\nNot what the lesson is.",
+      "permalink": "https://www.threads.com/@momalexas/post/DgX5H_-GtQU",
+      "timestamp": "2026-11-30T17:01:34+0000",
+      "metrics": {
+        "views": 14,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
-      "id": "18122098187084708",
-      "text": "What comes first in a morning routine? ☀️\n\nFour pictures, all mixed up. Can your child put them in order from 1 to 4?\n\nS",
-      "permalink": "https://www.threads.com/@momalexas/post/DgR_akeAQY-",
-      "timestamp": "2026-11-28T10:00:32+0000",
+      "id": "18103954622450384",
+      "text": "My youngest once asked if she could decide how to spend a free Saturday — no input from me.\nI almost jumped in with sugg",
+      "permalink": "https://www.threads.com/@momalexas/post/DgXkgvkFany",
+      "timestamp": "2026-11-30T14:01:27+0000",
       "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 1,
+        "views": 16,
+        "likes": 1,
+        "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
       "engagement": 1
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18092088377294375",
       "text": "One crayon, one sibling, one piece of paper.\nTake turns drawing a clue — the other has to guess the word it starts with.",
@@ -209,36 +239,6 @@
       "timestamp": "2026-11-28T17:01:28+0000",
       "metrics": {
         "views": 5,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18119814701274071",
-      "text": "Counting practice that feels like a beach day.\n\nPrint this page and count the turtles, starfish, crabs and fish together",
-      "permalink": "https://www.threads.com/@momalexas/post/DgSvczHk5Lh",
-      "timestamp": "2026-11-28T17:00:16+0000",
-      "metrics": {
-        "views": 16,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18019821503969105",
-      "text": "Holiday break. No schedule, nowhere to be.\nMy youngest just... started investigating things. The gap under the door. How",
-      "permalink": "https://www.threads.com/@momalexas/post/DgSa6xulpm0",
-      "timestamp": "2026-11-28T14:01:25+0000",
-      "metrics": {
-        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
