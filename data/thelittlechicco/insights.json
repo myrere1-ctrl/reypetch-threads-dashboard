@@ -1,39 +1,54 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-05T20:43:06.388Z",
+  "updated_at": "2026-12-06T02:28:05.170Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=jVJyYKUZf6AQ7kNvwFSlwg6&_nc_oc=AdrsPU7fhVxBJj535zKmzmU_14rouFsFXt8hjE7ECcvGQUPOqGvEBwRWV-om7R5Uo4g&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=s5Vo5DJ5PGNS6lGJ2o_tDg&_nc_tpa=Q5bMBQJVPEYWwO9j4mIbLj22eow60bdjRJw3nEQky5VrtDLYFsxHyy6XYgtDao3vj3bQu3JSKg6tINzwRg&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXbebmhd7a-ovDADYllKi048BnRkpW0-Z0j2yuIeQVWaQ&oe=6B1A368A"
+    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=jVJyYKUZf6AQ7kNvwGcixN8&_nc_oc=AdrwRkzDlsOn-ayRj1NyQOqe9m8WcwrZz3n0qHvg0ZaqxV0X-9A5NAiQHb562A9PyYw&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=t5McQtOcIAwibMWSbvmFkQ&_nc_tpa=Q5bMBQKol0ERTimn6A9COYCWNdQNwtiGnmYArsapJ9Hw3Q2GV71n51oi4RQCKxnOUR3vV1083gAG_FWJJw&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWa3pQjYjRcqQqK2EMIqgPiRDHiSqosCTUAjtPUwAjYVA&oe=6B1AA70A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 118,
-    "likes": 0,
+    "views": 141,
+    "likes": 2,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 0,
-    "engagement_rate": 0,
+    "engagement_total": 2,
+    "engagement_rate": 1.42,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18026145914949316",
+      "text": "When a kid suddenly digs their heels in over something small, it's worth pausing before problem-solving.\nSometimes the r",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DglaRwBidIU",
+      "timestamp": "2026-12-05T23:01:22+0000",
+      "metrics": {
+        "views": 16,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
     {
       "id": "18104576714437710",
       "text": "The hardest grammar pages to design aren't the new concept pages — they're the ones meant for extra practice at home.\nPr",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DglFrr_n1RP",
       "timestamp": "2026-12-05T20:01:25+0000",
       "metrics": {
-        "views": 11,
-        "likes": 0,
+        "views": 18,
+        "likes": 1,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 0
+      "engagement": 1
     },
     {
       "id": "18100552790661594",
@@ -79,38 +94,38 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "17966451417000154",
-      "text": "The tricky part of building a first-sentence workbook for ESL learners isn't the sentences — it's the gap between unders",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DgjzSchm8Si",
-      "timestamp": "2026-12-05T08:01:26+0000",
+      "id": "18026145914949316",
+      "text": "When a kid suddenly digs their heels in over something small, it's worth pausing before problem-solving.\nSometimes the r",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DglaRwBidIU",
+      "timestamp": "2026-12-05T23:01:22+0000",
       "metrics": {
-        "views": 24,
-        "likes": 0,
+        "views": 16,
+        "likes": 1,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 0
-    }
-  ],
-  "recent_posts": [
+      "engagement": 1
+    },
     {
       "id": "18104576714437710",
       "text": "The hardest grammar pages to design aren't the new concept pages — they're the ones meant for extra practice at home.\nPr",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DglFrr_n1RP",
       "timestamp": "2026-12-05T20:01:25+0000",
       "metrics": {
-        "views": 11,
-        "likes": 0,
+        "views": 18,
+        "likes": 1,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 0
+      "engagement": 1
     },
     {
       "id": "18100552790661594",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-04T14:01:24+0000",
       "metrics": {
         "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18445679479183897",
-      "text": "A kid building their first real sentences isn't thinking about grammar rules — they're thinking about meaning.\nGet the m",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dghp9CWnExt",
-      "timestamp": "2026-12-04T12:01:24+0000",
-      "metrics": {
-        "views": 8,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
