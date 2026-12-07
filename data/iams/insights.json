@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-06T20:42:55.019Z",
+  "updated_at": "2026-12-07T02:40:36.289Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=O6xB4NigXu8Q7kNvwHpITIa&_nc_oc=Adobx5SvZt7CrEd7FGhfA7_R_5E_YmUeHmqJHiNcjT5x_UtRx7SmzRGcICZEEcWX0_E&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=J6I2vInO74rFdXGS_n33Pw&_nc_tpa=Q5bMBQJIiwEaw1JQxaFzlKeO_vaqZ9NT3mIuxQZtsyK15tfH2krE_h7FEoYxuJVSAKayI6V90H61dyt8sg&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW3zzuy2XvGYo-rgqAUDvcqSQNsjfvESYzuUMRCG0lWpg&oe=6B1BAA9E"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=O6xB4NigXu8Q7kNvwHUnQxb&_nc_oc=AdrhtpMJkEPHmonldznwlhxxyIf7-3yaum7bVqWjbqlqfLqiQwMFdzeKPKVctJQdMzg&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=88b2P_1drAXEN6KYVlDFtg&_nc_tpa=Q5bMBQIDDm-FEAWoN2cL6y1vCJQCsLFTHxYDZIn9xx31hBb2-sBmoL69FeoUowngLv8mwcftdVGS1G-tMA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVDMXcDdvnzrym4iv97dBXeJULeFwoslggRsshWJH8Yyw&oe=6B1BE2DE"
   },
   "summary": {
     "followers_count": 1401,
-    "views": 17,
+    "views": 29,
     "likes": 2,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 22,
-    "engagement_rate": 129.41,
+    "engagement_rate": 75.86,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -98,6 +98,21 @@
     }
   ],
   "recent_posts": [
+    {
+      "id": "18002680671052963",
+      "text": "Hokkaido in winter is its own genre of cold.\nNot \"oh it's chilly\" cold — more like the air has actual weight and your fa",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgoTqi5DNLt",
+      "timestamp": "2026-12-07T02:01:17+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "17954003265358212",
       "text": "Hervey Bay doesn't try to impress you, and that's exactly why it works.\nThe esplanade at low tide is genuinely one of th",
@@ -232,21 +247,6 @@
         "shares": 0
       },
       "engagement": 1
-    },
-    {
-      "id": "18027770006716659",
-      "text": "Koyo season hits different from sakura.\nNo race against a 10-day window. No crowd panic. Just slow colour creeping acros",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgbbspQkeTG",
-      "timestamp": "2026-12-02T02:01:22+0000",
-      "metrics": {
-        "views": 8,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
     }
   ]
 }
