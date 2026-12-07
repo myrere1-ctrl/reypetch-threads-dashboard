@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-07T02:40:36.289Z",
+  "updated_at": "2026-12-07T13:50:07.600Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=O6xB4NigXu8Q7kNvwHUnQxb&_nc_oc=AdrhtpMJkEPHmonldznwlhxxyIf7-3yaum7bVqWjbqlqfLqiQwMFdzeKPKVctJQdMzg&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=88b2P_1drAXEN6KYVlDFtg&_nc_tpa=Q5bMBQIDDm-FEAWoN2cL6y1vCJQCsLFTHxYDZIn9xx31hBb2-sBmoL69FeoUowngLv8mwcftdVGS1G-tMA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVDMXcDdvnzrym4iv97dBXeJULeFwoslggRsshWJH8Yyw&oe=6B1BE2DE"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=O6xB4NigXu8Q7kNvwHhr3uV&_nc_oc=AdpfreqOoNpzgOwXKai_7qLkvLXuX6sXe_oJPZEi6nhvaxqfXso7POyVrz0xHqBb5Hc&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=2u7A4YH19cFAURA7jnZ-FQ&_nc_tpa=Q5bMBQIO-WSRaAofPfyiHErrSIWjBROqzTPSm885Y01cJP0uk3R1spQKN3QPcI1V6IScQqQ_7jok865wdg&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWBDUjL7ENTTHt4344XRgGAGmxG6mAN__rXSo-7xt8PiQ&oe=6B1C8B9E"
   },
   "summary": {
     "followers_count": 1401,
-    "views": 29,
-    "likes": 2,
+    "views": 20,
+    "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 22,
-    "engagement_rate": 75.86,
+    "engagement_total": 24,
+    "engagement_rate": 120,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -35,6 +35,21 @@
         "shares": 0
       },
       "engagement": 7
+    },
+    {
+      "id": "18353514001269776",
+      "text": "Unpopular opinion: the NSW south coast is better than Byron Bay and I'll die on that hill.\nLess performative, fewer peop",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgovIocEQT7",
+      "timestamp": "2026-12-07T06:01:22+0000",
+      "metrics": {
+        "views": 45,
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 3
     },
     {
       "id": "17984877707914305",
@@ -80,31 +95,46 @@
         "shares": 0
       },
       "engagement": 2
+    }
+  ],
+  "recent_posts": [
+    {
+      "id": "18041999483657043",
+      "text": "Unpopular opinion: El Born is actually better than the Gothic Quarter — not because it's quieter (it's not), but because",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgpKmjNlp80",
+      "timestamp": "2026-12-07T10:01:21+0000",
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
-      "id": "17998343990845700",
-      "text": "Tasmania wilderness hit different as an introvert.\nNo small talk. No signal. Just you, cold air, and trees that have bee",
-      "permalink": "https://www.threads.com/@iams_ichi/post/Dgh3r6xlmf7",
-      "timestamp": "2026-12-04T14:01:23+0000",
+      "id": "18353514001269776",
+      "text": "Unpopular opinion: the NSW south coast is better than Byron Bay and I'll die on that hill.\nLess performative, fewer peop",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgovIocEQT7",
+      "timestamp": "2026-12-07T06:01:22+0000",
       "metrics": {
-        "views": 12,
-        "likes": 0,
+        "views": 45,
+        "likes": 2,
         "replies": 1,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 1
-    }
-  ],
-  "recent_posts": [
+      "engagement": 3
+    },
     {
       "id": "18002680671052963",
       "text": "Hokkaido in winter is its own genre of cold.\nNot \"oh it's chilly\" cold — more like the air has actual weight and your fa",
       "permalink": "https://www.threads.com/@iams_ichi/post/DgoTqi5DNLt",
       "timestamp": "2026-12-07T02:01:17+0000",
       "metrics": {
-        "views": 4,
+        "views": 9,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -217,36 +247,6 @@
         "shares": 0
       },
       "engagement": 2
-    },
-    {
-      "id": "17978384283177221",
-      "text": "Montmartre at like 2pm on a weekday — tourists thin out, the light gets soft, and suddenly it's just locals and pigeons.",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgcSoW9Fh6L",
-      "timestamp": "2026-12-02T10:01:22+0000",
-      "metrics": {
-        "views": 15,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18095856407704893",
-      "text": "Drove up into the hinterland this week — work trip, checking on a member property up there.\nPlace was quiet in that way ",
-      "permalink": "https://www.threads.com/@iams_ichi/post/Dgb3KHom-ut",
-      "timestamp": "2026-12-02T06:01:18+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
     }
   ]
 }
