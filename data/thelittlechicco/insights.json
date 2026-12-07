@@ -1,21 +1,21 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-06T20:44:15.554Z",
+  "updated_at": "2026-12-07T02:42:14.535Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=jVJyYKUZf6AQ7kNvwETfn9D&_nc_oc=AdpF_JTKsZa0Fi7r14I_8_F9F4RVrRmtbaNWijEIZuIwCvUSIcYRpMuBMMQb8oheqas&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=kjgcH9qzJ1fo3n9lldTyrw&_nc_tpa=Q5bMBQKUqGiIcGsV7sVu_AnVabj4YNaXmiCSJZIMKkXzTWAcBvLz-xqCHB0S6Frof7ggKfGprLLVbvtnjA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXt-n63WPnHul0wDsDTbg3dZDufgnDyxoF0ljsGdog5NA&oe=6B1B880A"
+    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=jVJyYKUZf6AQ7kNvwF3psHF&_nc_oc=AdrWCNcal54dwlroSG82N7_IXR7PlMvFefDQd_AQSxlWzyW-1peop_2xOa3JpPysvPE&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=R2tFNMzstO17tOsEUYqPFg&_nc_tpa=Q5bMBQLoCq-hwSvWMtdebcWE2UjwJ_MaSLsIp1qolBoDHMgijn3gqQbwgUDkQnuJPDPEqIczwzHgOII5hg&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXYLER5QhAdgxgW-v9FFMslCeMIWJaXN70F5sgS_42L9w&oe=6B1BF88A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 99,
+    "views": 106,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 2,
-    "engagement_rate": 2.02,
+    "engagement_rate": 1.89,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -51,6 +51,21 @@
       "engagement": 1
     },
     {
+      "id": "18491734375119327",
+      "text": "The writing block in homeschool is rarely about not knowing what to say — it's about not knowing where to start.\nSo much",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dgn_E1Qj3Iq",
+      "timestamp": "2026-12-06T23:01:24+0000",
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18113603978246287",
       "text": "Structured study habit pages are deceptively hard to design — too rigid and kids tune out, too loose and nothing sticks.",
       "permalink": "https://www.threads.com/@thelittlechicco/post/Dgnqd9MjxDf",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18126533501316207",
-      "text": "Write a word on a piece of paper. Ask the kid to act it out — no talking, no hints.\nWhoever guesses it writes the next w",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DgnC9G6lmsp",
-      "timestamp": "2026-12-06T14:16:03+0000",
+      "id": "18491734375119327",
+      "text": "The writing block in homeschool is rarely about not knowing what to say — it's about not knowing where to start.\nSo much",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dgn_E1Qj3Iq",
+      "timestamp": "2026-12-06T23:01:24+0000",
       "metrics": {
-        "views": 23,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18113603978246287",
       "text": "Structured study habit pages are deceptively hard to design — too rigid and kids tune out, too loose and nothing sticks.",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-05T17:01:31+0000",
       "metrics": {
         "views": 18,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18345323761275489",
-      "text": "Grab a magazine or old newspaper. Let the kid cut out 5 random words.\nTheir job: arrange them into something that makes ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DgkceuPm2SC",
-      "timestamp": "2026-12-05T14:01:23+0000",
-      "metrics": {
-        "views": 23,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
