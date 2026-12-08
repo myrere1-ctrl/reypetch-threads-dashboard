@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-08T03:38:30.075Z",
+  "updated_at": "2026-12-08T15:41:04.284Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=O6xB4NigXu8Q7kNvwEcGOqt&_nc_oc=AdrEOFKB8hLaMKpbhVtI4F7s1IWH8dfC5asYGkJA0o3cdAHUsZ6iT8FGq-vxJxyJK_4&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=-LQu6r-bFXR8I3D7xfLJsg&_nc_tpa=Q5bMBQI_21ChbSFyJJOfwRUUyeD2Xonz__XKRcCgVTWlB7eqetmnSf7G9ZBgbELSMpQLyWad-qx_eGS54Q&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWnBwzvjJexQZkVUiIIsEVQtURkIrzmmZ4AfmYy8J8n7w&oe=6B1D345E"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=O6xB4NigXu8Q7kNvwEcRz1l&_nc_oc=AdrvsOzD2TxD_NlEnWJDsyEWkVlx_MoVsZ3n6K-sPyWl90hRzcvXgJEXRjVe9qEaDjw&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=y0OuS3Mdujz48Bk6Cv9aAA&_nc_tpa=Q5bMBQIwVHZLa7MsTQV1nF_taoHmsxcmS87kw7KKTsnV4j7FfDtir4Tw3cGiuM_URJhmnQZEJNzSA2DFLQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXJeeOMNtodWiWRscjO1p5cCMhbACXc7VV1puF9-As_gw&oe=6B1DDD1E"
   },
   "summary": {
     "followers_count": 1401,
-    "views": 62,
-    "likes": 2,
-    "replies": 1,
+    "views": 23,
+    "likes": 0,
+    "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 26,
-    "engagement_rate": 41.94,
+    "engagement_total": 27,
+    "engagement_rate": 117.39,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -42,7 +42,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DgovIocEQT7",
       "timestamp": "2026-12-07T06:01:22+0000",
       "metrics": {
-        "views": 58,
+        "views": 64,
         "likes": 4,
         "replies": 2,
         "reposts": 0,
@@ -82,12 +82,12 @@
       "engagement": 2
     },
     {
-      "id": "17995237821077235",
-      "text": "Living on the Gold Coast means the beach is always there.\nBut on the bad social-battery days, I genuinely just sit near ",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgpmE5tGwB7",
-      "timestamp": "2026-12-07T14:01:25+0000",
+      "id": "18122310221608911",
+      "text": "Hinterland lunch: a pie from a bakery van parked on the roadside, eaten leaning against the car.\nDinner: a degustation a",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgsK4CVGzZU",
+      "timestamp": "2026-12-08T14:01:27+0000",
       "metrics": {
-        "views": 9,
+        "views": 1,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -99,12 +99,57 @@
   ],
   "recent_posts": [
     {
+      "id": "18122310221608911",
+      "text": "Hinterland lunch: a pie from a bakery van parked on the roadside, eaten leaning against the car.\nDinner: a degustation a",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgsK4CVGzZU",
+      "timestamp": "2026-12-08T14:01:27+0000",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "18039727460900391",
+      "text": "Unpopular opinion: going solo to Europe without a fixed itinerary is actually less stressful than over-scheduling every ",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgrvZjEHMr6",
+      "timestamp": "2026-12-08T10:01:22+0000",
+      "metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18095190236227501",
+      "text": "Just checked the weather for a potential Tassie wilderness trip and now I'm spiralling in the best way.\nThat cold air, z",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgrT7b0lkJP",
+      "timestamp": "2026-12-08T06:01:19+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
       "id": "18352099066282672",
       "text": "Japan street food is not just snacks — it's a whole psychological reset.\nTakoyaki at a standing stall, no menu to overth",
       "permalink": "https://www.threads.com/@iams_ichi/post/Dgq4dciFuhI",
       "timestamp": "2026-12-08T02:01:20+0000",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -119,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DgquDPCI3Xr",
       "timestamp": "2026-12-08T00:29:48+0000",
       "metrics": {
-        "views": 8,
+        "views": 9,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -134,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DgpmE5tGwB7",
       "timestamp": "2026-12-07T14:01:25+0000",
       "metrics": {
-        "views": 9,
+        "views": 10,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -164,7 +209,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DgovIocEQT7",
       "timestamp": "2026-12-07T06:01:22+0000",
       "metrics": {
-        "views": 58,
+        "views": 64,
         "likes": 4,
         "replies": 2,
         "reposts": 0,
@@ -202,51 +247,6 @@
         "shares": 0
       },
       "engagement": 0
-    },
-    {
-      "id": "17998343990845700",
-      "text": "Tasmania wilderness hit different as an introvert.\nNo small talk. No signal. Just you, cold air, and trees that have bee",
-      "permalink": "https://www.threads.com/@iams_ichi/post/Dgh3r6xlmf7",
-      "timestamp": "2026-12-04T14:01:23+0000",
-      "metrics": {
-        "views": 12,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "17984877707914305",
-      "text": "Unpopular opinion: skipping the main tourist trail in Spain is actually the move — not because it's \"more authentic,\" bu",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DghcOBilh_y",
-      "timestamp": "2026-12-04T10:01:23+0000",
-      "metrics": {
-        "views": 18,
-        "likes": 1,
-        "replies": 2,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 3
-    },
-    {
-      "id": "18031669277697254",
-      "text": "People say the Gold Coast coastline is overcrowded and touristy — but that's really just one stretch of it.\nWalk past th",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DghAvywlWtY",
-      "timestamp": "2026-12-04T06:01:19+0000",
-      "metrics": {
-        "views": 31,
-        "likes": 4,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 7
     }
   ]
 }
