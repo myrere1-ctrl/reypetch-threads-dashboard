@@ -1,26 +1,41 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-09T15:04:22.611Z",
+  "updated_at": "2026-12-10T05:48:42.862Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=-gXSBa3pQhkQ7kNvwHlFQRw&_nc_oc=AdqYj5dZ8ciDn9ak4V1n47Uz6trrtpxoWbitPVRG7QGBXqGaAYzqZzK1m0p-2ixOwRI&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=5PZ14crGe_3qab7Kg1PUJA&_nc_tpa=Q5bMBQJbXNQ7NrzbIjWRggxo9m0zGu-fTOeksS3cj8sAuz2brwdjWvY_lP7uJYwzqCixIWS6N8ax4_s2NA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUJiUdIJc9ds4HrWGbPsdaOz7OmPLAlK1NRF3hpJ40VUg&oe=6B1F2E9E"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=-gXSBa3pQhkQ7kNvwGbIsCu&_nc_oc=AdpzyH4RonAS-dcg20f5yyn4K0mb5ztDhj0_XQiHm27VTVXu5mgJpy7XUPHc5ZnB1ws&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=wSBK_XC1PhW2juEvM1FONw&_nc_tpa=Q5bMBQIAyj0VgfP9Q-fEXDIS8sJ6qe9XUTLJ0oB5jmwsRifGlsg6pD1JxPmBIgjl_R7l9ByMP1fEyGPbgA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVdsTgQOREwg_S0T9lYPYvdpdSaVfXzCRi2UEwMet1Dhw&oe=6B200F9E"
   },
   "summary": {
     "followers_count": 1401,
-    "views": 17,
+    "views": 35,
     "likes": 0,
-    "replies": 0,
+    "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 27,
-    "engagement_rate": 158.82,
+    "engagement_rate": 77.14,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18353514001269776",
+      "text": "Unpopular opinion: the NSW south coast is better than Byron Bay and I'll die on that hill.\nLess performative, fewer peop",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgovIocEQT7",
+      "timestamp": "2026-12-07T06:01:22+0000",
+      "metrics": {
+        "views": 65,
+        "likes": 4,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 7
+    },
     {
       "id": "18031669277697254",
       "text": "People say the Gold Coast coastline is overcrowded and touristy — but that's really just one stretch of it.\nWalk past th",
@@ -35,21 +50,6 @@
         "shares": 0
       },
       "engagement": 7
-    },
-    {
-      "id": "18353514001269776",
-      "text": "Unpopular opinion: the NSW south coast is better than Byron Bay and I'll die on that hill.\nLess performative, fewer peop",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgovIocEQT7",
-      "timestamp": "2026-12-07T06:01:22+0000",
-      "metrics": {
-        "views": 65,
-        "likes": 4,
-        "replies": 2,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 6
     },
     {
       "id": "17984877707914305",
@@ -87,7 +87,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dguvqw8lpeV",
       "timestamp": "2026-12-09T14:01:27+0000",
       "metrics": {
-        "views": 4,
+        "views": 8,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -99,12 +99,27 @@
   ],
   "recent_posts": [
     {
+      "id": "18125707640003875",
+      "text": "Sakura season in Japan — lunch was a convenience store onigiri eaten on a park bench under the blossoms.\nDinner was an o",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgwCDs1jKRY",
+      "timestamp": "2026-12-10T02:01:22+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18362274742175353",
       "text": "Gold Coast coffee culture is genuinely underrated — not because it's trying to be Melbourne, but because it's not.\nSmall",
       "permalink": "https://www.threads.com/@iams_ichi/post/Dguvqw8lpeV",
       "timestamp": "2026-12-09T14:01:27+0000",
       "metrics": {
-        "views": 4,
+        "views": 8,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -134,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dgt4ua0lut2",
       "timestamp": "2026-12-09T06:01:21+0000",
       "metrics": {
-        "views": 9,
+        "views": 10,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -149,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DgtdRLloO5R",
       "timestamp": "2026-12-09T02:01:27+0000",
       "metrics": {
-        "views": 1,
+        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -179,7 +194,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DgsK4CVGzZU",
       "timestamp": "2026-12-08T14:01:27+0000",
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -224,22 +239,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dgq4dciFuhI",
       "timestamp": "2026-12-08T02:01:20+0000",
       "metrics": {
-        "views": 5,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18129324785314104",
-      "text": "With Benji 😻",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgquDPCI3Xr",
-      "timestamp": "2026-12-08T00:29:48+0000",
-      "metrics": {
-        "views": 9,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
