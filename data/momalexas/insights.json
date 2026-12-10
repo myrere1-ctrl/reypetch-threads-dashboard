@@ -1,32 +1,62 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-09T15:05:25.893Z",
+  "updated_at": "2026-12-10T05:49:53.616Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=tx5Atd39CM8Q7kNvwHEvCfk&_nc_oc=AdpxIHx_va0AFdByNtnJjXyOBGfIgiC1hxrN5BFgzrw7OdNN9Nov95yG8w_qrlSLF7o&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=xmsmvQVjHV9niRNdnVaTEg&_nc_tpa=Q5bMBQL4xESoQT1CCptNrfrkwz5yQQD8jjZkmEmkY2FODqEMrsDLgw_7DtQNsT5YU43tSDy3DJDiZ__4Iw&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVzmrTkmFDEpQ_ngpLQs1Nn1Y12gH38jYX929OOEoQAIw&oe=6B1F29DD"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=tx5Atd39CM8Q7kNvwFE_z9S&_nc_oc=AdoTANvicrsqExpm31NmkBgZAntSHYVz9ILI7VYx14a1kbHtZ-Kj_NVrBi4_zKlzrTQ&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=LCVDqdnAVghyeTvlhJjdWg&_nc_tpa=Q5bMBQLO2XlexgkAzCqTYXrdCpQ5E1srZS5PjswDb9Bl2iOpa5naw1bIyZGhk2OskJOwQQ1Wdol6KWbUYw&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUKT1Nce2UYld1BTM4BhP3LMViDLslbOMsA5-Xr5DhhJA&oe=6B200ADD"
   },
   "summary": {
     "followers_count": 106,
-    "views": 31,
-    "likes": 0,
+    "views": 98,
+    "likes": 3,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 15,
-    "engagement_rate": 48.39,
+    "engagement_total": 17,
+    "engagement_rate": 17.35,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
     {
-      "id": "18111911974967053",
-      "text": "Can you guess who this brave helper is from 3 clues?\n\nSwipe for the clues, then drop your guess in the comments. No peek",
-      "permalink": "https://www.threads.com/@momalexas/post/Dgu2cvmiS2y",
-      "timestamp": "2026-12-09T15:00:09+0000",
+      "id": "17992377249089100",
+      "text": "Ask your child this one question tonight:\n\"What made you proud today?\"\n\nThen let them draw it and finish the sentence on",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvYwtkiZkk",
+      "timestamp": "2026-12-09T19:59:59+0000",
       "metrics": {
-        "views": 0,
+        "views": 7,
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 2
+    },
+    {
+      "id": "18123008920782069",
+      "text": "Confidence grows when kids can SEE what they can already do.\n\nTry this 2-minute \"I can\" checklist for your 5–7 year old:",
+      "permalink": "https://www.threads.com/@momalexas/post/Dgu9UMJgUNP",
+      "timestamp": "2026-12-09T16:00:09+0000",
+      "metrics": {
+        "views": 10,
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 2
+    },
+    {
+      "id": "18159448663516036",
+      "text": "Handwriting practice that also builds confidence.\n\nOne page, three super words to trace:\n\"I am brave.\"\n\"I can try.\"\n\"I a",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvVVoiEYcg",
+      "timestamp": "2026-12-09T19:30:04+0000",
+      "metrics": {
+        "views": 8,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -36,12 +66,12 @@
       "engagement": 1
     },
     {
-      "id": "18126617699021798",
-      "text": "\"What do you want to be?\" is a confidence question in disguise.\n\nPeek inside our Little Professions Genius book for ages",
-      "permalink": "https://www.threads.com/@momalexas/post/DguzBN4AjwN",
-      "timestamp": "2026-12-09T14:30:11+0000",
+      "id": "17881764018573900",
+      "text": "Give your child the words for tricky moments.\n\nMatch each situation to a confident thought:\n\n- Stuck on a puzzle\n- Meeti",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvR59ADRWm",
+      "timestamp": "2026-12-09T19:00:04+0000",
       "metrics": {
-        "views": 0,
+        "views": 4,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -51,42 +81,12 @@
       "engagement": 1
     },
     {
-      "id": "18225737422342624",
-      "text": "Which one does NOT belong? Tell me your answer and why.\n\nThree of these show kids trying something new. One is just chil",
-      "permalink": "https://www.threads.com/@momalexas/post/Dguvo43EvQT",
-      "timestamp": "2026-12-09T14:00:39+0000",
+      "id": "18142945855729553",
+      "text": "Falling down is part of the story. Let your child see it.\n\nThis story sequencing page shows a nervous girl who tries, wo",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvOikCEiNZ",
+      "timestamp": "2026-12-09T18:30:40+0000",
       "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18048592898835804",
-      "text": "Oh no! The alphabet train lost some letters. 🚂\nYour child cuts the letter tiles and pastes them where they belong.\nA B ",
-      "permalink": "https://www.threads.com/@momalexas/post/DgusOkUgcKC",
-      "timestamp": "2026-12-09T13:30:50+0000",
-      "metrics": {
-        "views": 5,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "17902719078610703",
-      "text": "If your child could try one job for a day, which would they pick?\n\n1 Doctor\n2 Chef\n3 Firefighter\n4 Farmer\n\nPretend play ",
-      "permalink": "https://www.threads.com/@momalexas/post/DgusIhPkp6t",
-      "timestamp": "2026-12-09T13:30:01+0000",
-      "metrics": {
-        "views": 3,
+        "views": 6,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -98,85 +98,10 @@
   ],
   "recent_posts": [
     {
-      "id": "18111911974967053",
-      "text": "Can you guess who this brave helper is from 3 clues?\n\nSwipe for the clues, then drop your guess in the comments. No peek",
-      "permalink": "https://www.threads.com/@momalexas/post/Dgu2cvmiS2y",
-      "timestamp": "2026-12-09T15:00:09+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18126617699021798",
-      "text": "\"What do you want to be?\" is a confidence question in disguise.\n\nPeek inside our Little Professions Genius book for ages",
-      "permalink": "https://www.threads.com/@momalexas/post/DguzBN4AjwN",
-      "timestamp": "2026-12-09T14:30:11+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18096912650502766",
-      "text": "She wasn't upset about losing the game. She was upset because her sister hadn't noticed she was trying.\nThat's the thing",
-      "permalink": "https://www.threads.com/@momalexas/post/DguvrSSFHSQ",
-      "timestamp": "2026-12-09T14:01:31+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18225737422342624",
-      "text": "Which one does NOT belong? Tell me your answer and why.\n\nThree of these show kids trying something new. One is just chil",
-      "permalink": "https://www.threads.com/@momalexas/post/Dguvo43EvQT",
-      "timestamp": "2026-12-09T14:00:39+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18048592898835804",
-      "text": "Oh no! The alphabet train lost some letters. 🚂\nYour child cuts the letter tiles and pastes them where they belong.\nA B ",
-      "permalink": "https://www.threads.com/@momalexas/post/DgusOkUgcKC",
-      "timestamp": "2026-12-09T13:30:50+0000",
-      "metrics": {
-        "views": 5,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18007154619039092",
-      "text": "A small mystery can give a child a big job.\n\nChildren aged 5 to 8 often love being the one who gathers clues and makes t",
-      "permalink": "https://www.threads.com/@momalexas/post/DgusMDHgqx-",
-      "timestamp": "2026-12-09T13:30:30+0000",
+      "id": "17983797834135182",
+      "text": "Make up a word on your next car ride.\n\nSwap the first sound: cat, mat, zat, blat. Rhyming games for preschoolers need no",
+      "permalink": "https://www.threads.com/@momalexas/post/DgwMXKUD0QD",
+      "timestamp": "2026-12-10T03:30:52+0000",
       "metrics": {
         "views": 2,
         "likes": 0,
@@ -188,12 +113,57 @@
       "engagement": 0
     },
     {
-      "id": "17902719078610703",
-      "text": "If your child could try one job for a day, which would they pick?\n\n1 Doctor\n2 Chef\n3 Firefighter\n4 Farmer\n\nPretend play ",
-      "permalink": "https://www.threads.com/@momalexas/post/DgusIhPkp6t",
-      "timestamp": "2026-12-09T13:30:01+0000",
+      "id": "18182387389390340",
+      "text": "“I'm bored” might be the start of the game, not the end of it.\n\nIt's tempting to fix it fast. But a few quiet minutes ca",
+      "permalink": "https://www.threads.com/@momalexas/post/DgwB9RxDk7F",
+      "timestamp": "2026-12-10T01:59:57+0000",
       "metrics": {
-        "views": 3,
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18085332326372224",
+      "text": "Responsibility is a skill, not a personality trait.\n\nAt 5 to 7, many children can own one small job, like feeding a pet ",
+      "permalink": "https://www.threads.com/@momalexas/post/Dgv7KDqjs6R",
+      "timestamp": "2026-12-10T01:00:32+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17992377249089100",
+      "text": "Ask your child this one question tonight:\n\"What made you proud today?\"\n\nThen let them draw it and finish the sentence on",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvYwtkiZkk",
+      "timestamp": "2026-12-09T19:59:59+0000",
+      "metrics": {
+        "views": 7,
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 2
+    },
+    {
+      "id": "18159448663516036",
+      "text": "Handwriting practice that also builds confidence.\n\nOne page, three super words to trace:\n\"I am brave.\"\n\"I can try.\"\n\"I a",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvVVoiEYcg",
+      "timestamp": "2026-12-09T19:30:04+0000",
+      "metrics": {
+        "views": 8,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -203,27 +173,27 @@
       "engagement": 1
     },
     {
-      "id": "18134223484847127",
-      "text": "The walk to the park already has a game in it.\n\nPick a shape, a colour or a texture and let your child hunt for it along",
-      "permalink": "https://www.threads.com/@momalexas/post/Dguoyv_iCfE",
-      "timestamp": "2026-12-09T13:00:50+0000",
+      "id": "17881764018573900",
+      "text": "Give your child the words for tricky moments.\n\nMatch each situation to a confident thought:\n\n- Stuck on a puzzle\n- Meeti",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvR59ADRWm",
+      "timestamp": "2026-12-09T19:00:04+0000",
       "metrics": {
         "views": 4,
         "likes": 0,
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 0
+      "engagement": 1
     },
     {
-      "id": "18125246530962152",
-      "text": "A tiny journal for tiny brave moments.\n\nSwipe to peek inside our \"I Can Do It!\" pages for ages 5–7: draw a superpower, t",
-      "permalink": "https://www.threads.com/@momalexas/post/DguotjfAEL7",
-      "timestamp": "2026-12-09T13:00:07+0000",
+      "id": "18142945855729553",
+      "text": "Falling down is part of the story. Let your child see it.\n\nThis story sequencing page shows a nervous girl who tries, wo",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvOikCEiNZ",
+      "timestamp": "2026-12-09T18:30:40+0000",
       "metrics": {
-        "views": 1,
+        "views": 6,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -233,10 +203,10 @@
       "engagement": 1
     },
     {
-      "id": "18132857593640035",
-      "text": "Before you fix it, count to ten.\n\nWhen a 6-year-old is stuck on a puzzle or a shoelace, our instinct is to step in. Some",
-      "permalink": "https://www.threads.com/@momalexas/post/DguotL0j4Gf",
-      "timestamp": "2026-12-09T13:00:04+0000",
+      "id": "18184599742438003",
+      "text": "She came to me not crying, just quiet — that specific kind of quiet that means something happened.\nHer sister hadn't inc",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvF8unCTvy",
+      "timestamp": "2026-12-09T17:16:09+0000",
       "metrics": {
         "views": 1,
         "likes": 0,
@@ -246,6 +216,36 @@
         "shares": 0
       },
       "engagement": 0
+    },
+    {
+      "id": "18123818614752533",
+      "text": "One afternoon my two younger ones disappeared into a corner together — no assignment, no prompt from me.\nThe older one w",
+      "permalink": "https://www.threads.com/@momalexas/post/DgvERPXIK_E",
+      "timestamp": "2026-12-09T17:01:28+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18123008920782069",
+      "text": "Confidence grows when kids can SEE what they can already do.\n\nTry this 2-minute \"I can\" checklist for your 5–7 year old:",
+      "permalink": "https://www.threads.com/@momalexas/post/Dgu9UMJgUNP",
+      "timestamp": "2026-12-09T16:00:09+0000",
+      "metrics": {
+        "views": 10,
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 2
     }
   ]
 }
