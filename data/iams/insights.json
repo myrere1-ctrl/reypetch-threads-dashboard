@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-10T23:06:23.801Z",
+  "updated_at": "2026-12-11T12:08:12.409Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=-gXSBa3pQhkQ7kNvwH3VXGH&_nc_oc=AdqhXAaoW1dM6y5QM0WWtxnhl7dZ82Dh4DWsH6OKo6iQJuaTZy33WfvL-SsESyk_u9A&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Xx_fZe7P5PwP6pajtMAbkw&_nc_tpa=Q5bMBQKp6UkYlJU3MRTlR48PDWLJp_b2eOqoK-vIMnZCnYlzuhToUyjFg_vAIcbFgtFdqcji9aE__rnf7A&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWGkz6JpXv9s7YzYsmsAUtVcHP5TscEsw6AfOHS9YQ_Mw&oe=6B20F09E"
+    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=-gXSBa3pQhkQ7kNvwGJxEZw&_nc_oc=AdrqgYishcP6lXu-4u-It4zK6gvSmaMbGr38o6KLlpZ3XZX_iC95-WtbvrgIQDBqkCU&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=iMr13sv6TxYjT8sECYt97w&_nc_tpa=Q5bMBQLkzRNITfcAcLUuT_7hii-w7Sg40U6rLXTYN_bWAZqZgwlnOuQltMxczo4OM3DIGS2hKWLCeSbVRA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVpGSAnBPwIMpZk6uwPhZ_cPmPWK8QTsym-i_gSMOWyOw&oe=6B21D19E"
   },
   "summary": {
     "followers_count": 1401,
-    "views": 38,
-    "likes": 1,
+    "views": 17,
+    "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 29,
-    "engagement_rate": 76.32,
+    "engagement_rate": 170.59,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -52,6 +52,21 @@
       "engagement": 7
     },
     {
+      "id": "18124672517278731",
+      "text": "I just realized I've lived on the Gold Coast for years and I still get a little reset by the coastline on a random Tuesd",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgzCUg9lpSY",
+      "timestamp": "2026-12-11T06:01:23+0000",
+      "metrics": {
+        "views": 24,
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 3
+    },
+    {
       "id": "17984877707914305",
       "text": "Unpopular opinion: skipping the main tourist trail in Spain is actually the move — not because it's \"more authentic,\" bu",
       "permalink": "https://www.threads.com/@iams_ichi/post/DghcOBilh_y",
@@ -80,24 +95,54 @@
         "shares": 0
       },
       "engagement": 2
+    }
+  ],
+  "recent_posts": [
+    {
+      "id": "18341409904302751",
+      "text": "Barcelona is loud in the best and worst way for an introvert.\nFound my reset at 7am — empty side streets near El Born, c",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgzdylqnJmC",
+      "timestamp": "2026-12-11T10:01:25+0000",
+      "metrics": {
+        "views": 13,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
-      "id": "18123264461517710",
-      "text": "Everyone told me Melbourne was expensive and overwhelming — but that's not really the full story.\nIt's expensive if you ",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgcuHDAINpk",
-      "timestamp": "2026-12-02T14:01:31+0000",
+      "id": "18124672517278731",
+      "text": "I just realized I've lived on the Gold Coast for years and I still get a little reset by the coastline on a random Tuesd",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgzCUg9lpSY",
+      "timestamp": "2026-12-11T06:01:23+0000",
       "metrics": {
-        "views": 8,
-        "likes": 1,
+        "views": 24,
+        "likes": 2,
         "replies": 1,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 2
-    }
-  ],
-  "recent_posts": [
+      "engagement": 3
+    },
+    {
+      "id": "18003454215048616",
+      "text": "Koyo season and every viewpoint in Kyoto has a crowd three people deep.\nFound a small side path nobody was taking — just",
+      "permalink": "https://www.threads.com/@iams_ichi/post/Dgym2WTkR1B",
+      "timestamp": "2026-12-11T02:01:21+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18456826312133045",
       "text": "People say the GC coastline walk is just for tourists with nowhere to be.\nBestie, I live here and I still do it on a Tue",
@@ -119,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dgw4_S_m0j6",
       "timestamp": "2026-12-10T10:01:21+0000",
       "metrics": {
-        "views": 16,
+        "views": 19,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -195,51 +240,6 @@
       "timestamp": "2026-12-09T06:01:21+0000",
       "metrics": {
         "views": 10,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "17916750480595985",
-      "text": "Rotenburo in the mountains — open-air onsen, snow on the edges, silence except for the water.\nThat specific kind of stil",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgtdRLloO5R",
-      "timestamp": "2026-12-09T02:01:27+0000",
-      "metrics": {
-        "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18000679359103102",
-      "text": "Library  time",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgtYLP7iOoX",
-      "timestamp": "2026-12-09T01:18:21+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18122310221608911",
-      "text": "Hinterland lunch: a pie from a bakery van parked on the roadside, eaten leaning against the car.\nDinner: a degustation a",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DgsK4CVGzZU",
-      "timestamp": "2026-12-08T14:01:27+0000",
-      "metrics": {
-        "views": 3,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
