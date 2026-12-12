@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-11T12:08:12.409Z",
+  "updated_at": "2026-12-12T05:57:57.606Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=-gXSBa3pQhkQ7kNvwGJxEZw&_nc_oc=AdrqgYishcP6lXu-4u-It4zK6gvSmaMbGr38o6KLlpZ3XZX_iC95-WtbvrgIQDBqkCU&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=iMr13sv6TxYjT8sECYt97w&_nc_tpa=Q5bMBQLkzRNITfcAcLUuT_7hii-w7Sg40U6rLXTYN_bWAZqZgwlnOuQltMxczo4OM3DIGS2hKWLCeSbVRA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVpGSAnBPwIMpZk6uwPhZ_cPmPWK8QTsym-i_gSMOWyOw&oe=6B21D19E"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=-gXSBa3pQhkQ7kNvwFeuB2F&_nc_oc=AdqD03vSYkQCXk2OU-kodRRNJM8FuHrWiUxRmv9dkA3ouvxZTzLVtKXU8vsPp59szGQ&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=IbyHL2DrwKUHA1twQHzLPQ&_nc_tpa=Q5bMBQK7RhF3zghsEdVav1xImfLMdTTI07X8u-T02jZfcn0SoCbigJy_-GoqrJPp3_JxTJkzOsyvnHgidA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUkwS0cyvXg5aFyF1--VYhsoCULwpO_OkpddFtapP1XYA&oe=6B22B29E"
   },
   "summary": {
     "followers_count": 1401,
-    "views": 17,
+    "views": 57,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 29,
-    "engagement_rate": 170.59,
+    "engagement_total": 19,
+    "engagement_rate": 33.33,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -37,44 +37,14 @@
       "engagement": 7
     },
     {
-      "id": "18031669277697254",
-      "text": "People say the Gold Coast coastline is overcrowded and touristy — but that's really just one stretch of it.\nWalk past th",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DghAvywlWtY",
-      "timestamp": "2026-12-04T06:01:19+0000",
-      "metrics": {
-        "views": 31,
-        "likes": 4,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 7
-    },
-    {
       "id": "18124672517278731",
       "text": "I just realized I've lived on the Gold Coast for years and I still get a little reset by the coastline on a random Tuesd",
       "permalink": "https://www.threads.com/@iams_ichi/post/DgzCUg9lpSY",
       "timestamp": "2026-12-11T06:01:23+0000",
       "metrics": {
-        "views": 24,
+        "views": 26,
         "likes": 2,
         "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 3
-    },
-    {
-      "id": "17984877707914305",
-      "text": "Unpopular opinion: skipping the main tourist trail in Spain is actually the move — not because it's \"more authentic,\" bu",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DghcOBilh_y",
-      "timestamp": "2026-12-04T10:01:23+0000",
-      "metrics": {
-        "views": 18,
-        "likes": 1,
-        "replies": 2,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
@@ -95,9 +65,84 @@
         "shares": 0
       },
       "engagement": 2
+    },
+    {
+      "id": "18000221306844558",
+      "text": "People say road-tripping through Victoria is exhausting — too much ground, too spread out.\nHonestly the drive IS the poi",
+      "permalink": "https://www.threads.com/@iams_ichi/post/Dgz5QDUFC0t",
+      "timestamp": "2026-12-11T14:01:22+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "18124248590280657",
+      "text": "Mid-property check at a COA site somewhere between nowhere and further nowhere, and the wifi just gave up entirely.\nEati",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DgwdhYIlBpS",
+      "timestamp": "2026-12-10T06:01:21+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
     }
   ],
   "recent_posts": [
+    {
+      "id": "18100728128477155",
+      "text": "Hyams Beach in Jervis Bay still lives in my head rent free 🏖️ The sand is so white it actually squeaks under my feet, a",
+      "permalink": "https://www.threads.com/@iams_ichi/post/Dg1RPf3DgbU",
+      "timestamp": "2026-12-12T02:49:47+0000",
+      "metrics": {
+        "views": 20,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18194964118362258",
+      "text": "Melbourne coffee hunt led me to Brother Baba Budan on Little Bourke St and yes, the chairs really are on the ceiling 😍 ",
+      "permalink": "https://www.threads.com/@iams_ichi/post/Dg0zweSDmVu",
+      "timestamp": "2026-12-11T22:32:07+0000",
+      "metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18000221306844558",
+      "text": "People say road-tripping through Victoria is exhausting — too much ground, too spread out.\nHonestly the drive IS the poi",
+      "permalink": "https://www.threads.com/@iams_ichi/post/Dgz5QDUFC0t",
+      "timestamp": "2026-12-11T14:01:22+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
     {
       "id": "18341409904302751",
       "text": "Barcelona is loud in the best and worst way for an introvert.\nFound my reset at 7am — empty side streets near El Born, c",
@@ -119,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DgzCUg9lpSY",
       "timestamp": "2026-12-11T06:01:23+0000",
       "metrics": {
-        "views": 24,
+        "views": 26,
         "likes": 2,
         "replies": 1,
         "reposts": 0,
@@ -202,51 +247,6 @@
         "shares": 0
       },
       "engagement": 0
-    },
-    {
-      "id": "18362274742175353",
-      "text": "Gold Coast coffee culture is genuinely underrated — not because it's trying to be Melbourne, but because it's not.\nSmall",
-      "permalink": "https://www.threads.com/@iams_ichi/post/Dguvqw8lpeV",
-      "timestamp": "2026-12-09T14:01:27+0000",
-      "metrics": {
-        "views": 8,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18039090512852133",
-      "text": "Rue Mouffetard on a quiet morning — before the market crowd arrives — is a completely different street.\nJust a few local",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DguUMaSFbOt",
-      "timestamp": "2026-12-09T10:01:22+0000",
-      "metrics": {
-        "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18146839135613308",
-      "text": "The outback doesn't ease you in.\nOne minute it's just dry scrub, then suddenly you're small in a way that's hard to expl",
-      "permalink": "https://www.threads.com/@iams_ichi/post/Dgt4ua0lut2",
-      "timestamp": "2026-12-09T06:01:21+0000",
-      "metrics": {
-        "views": 10,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
     }
   ]
 }
