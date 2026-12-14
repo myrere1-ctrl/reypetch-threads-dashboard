@@ -1,54 +1,39 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-14T02:01:40.468Z",
+  "updated_at": "2026-12-14T17:42:52.906Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=4YPaQZG5tBQQ7kNvwHrlO9-&_nc_oc=Adqv45Mj0eqElGxEtbc4oIwzXEYGRQ0HjBBosROhsctJm5DatdbCITYoqQ1YIXL-luY&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Ha20BMJYUDX8xd5BtQhA2g&_nc_tpa=Q5bMBQKoXgrefMFiKjIi0nHL9KViVkyKbia9vEeQ3hXQie6V-P3JPBp1rlziTQXQrT3aeWJjyj3uFgRBWw&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUxX8KzjEC5jRUX555B5kJ9dsdy6F9fC2rATrY10kd6UA&oe=6B25330A"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=4YPaQZG5tBQQ7kNvwHq181h&_nc_oc=AdqyMzg_sjaFsktbFKvSBltAjLe060NFqNBJ3mw3t0wEwxJhCMhcESsxbfCeIsQF-oY&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=-YbUAgkXwVzrGSlYMcOZ3w&_nc_tpa=Q5bMBQLY3_Djfr9-36EoRjMjjfJBO4VRq9Q9SiN5I_QFOMJJwaUok_Lgypm7oxm1QqPqLZYDPts3Ua6N1Q&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX8Qs1cJEoVs-ApwTp5iOa6ye9dKj_RadFfeHqpHvw4Uw&oe=6B26140A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 74,
-    "likes": 0,
+    "views": 183,
+    "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 0,
-    "engagement_rate": 0,
+    "engagement_total": 2,
+    "engagement_rate": 1.09,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
     {
-      "id": "18366361771222410",
-      "text": "Kids absorb grammar rules the same way they absorb accents — through exposure and repetition, long before anyone explain",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg6ApcCmu7g",
-      "timestamp": "2026-12-13T23:01:27+0000",
+      "id": "18081912989450647",
+      "text": "Grammar doesn't click the moment it's explained — it clicks after the tenth time a kid has heard it, used it, and not ev",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg7Z6EjID_S",
+      "timestamp": "2026-12-14T12:01:26+0000",
       "metrics": {
-        "views": 7,
-        "likes": 0,
+        "views": 109,
+        "likes": 1,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 0
-    },
-    {
-      "id": "18380464681213207",
-      "text": "Write a sentence on an index card, cut it into words, toss them in a cup.\nSummer shake-up: whoever unscrambles it fastes",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg5sCP3D49b",
-      "timestamp": "2026-12-13T20:01:21+0000",
-      "metrics": {
-        "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
+      "engagement": 1
     },
     {
       "id": "18212089684329596",
@@ -56,7 +41,22 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/Dg5XcTUlBLP",
       "timestamp": "2026-12-13T17:01:24+0000",
       "metrics": {
-        "views": 9,
+        "views": 12,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "18117219295886805",
+      "text": "Kids don't learn grammar by memorizing rules — they learn it by bumping into the same pattern so many times it starts to",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg78PgKkd7f",
+      "timestamp": "2026-12-14T17:01:27+0000",
+      "metrics": {
+        "views": 20,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -66,12 +66,12 @@
       "engagement": 0
     },
     {
-      "id": "17983324547917893",
-      "text": "Scramble a sentence on sticky notes — one word per note, stuck to the fridge.\nTheir job: put it back in the right order ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg5C2INm8s5",
-      "timestamp": "2026-12-13T14:01:26+0000",
+      "id": "17965530081257562",
+      "text": "Grammar study notes are tricky to design — too dense and kids tune out, too sparse and there's nothing to return to.\nThe",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg7npDMoKZQ",
+      "timestamp": "2026-12-14T14:01:26+0000",
       "metrics": {
-        "views": 6,
+        "views": 18,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -81,12 +81,12 @@
       "engagement": 0
     },
     {
-      "id": "18158092792535964",
-      "text": "Grab a magazine or old newspaper. Let them tear out any words they can read.\nMake a pile. No order, no goal — just: can ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg41GvaFnJp",
-      "timestamp": "2026-12-13T12:01:22+0000",
+      "id": "17918443584503285",
+      "text": "A kid who cries over something small isn't being dramatic.\nThey're usually carrying something bigger that hasn't had a w",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg6-biWFXkg",
+      "timestamp": "2026-12-14T08:01:20+0000",
       "metrics": {
-        "views": 23,
+        "views": 30,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -98,12 +98,72 @@
   ],
   "recent_posts": [
     {
+      "id": "18117219295886805",
+      "text": "Kids don't learn grammar by memorizing rules — they learn it by bumping into the same pattern so many times it starts to",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg78PgKkd7f",
+      "timestamp": "2026-12-14T17:01:27+0000",
+      "metrics": {
+        "views": 20,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17965530081257562",
+      "text": "Grammar study notes are tricky to design — too dense and kids tune out, too sparse and there's nothing to return to.\nThe",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg7npDMoKZQ",
+      "timestamp": "2026-12-14T14:01:26+0000",
+      "metrics": {
+        "views": 18,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18081912989450647",
+      "text": "Grammar doesn't click the moment it's explained — it clicks after the tenth time a kid has heard it, used it, and not ev",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg7Z6EjID_S",
+      "timestamp": "2026-12-14T12:01:26+0000",
+      "metrics": {
+        "views": 109,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "17918443584503285",
+      "text": "A kid who cries over something small isn't being dramatic.\nThey're usually carrying something bigger that hasn't had a w",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg6-biWFXkg",
+      "timestamp": "2026-12-14T08:01:20+0000",
+      "metrics": {
+        "views": 30,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18366361771222410",
       "text": "Kids absorb grammar rules the same way they absorb accents — through exposure and repetition, long before anyone explain",
       "permalink": "https://www.threads.com/@thelittlechicco/post/Dg6ApcCmu7g",
       "timestamp": "2026-12-13T23:01:27+0000",
       "metrics": {
-        "views": 7,
+        "views": 8,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -133,14 +193,14 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/Dg5XcTUlBLP",
       "timestamp": "2026-12-13T17:01:24+0000",
       "metrics": {
-        "views": 9,
-        "likes": 0,
+        "views": 12,
+        "likes": 1,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 0
+      "engagement": 1
     },
     {
       "id": "17983324547917893",
@@ -179,66 +239,6 @@
       "timestamp": "2026-12-13T08:01:20+0000",
       "metrics": {
         "views": 18,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18019973627975935",
-      "text": "When a kid shuts down mid-task, the instinct is to push through it.\nSometimes the better move is just to sit nearby and ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg3b2qjmsLA",
-      "timestamp": "2026-12-12T23:01:28+0000",
-      "metrics": {
-        "views": 10,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17935788159428239",
-      "text": "The tricky part of designing for early English learners isn't the vocabulary — it's the pacing.\nIntroduce too much at on",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg3HPQ3o4XT",
-      "timestamp": "2026-12-12T20:01:21+0000",
-      "metrics": {
-        "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18426603910154426",
-      "text": "Write one sentence on a strip of paper — something simple, like 'The cat sits here.' Cut the words apart, mix them up, h",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg20UjIFqr9",
-      "timestamp": "2026-12-12T17:16:02+0000",
-      "metrics": {
-        "views": 18,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18023526617950858",
-      "text": "Write a sentence on a strip of paper — something simple, like 'The cat sits on the mat.'\nCut it into individual words, m",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg2ypKuFvnF",
-      "timestamp": "2026-12-12T17:01:22+0000",
-      "metrics": {
-        "views": 14,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
