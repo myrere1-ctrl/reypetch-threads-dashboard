@@ -1,21 +1,21 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-13T10:04:17.507Z",
+  "updated_at": "2026-12-14T02:00:53.557Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=hivR9dQ2IxQQ7kNvwFROS-6&_nc_oc=AdowVfP9mSOVYdMyzgja8xkO0QdfGSOBYYJDoHgUUoc03bKI9wQ0uSjxaUi6S-Xcu_g&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=2M4idlTf_oX1tHSR_DVLMA&_nc_tpa=Q5bMBQIo1jhhEqbuAG-QGsyaQndNufCqj-uZWtd7gwy_jZarvflCCI7kX_QIKNdRiuiqph7U0SZUKh95Ew&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU3RLMNXUGghCUqTEt3-KFpVRDstqVFzYSdlU0PxDbUrw&oe=6B242DD3"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=hivR9dQ2IxQQ7kNvwHbmUyA&_nc_oc=AdoYqDaKwqeqO_iZcVmukGL7ydok7QrRHqWi1vk1sFtoofvOWfCDrF7CkmrTWGAf6p0&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=B3VItg47QjCy1iVOJs1_AQ&_nc_tpa=Q5bMBQLcY17_GExQQjOkwGfkZ60KDJthU8TL6HhYUS7F8uV3AYTTsUMWQROaqqq6KUaNaczhxVccYBCmgw&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXUaAsc7UnLCdUeN4PuehZVwR2UuqRWkMe4IusP7NJTiQ&oe=6B250ED3"
   },
   "summary": {
-    "followers_count": 10,
-    "views": 0,
+    "followers_count": 11,
+    "views": 9,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 5,
-    "engagement_rate": 0,
+    "engagement_rate": 55.56,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -26,7 +26,7 @@
       "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg0G_ulmmjF",
       "timestamp": "2026-12-11T16:01:29+0000",
       "metrics": {
-        "views": 19,
+        "views": 20,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -98,12 +98,42 @@
   ],
   "recent_posts": [
     {
+      "id": "18148446724607919",
+      "text": "Nunggu jawaban doa yang kayaknya... lama banget nggak dateng itu melelahkan banget.\nAku pernah di titik overthinking: \"u",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg6OY1tCSpU",
+      "timestamp": "2026-12-14T01:01:32+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18115307615238399",
+      "text": "Kenapa tiap ngerasa jauh dari Allah, yang paling susah justru mulai lagi?\nAku lagi ngerasain itu. Dan yang akhirnya nolo",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg55zwzGq92",
+      "timestamp": "2026-12-13T22:01:42+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18010474280791563",
       "text": "3 bentuk istighfar yang aku rasain beda efeknya (yang ke-3 paling sering aku skip):\n1. Istighfar setelah sholat — jadi k",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg0G_ulmmjF",
       "timestamp": "2026-12-11T16:01:29+0000",
       "metrics": {
-        "views": 19,
+        "views": 20,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -207,36 +237,6 @@
       "text": "Pernah ngerasa makin banyak usaha, makin buntu hasilnya?\nAku pernah di titik itu — dan yang bikin aku \"napas\" lagi justr",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DgyLZgCo_C9",
       "timestamp": "2026-12-10T22:01:30+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17983708296158163",
-      "text": "Nenek aku selalu bilang — kalau lagi ngerasa tenggelam banget, baca Doa Nabi Yunus.\nDulu aku kira itu doa khusus situasi",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgxiNyAkQbi",
-      "timestamp": "2026-12-10T16:01:37+0000",
-      "metrics": {
-        "views": 13,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17989942914103241",
-      "text": "Dulu aku mikir Surat Yasin itu \"khusus\" dibaca waktu ada yang meninggal — baru dibuka kalau ada keperluan itu.\nTernyata.",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgxX5IAG0TR",
-      "timestamp": "2026-12-10T14:31:24+0000",
       "metrics": {
         "views": 0,
         "likes": 0,
