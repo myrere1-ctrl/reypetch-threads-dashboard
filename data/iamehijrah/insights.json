@@ -1,25 +1,55 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-14T17:41:55.507Z",
+  "updated_at": "2026-12-15T14:10:45.466Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=ORynj-t_n-UQ7kNvwHMix-K&_nc_oc=AdpbTQBor9iM1X2okppTsJqRRttK9OJLVZUj3KHEU0Mvi1SpTCEME9RIEKQuCHoPK5I&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=-9WiGhj65P1M_QhPutOyPA&_nc_tpa=Q5bMBQJPv9Lh6gCgLqDRpF9sLGpdz3g0N0IU2GgBT_OIFr1u8q3J-OE4q55mBVF-HYaBYYhj2c_EEQBxLQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV0xBZaDmGUknk2VwDql5d7z7pNUKfXVQcOhwqPNNieRw&oe=6B25EFD3"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=ORynj-t_n-UQ7kNvwEl9AlF&_nc_oc=AdqN9qauf5mV3H4BXRqYJizEj-AvOKEVt8AAAKQVr0xftQxgnCnDrXerefPUbL8K6TM&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=PjsRqYt4tl7W8KNb3X2gpA&_nc_tpa=Q5bMBQLHwsyXhnNn6KjlhGuU3to6OwTQXQ08L3i8XL5Aw2JptnQhbDFR_jWOoc5mwGcKgU8khqW-mzlR3A&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV5KMGNxXv7fLQ99FpPIVY1bgS_Fa1J-K54E7WVpgtizA&oe=6B270913"
   },
   "summary": {
     "followers_count": 11,
-    "views": 127,
-    "likes": 1,
+    "views": 30,
+    "likes": 2,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 5,
-    "engagement_rate": 3.94,
+    "engagement_total": 7,
+    "engagement_rate": 23.33,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18656875831001844",
+      "text": "Nenek aku selalu bilang, tidur itu jangan sampai Ayat Kursi belum dibaca.\nDulu aku anggap kebiasaan lama. Sekarang aku n",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg97R_skZ7z",
+      "timestamp": "2026-12-15T11:31:32+0000",
+      "metrics": {
+        "views": 10,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "17870604366677491",
+      "text": "Malam ini aku nanya ke diri sendiri — Al-Waqiah aku baca karena apa?\nKarena rutinitas? Karena takut kekurangan? Atau ben",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg9mqblEShU",
+      "timestamp": "2026-12-15T08:31:22+0000",
+      "metrics": {
+        "views": 14,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
     {
       "id": "17912895819672819",
       "text": "Ada satu surat yang katanya \"jantungnya Al-Quran\" — tapi aku baru beneran ngerasa bedanya setelah baca pelan-pelan, buka",
@@ -64,39 +94,99 @@
         "shares": 0
       },
       "engagement": 1
-    },
-    {
-      "id": "18102758561439209",
-      "text": "Dulu aku mikir Al-Waqiah itu \"surat rezeki\" — jadi bacanya kalau lagi butuh sesuatu aja.\nTernyata yang aku rasain sekara",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DgzyaLym-U_",
-      "timestamp": "2026-12-11T13:01:36+0000",
-      "metrics": {
-        "views": 23,
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "17959785768339991",
-      "text": "Unpopular opinion: ikhlas itu bukan soal nggak ngerasa apa-apa — tapi tetap jalan meski hati masih berat.\nAku lama bange",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dgy-5nmm3AW",
-      "timestamp": "2026-12-11T05:31:30+0000",
-      "metrics": {
-        "views": 6,
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
     }
   ],
   "recent_posts": [
+    {
+      "id": "18140607128496048",
+      "text": "Kata nenek aku, istighfar itu bukan cuma buat yang ngerasa berdosa besar.\nBeliau bilang: biasain di setiap nafas, di set",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg-Fl1EIDpx",
+      "timestamp": "2026-12-15T13:01:37+0000",
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18656875831001844",
+      "text": "Nenek aku selalu bilang, tidur itu jangan sampai Ayat Kursi belum dibaca.\nDulu aku anggap kebiasaan lama. Sekarang aku n",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg97R_skZ7z",
+      "timestamp": "2026-12-15T11:31:32+0000",
+      "metrics": {
+        "views": 10,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "17870604366677491",
+      "text": "Malam ini aku nanya ke diri sendiri — Al-Waqiah aku baca karena apa?\nKarena rutinitas? Karena takut kekurangan? Atau ben",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg9mqblEShU",
+      "timestamp": "2026-12-15T08:31:22+0000",
+      "metrics": {
+        "views": 14,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "18118845824145911",
+      "text": "Ibu aku selalu bilang, sebelum niat Umroh dikuatin — pastiin hatinya bersih dulu dari yang mengganjal.\nDulu aku anggap i",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg9SFOeDmX1",
+      "timestamp": "2026-12-15T05:31:32+0000",
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18123812285469099",
+      "text": "Lagi muhasabah diri, terus takut sama yang ketemu?\nAku pernah nggak berani jujur sama diri sendiri — karena hasilnya men",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg8zLVFIfU0",
+      "timestamp": "2026-12-15T01:01:29+0000",
+      "metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17924139720531642",
+      "text": "Unpopular opinion: doa bukan untuk nunggu cemas hilang — tapi supaya aku kuat nahan cemasnya.\nAku kerap salah ekspektasi",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg8emYQlhUA",
+      "timestamp": "2026-12-14T22:01:40+0000",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18025963937730382",
       "text": "Pernah nggak, lagi overwhelmed banget — terus mulut keluar sendiri kalimat itu?\nLa hawla wala quwwata illa billah.\nBukan",
@@ -149,96 +239,6 @@
       "timestamp": "2026-12-14T11:31:26+0000",
       "metrics": {
         "views": 24,
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18124486441758376",
-      "text": "Jarang yang tau — rindu Tanah Suci bisa jadi bentuk doa yang paling tulus.\nAku mulai rutin baca Surat Al-Fajr setiap hab",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg7B5OqG75I",
-      "timestamp": "2026-12-14T08:31:35+0000",
-      "metrics": {
-        "views": 31,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18141222007569804",
-      "text": "Dulu aku mikir takdir itu artinya \"udah diatur, jadi ngapain usaha keras?\" — salah banget ternyata.\nJustru setelah belaj",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg6ybJlDuNs",
-      "timestamp": "2026-12-14T06:16:27+0000",
-      "metrics": {
-        "views": 11,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18148446724607919",
-      "text": "Nunggu jawaban doa yang kayaknya... lama banget nggak dateng itu melelahkan banget.\nAku pernah di titik overthinking: \"u",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg6OY1tCSpU",
-      "timestamp": "2026-12-14T01:01:32+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18115307615238399",
-      "text": "Kenapa tiap ngerasa jauh dari Allah, yang paling susah justru mulai lagi?\nAku lagi ngerasain itu. Dan yang akhirnya nolo",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg55zwzGq92",
-      "timestamp": "2026-12-13T22:01:42+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18010474280791563",
-      "text": "3 bentuk istighfar yang aku rasain beda efeknya (yang ke-3 paling sering aku skip):\n1. Istighfar setelah sholat — jadi k",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg0G_ulmmjF",
-      "timestamp": "2026-12-11T16:01:29+0000",
-      "metrics": {
-        "views": 20,
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "17909669829349688",
-      "text": "Dulu aku mikir Ayat Kursi itu \"doa perlindungan\" — dibaca kalau takut, gelap, atau mau tidur aja.\nTernyata yang aku rasa",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dgz8sbiFvZ1",
-      "timestamp": "2026-12-11T14:31:28+0000",
-      "metrics": {
-        "views": 21,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
