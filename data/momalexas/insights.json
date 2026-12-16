@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-15T14:11:17.449Z",
+  "updated_at": "2026-12-16T07:03:10.661Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=uNCSJG6BqvAQ7kNvwHqJLxY&_nc_oc=AdpWz2IPKAHjm8tfCCdJuID3TtId8zabnYbU7KQnC1ArZ_G2BiaIHyqE9pLn__BK2Jo&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=dboLg9IDr-9jPwIeLtmjrA&_nc_tpa=Q5bMBQIEYrqJgVurNWpj6n2llJHmk2kjTwUxKHE7Ra9_Qx7yIssBZO2IrMqZAc6-rgXfaqQ6x-C2J-r4Sw&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW0o2z_puSUspLZu2yHNfSg-WqIx6-eq-mR6EusYmH-2w&oe=6B2712DD"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=uNCSJG6BqvAQ7kNvwFn7EYR&_nc_oc=Adrt2_WbmzP70pSn0TqpFVPjkcfk_33ZmxGJ6jg_f0Ge2f2RSUS3waXi4gY4aZMGhbI&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=y0E7BMzArRdqgvMhDUpXmw&_nc_tpa=Q5bMBQLSTDvxXassXiNoQW_aA5NNKxJpY5ZCKLqbASqW2MI2Rpal63IzMLcOgFumNr131kiXbxh2ru8PzQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU5Hb8HyooTygFKNPjZSAYP9E7rPYQCu-Aj-nvWtVRh4g&oe=6B27F3DD"
   },
   "summary": {
     "followers_count": 106,
-    "views": 0,
-    "likes": 0,
+    "views": 9,
+    "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 11,
-    "engagement_rate": 0,
+    "engagement_total": 10,
+    "engagement_rate": 111.11,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -98,12 +98,27 @@
   ],
   "recent_posts": [
     {
+      "id": "18124978657985583",
+      "text": "She wasn't crying — she was just very still, holding the book, not ready to talk.\nI almost filled the silence. Almost.\nS",
+      "permalink": "https://www.threads.com/@momalexas/post/Dg-hCK0HLl7",
+      "timestamp": "2026-12-15T17:01:25+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18159035218529913",
       "text": "When my youngest was first learning letters, I kept making it into a moment.\nLike it had to feel significant, had to loo",
       "permalink": "https://www.threads.com/@momalexas/post/Dg-MbrzkWoa",
       "timestamp": "2026-12-15T14:01:24+0000",
       "metrics": {
-        "views": 0,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-11T20:00:15+0000",
       "metrics": {
         "views": 5,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "18138332426491930",
-      "text": "Every morning, Poppy checks her Feelings Weather.\n\nSome days she's sunny. Some days she's a little stormy. And both are ",
-      "permalink": "https://www.threads.com/@momalexas/post/Dg0bfwNgjF_",
-      "timestamp": "2026-12-11T19:00:05+0000",
-      "metrics": {
-        "views": 3,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
