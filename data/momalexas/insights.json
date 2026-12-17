@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-17T13:29:18.725Z",
+  "updated_at": "2026-12-17T19:08:37.143Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=uNCSJG6BqvAQ7kNvwEm8at3&_nc_oc=Adp2v2JEiixxNSjhM_-nszi90ExTgqUQGCxirl10bMmekwagQP3nnZYjmt5XkxvXN-8&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=3xiS18ju5WloaFOBgNnd-w&_nc_tpa=Q5bMBQIUdORQWMQH-P1Z_lh1CvHeZoIaz9Y0aiDlqLN0GzYsMuIFUpYytS3IsOnH8dWO84jipuS5PrQSWA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU20MawJONthHy3BpYILIebebvhS9ycBkYJlc5hvO5yPQ&oe=6B29B5DD"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=uNCSJG6BqvAQ7kNvwFjTEAN&_nc_oc=Adp9ammY9Vw1yC7fylEvOoNmrJG-Nyh-ONThOPhfWoGTqaHG2VK27gJsH_WGEyf2Urw&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=kK3ar-SG5AyCeP52K5WxIQ&_nc_tpa=Q5bMBQKlzu0qkFcK54FRjHnpkB_imLiz9isue6dVomrwUcoJ2ULGNpjDrBlkRC5XhC2lzl5xspbtx7YW9g&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXTQIqE7fsdRAOWR4f1f98gnE5JyzEsqtEWUenmCR57mg&oe=6B29EE1D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 5,
+    "views": 20,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 10,
-    "engagement_rate": 200,
+    "engagement_total": 9,
+    "engagement_rate": 45,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -97,6 +97,51 @@
     }
   ],
   "recent_posts": [
+    {
+      "id": "18181083031489512",
+      "text": "She came to me angry — stomping, loud, certain she was mad about the game.\nBut when I just sat with her instead of solvi",
+      "permalink": "https://www.threads.com/@momalexas/post/DhDqoWQm7to",
+      "timestamp": "2026-12-17T17:01:29+0000",
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18025815590730917",
+      "text": "Rainy afternoons used to make me anxious — like I had to fill the time or I was failing somehow.\nThe ones I remember bes",
+      "permalink": "https://www.threads.com/@momalexas/post/DhDXsyClkLz",
+      "timestamp": "2026-12-17T14:16:03+0000",
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17971474686249487",
+      "text": "Rainy afternoon, restless energy, and she wanted to decide what we did next.\nI almost took over — I had a plan already f",
+      "permalink": "https://www.threads.com/@momalexas/post/DhDWA9gIQ1N",
+      "timestamp": "2026-12-17T14:01:20+0000",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "17942500620127330",
       "text": "There was a phase where I felt guilty every time the house went quiet.\nLike quiet meant I was missing something, not doi",
@@ -194,51 +239,6 @@
       "timestamp": "2026-12-13T17:01:22+0000",
       "metrics": {
         "views": 2,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18360986158171543",
-      "text": "Holiday break coming, and I kept thinking about those long middle hours — not morning, not evening, just that stretch wh",
-      "permalink": "https://www.threads.com/@momalexas/post/Dg5C1eaIfr7",
-      "timestamp": "2026-12-13T14:01:21+0000",
-      "metrics": {
-        "views": 2,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18030627134948618",
-      "text": "I used to step in the moment she hesitated — filling the silence before she even had a chance to find her own answer.\nTh",
-      "permalink": "https://www.threads.com/@momalexas/post/Dg2yo78G4oD",
-      "timestamp": "2026-12-12T17:01:21+0000",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18148230877525277",
-      "text": "There was a rainy afternoon I let guilt make the decisions.\nShe was restless, I was tired, and I said yes to the screen ",
-      "permalink": "https://www.threads.com/@momalexas/post/Dg2eDwcGwBX",
-      "timestamp": "2026-12-12T14:01:30+0000",
-      "metrics": {
-        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
