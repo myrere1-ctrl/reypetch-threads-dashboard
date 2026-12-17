@@ -1,21 +1,21 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-16T18:07:11.588Z",
+  "updated_at": "2026-12-17T00:20:32.583Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=ORynj-t_n-UQ7kNvwE5LeCR&_nc_oc=AdrQMhn9QX2fNocb60dVwPA9XMitIaXO6L5S-yi5TVlSrJ0EFeK-MuqnOPqtVhp7AsQ&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=mEBnIQGXAvC0PLOQnf8QPA&_nc_tpa=Q5bMBQKLNnS3E3no5lpk8pIocLQJczWBwdXlPqHGEeyqZkMjj_KpSxkr4SFHwGJ1PPhetOVYreTjMos42A&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUmth9fyJOt6tgwtgMajNAFIroesDqLPQRKeM-h-8VBVQ&oe=6B2892D3"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=ORynj-t_n-UQ7kNvwF0GSP9&_nc_oc=AdoCabmt6p7nt29phWcErVswn3_kcOgWHoKpXPfo4x1sdWF_ofiMgBJ4pRpY0hrepUM&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=GdXJvWo7jpYbKTW7cmPY1Q&_nc_tpa=Q5bMBQJE-Ecyf9gmqCWeCNwFGtd7Fu2FXMbEuFCM5ZvcDXKr1wWJQleolTBVVici2ULeXOJOZoYTU_oxwQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUdCFgphp4YssFsspzvlmjdndj0miYYLtctERj8g0ycWg&oe=6B290353"
   },
   "summary": {
     "followers_count": 11,
-    "views": 14,
+    "views": 27,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 7,
-    "engagement_rate": 50,
+    "engagement_total": 6,
+    "engagement_rate": 22.22,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -97,6 +97,21 @@
     }
   ],
   "recent_posts": [
+    {
+      "id": "18025768112730994",
+      "text": "3 amalan yang aku peluk tiap kali doa rasanya lama banget dijawab:\n1. Istighfar — entah kenapa habis ini hati jadi lebih",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhBoN3fgawU",
+      "timestamp": "2026-12-16T22:01:55+0000",
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18136982101689152",
       "text": "Malam ini aku nanya ke diri sendiri — aku sabar, atau aku cuma diam karena capek?\nDua hal itu beda banget ternyata.\nSaba",
@@ -231,21 +246,6 @@
         "shares": 0
       },
       "engagement": 2
-    },
-    {
-      "id": "18504812212111245",
-      "text": "Unpopular opinion: dzikir pagi & petang itu bukan soal konsisten tiap hari — tapi soal *kenapa* kamu bacanya.\nDulu aku k",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dg-P4MUm5fk",
-      "timestamp": "2026-12-15T14:31:30+0000",
-      "metrics": {
-        "views": 48,
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
     }
   ]
 }
