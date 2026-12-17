@@ -1,21 +1,21 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-17T13:29:48.868Z",
+  "updated_at": "2026-12-17T19:09:00.684Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=FztSZoeJcoAQ7kNvwEnvaSM&_nc_oc=AdqHOTvvfC-y_W3YCTnoSmz2hO3bnkjmDxoilVbIOIBHsYgwGIKBR9mO_JjkV-PBKdA&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=yQdHt59O6DXdS_3oa7LY2g&_nc_tpa=Q5bMBQK37FbgTOwW1vVEET9Esq1ScGm00CJTYYAn6l5dUrgKDr-rMDER9rl5o9DqD1hhjlmyr7xTLG1hzQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV-lRArCWOfjww63zqEldTXBkzgDolr-6MlDZmev6_VNA&oe=6B29D04A"
+    "picture": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=FztSZoeJcoAQ7kNvwG_YswB&_nc_oc=AdrQpnefG-qyeDftAwWbtsibdhJBLmczW-HGAQl0iuhlcsbnW_VXtWI2V2cuF3AXZnk&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=wrwLxvbxX5pANKxuAJoNHg&_nc_tpa=Q5bMBQJZG-T-i6STbr6I8sL4OTA8BnKeyDkbgtwvohOmFb_1cuynHAKkSCmyqaJ7fFjGkzkW0TXOlX1RXA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX3rBx45Ac5RMlAZdzwFX9y0JoJmdyCaPhhZIW1ORcMzg&oe=6B2A088A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 21,
+    "views": 33,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 2,
-    "engagement_rate": 9.52,
+    "engagement_total": 1,
+    "engagement_rate": 3.03,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -36,19 +36,34 @@
       "engagement": 1
     },
     {
-      "id": "18212089684329596",
-      "text": "No-pressure learning isn't the absence of challenge — it's the absence of shame.\nKids push further when getting it wrong",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg5XcTUlBLP",
-      "timestamp": "2026-12-13T17:01:24+0000",
+      "id": "18421821625082853",
+      "text": "The hardest design problem: making something feel optional when it isn't.\nEvery page in Little Words, Big Discoveries is",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhDqn6LmnRl",
+      "timestamp": "2026-12-17T17:01:25+0000",
       "metrics": {
-        "views": 12,
-        "likes": 1,
+        "views": 7,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 1
+      "engagement": 0
+    },
+    {
+      "id": "18159968296531935",
+      "text": "Grammar rules are easy to state and hard to actually use — the gap between knowing a rule and applying it is where most ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhDWBA8G-Zv",
+      "timestamp": "2026-12-17T14:01:20+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
       "id": "17922001809516767",
@@ -56,7 +71,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhDIR-am3lC",
       "timestamp": "2026-12-17T12:01:19+0000",
       "metrics": {
-        "views": 7,
+        "views": 9,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18129139756915772",
-      "text": "Summer slide is real — but so is summer burnout from pushing too hard.\nKids who resisted review in June sometimes ask fo",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhBvDkWj2-5",
-      "timestamp": "2026-12-16T23:01:40+0000",
+      "id": "18421821625082853",
+      "text": "The hardest design problem: making something feel optional when it isn't.\nEvery page in Little Words, Big Discoveries is",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhDqn6LmnRl",
+      "timestamp": "2026-12-17T17:01:25+0000",
       "metrics": {
-        "views": 40,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,29 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
+    {
+      "id": "18159968296531935",
+      "text": "Grammar rules are easy to state and hard to actually use — the gap between knowing a rule and applying it is where most ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhDWBA8G-Zv",
+      "timestamp": "2026-12-17T14:01:20+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "17922001809516767",
       "text": "Kids don't need a task to feel like learning — they need it to feel like curiosity.\nThe moment something feels mandatory",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhDIR-am3lC",
       "timestamp": "2026-12-17T12:01:19+0000",
       "metrics": {
-        "views": 7,
+        "views": 9,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -209,36 +239,6 @@
       "timestamp": "2026-12-16T12:01:30+0000",
       "metrics": {
         "views": 24,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18136110268695209",
-      "text": "Kids absorb grammar in layers — not all at once, not from a single explanation.\nThe first time they hear a rule, it's no",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhAIB9ZG4XR",
-      "timestamp": "2026-12-16T08:01:25+0000",
-      "metrics": {
-        "views": 21,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17891923158491521",
-      "text": "A weekly routine doesn't teach kids the material — it teaches them where to put their attention.\nWhen the same type of t",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dg_KOPrlbw-",
-      "timestamp": "2026-12-15T23:01:20+0000",
-      "metrics": {
-        "views": 15,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
