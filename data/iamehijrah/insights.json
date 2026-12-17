@@ -1,21 +1,21 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-17T19:08:01.362Z",
+  "updated_at": "2026-12-17T22:54:23.910Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=zTbvcN6kN9QQ7kNvwFWMiBI&_nc_oc=AdqreebyqUx-4PVASR9Wb466N7QLHefiAztCPankfWINE7KRPuk1wYalxZn2I9bp6Os&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=KJxX8fwpcciEurgWctFA9w&_nc_tpa=Q5bMBQKJ7KdHBkfJVsqgU_Jb58eJ2YL60UHldwz9dnefJhDEDkEM6mZqeLANbsBojAdXHS_JQhsghi2usQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWDbrC2N3vV8iBpOrK_7YBhgMVDsE3nZBaAMeiGk4Ni0A&oe=6B2A1C93"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=zTbvcN6kN9QQ7kNvwGqRzOq&_nc_oc=AdrTreglg94WDpPyWA2CEhb7RIix-CPYSiymh1pvCz0QEsus-tHOsnrmTq1b2S5_8Pw&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=xSk6hmGhP6jxiR2yHjiILQ&_nc_tpa=Q5bMBQIm8MRHudcdK7ugDRdlA7xcHphdLrWZWiRYU6NvC5X_mjcGkVfsPkQq5fFEwOpHlgths2QCbQ6CyA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVPRYRE8cKH3n-tcwAtM4ST9PXwHmuHwKH1XluakBNiEw&oe=6B2A54D3"
   },
   "summary": {
     "followers_count": 11,
-    "views": 40,
+    "views": 53,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 5,
-    "engagement_rate": 12.5,
+    "engagement_rate": 9.43,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -81,12 +81,12 @@
       "engagement": 1
     },
     {
-      "id": "18104346365558513",
-      "text": "Pernah nggak, habis Subuh tiba-tiba nangis — padahal nggak ada yang salah?\nAku pernah. Dan baru sadar, itu bukan sedih. ",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhDjx-hID_R",
-      "timestamp": "2026-12-17T16:01:38+0000",
+      "id": "18123241231771506",
+      "text": "Ibu aku orangnya jarang ceramah — tapi satu hal yang beliau selalu ulang:\n\"Kalau mau muhasabah, jangan tanya 'udah ngapa",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhEM9-qmTiW",
+      "timestamp": "2026-12-17T22:01:32+0000",
       "metrics": {
-        "views": 2,
+        "views": 10,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -97,6 +97,21 @@
     }
   ],
   "recent_posts": [
+    {
+      "id": "18123241231771506",
+      "text": "Ibu aku orangnya jarang ceramah — tapi satu hal yang beliau selalu ulang:\n\"Kalau mau muhasabah, jangan tanya 'udah ngapa",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhEM9-qmTiW",
+      "timestamp": "2026-12-17T22:01:32+0000",
+      "metrics": {
+        "views": 10,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18104346365558513",
       "text": "Pernah nggak, habis Subuh tiba-tiba nangis — padahal nggak ada yang salah?\nAku pernah. Dan baru sadar, itu bukan sedih. ",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-16T16:01:41+0000",
       "metrics": {
         "views": 6,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18116490059462754",
-      "text": "Malam ini aku nanya ke diri sendiri — hari ini aku ngandelin kekuatan siapa?\nKarena jujur, seharian aku ngerasa \"aku bis",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhA0sFykSoh",
-      "timestamp": "2026-12-16T14:31:39+0000",
-      "metrics": {
-        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
