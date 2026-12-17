@@ -1,21 +1,21 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-17T19:09:00.684Z",
+  "updated_at": "2026-12-17T22:55:25.736Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=FztSZoeJcoAQ7kNvwG_YswB&_nc_oc=AdrQpnefG-qyeDftAwWbtsibdhJBLmczW-HGAQl0iuhlcsbnW_VXtWI2V2cuF3AXZnk&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=wrwLxvbxX5pANKxuAJoNHg&_nc_tpa=Q5bMBQJZG-T-i6STbr6I8sL4OTA8BnKeyDkbgtwvohOmFb_1cuynHAKkSCmyqaJ7fFjGkzkW0TXOlX1RXA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX3rBx45Ac5RMlAZdzwFX9y0JoJmdyCaPhhZIW1ORcMzg&oe=6B2A088A"
+    "picture": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=FztSZoeJcoAQ7kNvwGXMbqQ&_nc_oc=AdpyP21PMbl6M2fBfuVPDYTen8xPtc-kXTS7Arl5GisBL_TZg4XFiG7bAWkR2N0J2pk&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=sw1JBs1j0hBESezri749rQ&_nc_tpa=Q5bMBQLxtOJMHWcQJEmjFHoY4HH_Hhdy9ntXYmc5KWg-xEJbzOA71peJkr6PtMIW9Ro1B8xUkdqKzTNtXQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWmzP-slk-bXzmOLP2Stqmne8Mkvsokh73AL9ln8pIItg&oe=6B2A40CA"
   },
   "summary": {
     "followers_count": 3,
-    "views": 33,
+    "views": 36,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 1,
-    "engagement_rate": 3.03,
+    "engagement_rate": 2.78,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -34,6 +34,21 @@
         "shares": 0
       },
       "engagement": 1
+    },
+    {
+      "id": "17959302192039299",
+      "text": "The design problem with ESL grammar isn't the rules — it's the gap between a kid who can recite a rule and one who can a",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhD_No-ozVm",
+      "timestamp": "2026-12-17T20:01:21+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
       "id": "18421821625082853",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18510867568099871",
-      "text": "Say a sentence out loud. Ask your kid to repeat it — but sillier.\nThey change one word. You change one word. See how wei",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhCsz94FcCR",
-      "timestamp": "2026-12-17T08:01:18+0000",
+      "id": "17959302192039299",
+      "text": "The design problem with ESL grammar isn't the rules — it's the gap between a kid who can recite a rule and one who can a",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhD_No-ozVm",
+      "timestamp": "2026-12-17T20:01:21+0000",
       "metrics": {
-        "views": 5,
+        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18421821625082853",
       "text": "The hardest design problem: making something feel optional when it isn't.\nEvery page in Little Words, Big Discoveries is",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-16T14:01:35+0000",
       "metrics": {
         "views": 12,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18122702960011552",
-      "text": "Write one sentence on a small piece of paper, fold it up, tuck it somewhere unexpected — lunchbox, pillowcase, coat pock",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhAjgXPGzji",
-      "timestamp": "2026-12-16T12:01:30+0000",
-      "metrics": {
-        "views": 24,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
