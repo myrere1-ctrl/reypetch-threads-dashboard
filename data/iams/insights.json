@@ -1,33 +1,48 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-17T19:07:03.641Z",
+  "updated_at": "2026-12-17T22:53:49.815Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzIifQ%3D%3D&_nc_ohc=ZdZH1BOdz_MQ7kNvwHVdpwm&_nc_oc=Ado5TlPLJOm3YsorHE3k4BHip1V_Vi5Rj2k9g08J0bQ0IufEsYtI2wiynv5HFO5f6R0&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=AYUIsPJ25vpI-HhtZkGSmw&_nc_tpa=Q5bMBQIdDeGmtGZ1pZ9a93ifrfgf4XfJT9-C8V3gy74_2ctoN_NbNoTaXoCsQSLb7cQXTFeBTXBKAb67ag&_nc_ct=FQQ1CCw8FQIVAgAAAA&oh=00_AQXJib2WxYLHPf6Fs4Xt81iD6JP7OCGGlMhX37wi5-4Qkw&oe=6B29F2DE"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=ZdZH1BOdz_MQ7kNvwEeeUs8&_nc_oc=Adr5A5Ij92E3sR0a5QoJviW0PMP_dog4PTTgzLopByVCDfCUhQ7Esfuck8uHnmwK9y0&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=QUCHwcTcQV0xz0Zx7YSzqA&_nc_tpa=Q5bMBQLUztp-3KSMfBiJNrpdzPv0nHljs-yfP8ho2IxkrCM1h3dmuYftKesbx-p9hZgindMo2v_FxX3C3Q&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUyrExWH5lr8TovBS3KYC8ozwJa4EA1NH1gDLZcyvjLtA&oe=6B2A2B1E"
   },
   "summary": {
     "followers_count": 1410,
-    "views": 938,
-    "likes": 16,
-    "replies": 4,
+    "views": 2540,
+    "likes": 55,
+    "replies": 45,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 109,
-    "engagement_rate": 11.62,
+    "engagement_total": 156,
+    "engagement_rate": 6.14,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18114441490915872",
+      "text": "Gold Coast thing nobody talks about: locals never actually go to Surfers Paradise.\nWe live 10 mins away and genuinely fo",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhDWAEYm0t-",
+      "timestamp": "2026-12-17T14:01:12+0000",
+      "metrics": {
+        "views": 1262,
+        "likes": 4,
+        "replies": 47,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 51
+    },
     {
       "id": "18165949387503029",
       "text": "Hokkaido in winter and nobody told me the convenience stores there hit different.\nSoup curry at 7am, hot canned coffee f",
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_eywPnW-d",
       "timestamp": "2026-12-16T02:01:04+0000",
       "metrics": {
-        "views": 5646,
+        "views": 5652,
         "likes": 6,
         "replies": 36,
         "reposts": 4,
@@ -42,7 +57,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg6VOu6FgLZ",
       "timestamp": "2026-12-14T02:01:18+0000",
       "metrics": {
-        "views": 1013,
+        "views": 1014,
         "likes": 15,
         "replies": 6,
         "reposts": 0,
@@ -57,7 +72,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg7no41Ff14",
       "timestamp": "2026-12-14T14:01:25+0000",
       "metrics": {
-        "views": 134,
+        "views": 135,
         "likes": 7,
         "replies": 3,
         "reposts": 0,
@@ -72,7 +87,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_6RA7liym",
       "timestamp": "2026-12-16T06:01:07+0000",
       "metrics": {
-        "views": 1242,
+        "views": 1246,
         "likes": 0,
         "replies": 8,
         "reposts": 0,
@@ -80,21 +95,6 @@
         "shares": 0
       },
       "engagement": 8
-    },
-    {
-      "id": "18114441490915872",
-      "text": "Gold Coast thing nobody talks about: locals never actually go to Surfers Paradise.\nWe live 10 mins away and genuinely fo",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhDWAEYm0t-",
-      "timestamp": "2026-12-17T14:01:12+0000",
-      "metrics": {
-        "views": 157,
-        "likes": 1,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 4
     }
   ],
   "recent_posts": [
@@ -104,14 +104,14 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhDWAEYm0t-",
       "timestamp": "2026-12-17T14:01:12+0000",
       "metrics": {
-        "views": 157,
-        "likes": 1,
-        "replies": 3,
+        "views": 1262,
+        "likes": 4,
+        "replies": 47,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 4
+      "engagement": 51
     },
     {
       "id": "18290923366291096",
@@ -119,7 +119,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhC6h-eEbEC",
       "timestamp": "2026-12-17T10:01:10+0000",
       "metrics": {
-        "views": 295,
+        "views": 312,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -134,7 +134,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhCie1cDn5v",
       "timestamp": "2026-12-17T06:31:01+0000",
       "metrics": {
-        "views": 583,
+        "views": 598,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -149,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhCgwMzEfzS",
       "timestamp": "2026-12-17T06:15:55+0000",
       "metrics": {
-        "views": 18,
+        "views": 27,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -164,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhB87URo_RA",
       "timestamp": "2026-12-17T01:02:20+0000",
       "metrics": {
-        "views": 276,
+        "views": 330,
         "likes": 0,
         "replies": 4,
         "reposts": 0,
@@ -179,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhAxNkqkTyu",
       "timestamp": "2026-12-16T14:01:16+0000",
       "metrics": {
-        "views": 38,
+        "views": 43,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -194,7 +194,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhAVvWLlhvM",
       "timestamp": "2026-12-16T10:01:12+0000",
       "metrics": {
-        "views": 92,
+        "views": 95,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -209,7 +209,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_6RA7liym",
       "timestamp": "2026-12-16T06:01:07+0000",
       "metrics": {
-        "views": 1242,
+        "views": 1246,
         "likes": 0,
         "replies": 8,
         "reposts": 0,
@@ -224,7 +224,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_eywPnW-d",
       "timestamp": "2026-12-16T02:01:04+0000",
       "metrics": {
-        "views": 5646,
+        "views": 5652,
         "likes": 6,
         "replies": 36,
         "reposts": 4,
@@ -239,7 +239,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg-MZ9lFMzF",
       "timestamp": "2026-12-15T14:01:10+0000",
       "metrics": {
-        "views": 33,
+        "views": 37,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
