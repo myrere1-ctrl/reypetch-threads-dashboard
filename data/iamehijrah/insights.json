@@ -1,21 +1,21 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-17T22:54:23.910Z",
+  "updated_at": "2026-12-18T02:30:04.766Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=zTbvcN6kN9QQ7kNvwGqRzOq&_nc_oc=AdrTreglg94WDpPyWA2CEhb7RIix-CPYSiymh1pvCz0QEsus-tHOsnrmTq1b2S5_8Pw&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=xSk6hmGhP6jxiR2yHjiILQ&_nc_tpa=Q5bMBQIm8MRHudcdK7ugDRdlA7xcHphdLrWZWiRYU6NvC5X_mjcGkVfsPkQq5fFEwOpHlgths2QCbQ6CyA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVPRYRE8cKH3n-tcwAtM4ST9PXwHmuHwKH1XluakBNiEw&oe=6B2A54D3"
+    "picture": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=zTbvcN6kN9QQ7kNvwE1D3QX&_nc_oc=AdrzNheAqxHyCpaKnCu02MML-DIHUdApdMCTUii6YCVdfs8M_dPQvX8enFwnY1BgIPw&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=DFlSkoKns7ZiAgJi3QTHgQ&_nc_tpa=Q5bMBQJCzfek7euhDxYnuSbZLfFfL0oQ9nIsr7LPssiOlHcjb9Zi2aVMZ4BarazaFVxnXS3qKRQn5Q5ijg&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWQMVodEKD6XGqsmIY5KqqJV_gLXMBgTfdIwmNeNBKLHg&oe=6B2A54D3"
   },
   "summary": {
     "followers_count": 11,
-    "views": 53,
+    "views": 60,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 5,
-    "engagement_rate": 9.43,
+    "engagement_rate": 8.33,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -81,12 +81,12 @@
       "engagement": 1
     },
     {
-      "id": "18123241231771506",
-      "text": "Ibu aku orangnya jarang ceramah — tapi satu hal yang beliau selalu ulang:\n\"Kalau mau muhasabah, jangan tanya 'udah ngapa",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhEM9-qmTiW",
-      "timestamp": "2026-12-17T22:01:32+0000",
+      "id": "18353677258271267",
+      "text": "Habis Subuh, sambil nunggu matahari terbit — tiba-tiba rindu Tanah Suci nyerang banget.\nBukan karena lagi siap, bukan ka",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhEhmNhnRR-",
+      "timestamp": "2026-12-18T01:01:48+0000",
       "metrics": {
-        "views": 10,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -98,12 +98,27 @@
   ],
   "recent_posts": [
     {
+      "id": "18353677258271267",
+      "text": "Habis Subuh, sambil nunggu matahari terbit — tiba-tiba rindu Tanah Suci nyerang banget.\nBukan karena lagi siap, bukan ka",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhEhmNhnRR-",
+      "timestamp": "2026-12-18T01:01:48+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18123241231771506",
       "text": "Ibu aku orangnya jarang ceramah — tapi satu hal yang beliau selalu ulang:\n\"Kalau mau muhasabah, jangan tanya 'udah ngapa",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhEM9-qmTiW",
       "timestamp": "2026-12-17T22:01:32+0000",
       "metrics": {
-        "views": 10,
+        "views": 13,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-16T22:01:55+0000",
       "metrics": {
         "views": 14,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18136982101689152",
-      "text": "Malam ini aku nanya ke diri sendiri — aku sabar, atau aku cuma diam karena capek?\nDua hal itu beda banget ternyata.\nSaba",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhA-_oQlJDl",
-      "timestamp": "2026-12-16T16:01:41+0000",
-      "metrics": {
-        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
