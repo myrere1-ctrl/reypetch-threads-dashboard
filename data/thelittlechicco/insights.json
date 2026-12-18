@@ -1,21 +1,21 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-17T22:55:25.736Z",
+  "updated_at": "2026-12-18T02:31:07.700Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=FztSZoeJcoAQ7kNvwGXMbqQ&_nc_oc=AdpyP21PMbl6M2fBfuVPDYTen8xPtc-kXTS7Arl5GisBL_TZg4XFiG7bAWkR2N0J2pk&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=sw1JBs1j0hBESezri749rQ&_nc_tpa=Q5bMBQLxtOJMHWcQJEmjFHoY4HH_Hhdy9ntXYmc5KWg-xEJbzOA71peJkr6PtMIW9Ro1B8xUkdqKzTNtXQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWmzP-slk-bXzmOLP2Stqmne8Mkvsokh73AL9ln8pIItg&oe=6B2A40CA"
+    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=FztSZoeJcoAQ7kNvwFFPM9A&_nc_oc=AdosnfmH219PrVQIT5tbliO8L93vMF8FlV3cbi9R2ple3nTM3zlQx36nLuWLYHAKofE&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Yvf-PdKUcK5eTNvNKczSwg&_nc_tpa=Q5bMBQIRicmM8eDjZDaDD7L2RAO8s0-ZNMVgJh3GaVkn-rL7C5a8dE0DPQksFqs5Sgrx4UtIhTFEg3HwPg&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXjYamoR-JehcuY1uQSxOfdcrTOLVgQ78VReM7-IZ7bUQ&oe=6B2A790A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 36,
+    "views": 45,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 1,
-    "engagement_rate": 2.78,
+    "engagement_rate": 2.22,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -34,6 +34,21 @@
         "shares": 0
       },
       "engagement": 1
+    },
+    {
+      "id": "18253683949314457",
+      "text": "When a kid shuts down during a correction, it's easy to read it as attitude.\nUsually it's something quieter — they tried",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhET0IAGIHW",
+      "timestamp": "2026-12-17T23:01:21+0000",
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
       "id": "17959302192039299",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "17922001809516767",
-      "text": "Kids don't need a task to feel like learning — they need it to feel like curiosity.\nThe moment something feels mandatory",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhDIR-am3lC",
-      "timestamp": "2026-12-17T12:01:19+0000",
+      "id": "18253683949314457",
+      "text": "When a kid shuts down during a correction, it's easy to read it as attitude.\nUsually it's something quieter — they tried",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhET0IAGIHW",
+      "timestamp": "2026-12-17T23:01:21+0000",
       "metrics": {
-        "views": 9,
+        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "17959302192039299",
       "text": "The design problem with ESL grammar isn't the rules — it's the gap between a kid who can recite a rule and one who can a",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-16T17:01:31+0000",
       "metrics": {
         "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18122423654046853",
-      "text": "Pick one word your kid already knows — like \"dog\" or \"run.\" Say it, then act it out together.\nNow add one word. \"Big dog",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhAxP51kWfu",
-      "timestamp": "2026-12-16T14:01:35+0000",
-      "metrics": {
-        "views": 12,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
