@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-18T21:15:54.873Z",
+  "updated_at": "2026-12-19T00:43:04.873Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=FztSZoeJcoAQ7kNvwGHnx18&_nc_oc=AdoFcIeepYzQUzqhJJNWu_yLuJH_Yn2zWPElH-otXMwRVX2VPsYgFkz8dryDWouQEfA&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=72dcg-IVvqDfHDF0EMDnIg&_nc_tpa=Q5bMBQIPRiv6WrfKxJbEqD0H_iyG-zOwgmd5esTzm_1IfwXVb634LLP16UHrxYe_EGJosuWvzlNy7O-8jQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVf1dIhBcGoNC2Ss4ZuhHRRYOntlFFf3pkX40LFDIkwPw&oe=6B2B5A0A"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=FztSZoeJcoAQ7kNvwGJLlnc&_nc_oc=AdqCrYlXC4vTi0hzqq8QB_No2ovlbWnsaYCBTio9xmVTdGJWVLUtsDmLRWTWMR2rIjs&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=lf2x1iZHEd94zDD3WiykKw&_nc_tpa=Q5bMBQKs1JEjUWDCb9oeJWzzO1QYpwHdDrzzO_3mPuWUOzqH9g6nUsjJilhjmj_o1QGD9mDg900rRzznfA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUZgZBBlnKbhh3HcZ7PUya3fv81YTUttlC-uMjhoZseiw&oe=6B2B924A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 106,
+    "views": 110,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -21,12 +21,27 @@
   },
   "top_posts": [
     {
+      "id": "17976326970192279",
+      "text": "A child who refuses to write sentences will often narrate them endlessly — out loud, to a toy, to no one in particular.\n",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhG4pQijwg6",
+      "timestamp": "2026-12-18T23:01:40+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18135808396704194",
       "text": "Kids build study habits the same way they build anything — in small, repeated layers.\nA five-minute routine done consist",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhGlsdom4yn",
       "timestamp": "2026-12-18T20:16:04+0000",
       "metrics": {
-        "views": 20,
+        "views": 33,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18124524041052871",
-      "text": "Repetition gets a bad reputation — but kids who ask to hear the same story nineteen times aren't bored.\nThey're pattern-",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhFtFbLnI5n",
-      "timestamp": "2026-12-18T12:01:25+0000",
+      "id": "17976326970192279",
+      "text": "A child who refuses to write sentences will often narrate them endlessly — out loud, to a toy, to no one in particular.\n",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhG4pQijwg6",
+      "timestamp": "2026-12-18T23:01:40+0000",
       "metrics": {
-        "views": 14,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18135808396704194",
       "text": "Kids build study habits the same way they build anything — in small, repeated layers.\nA five-minute routine done consist",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhGlsdom4yn",
       "timestamp": "2026-12-18T20:16:04+0000",
       "metrics": {
-        "views": 20,
+        "views": 33,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -193,7 +208,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhET0IAGIHW",
       "timestamp": "2026-12-17T23:01:21+0000",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-17T17:01:25+0000",
       "metrics": {
         "views": 7,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18159968296531935",
-      "text": "Grammar rules are easy to state and hard to actually use — the gap between knowing a rule and applying it is where most ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhDWBA8G-Zv",
-      "timestamp": "2026-12-17T14:01:20+0000",
-      "metrics": {
-        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
