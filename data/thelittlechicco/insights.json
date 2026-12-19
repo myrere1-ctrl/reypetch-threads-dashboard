@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-19T18:36:23.088Z",
+  "updated_at": "2026-12-19T22:20:45.940Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwH7YOlm&_nc_oc=Adqj7DyBfDQ82tLk9M_uBSysraxLUZQ5Ss2Is6BKDAEpRXoOcKW8Or8KOvtYMu89xtA&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=GmxNM81ogJTijuCLQfiFUQ&_nc_tpa=Q5bMBQLUo_mgmAa9HRYqzNCJJPD0MS1Oitsh7MjaayPkNQpI6CT6l3q1BTfZYZT61VcV6Tid7ZfidwGQmg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW_WzTDJnwCH4NbbNAUYg4elYH_GYkbseG0CpmOnlcbMQ&oe=6B2CAB8A"
+    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwFYxYvm&_nc_oc=AdpbZpVAk7IYzfNX13UwqXXw7tf1brfNrNR2ebHcoJfkuSmJrWOr-ftN1ZXXAXxbBGI&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=teeoGZNmEOB9fIEt5tG1nw&_nc_tpa=Q5bMBQJp7lreGkav97dgpOamcEIBQTAUozt-Fmw9pGeIp7UIuYxeYX2uy_NtWdHmSjuV1-iy5Jpi_c8u0A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXiSra4h-sSS08sMIGv2j6qjQAG3GfpnK5Elguq_vsV3A&oe=6B2CE3CA"
   },
   "summary": {
     "followers_count": 3,
-    "views": 39,
+    "views": 55,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18133830317476772",
+      "text": "When a kid cries over something that seems small, they're usually not crying about that thing.\nIt's the feeling they cou",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhJIz7nmmlF",
+      "timestamp": "2026-12-19T20:01:25+0000",
+      "metrics": {
+        "views": 16,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18139886443816915",
       "text": "Write a sentence on a slip of paper. Cut it into individual words. Scramble them.\nNow hand it over and say nothing.\nThat",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18029125472947433",
-      "text": "Summer review pages have one real design problem: kids who already feel behind don't want anything that looks like schoo",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhH2a2pEWSR",
-      "timestamp": "2026-12-19T08:01:27+0000",
+      "id": "18133830317476772",
+      "text": "When a kid cries over something that seems small, they're usually not crying about that thing.\nIt's the feeling they cou",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhJIz7nmmlF",
+      "timestamp": "2026-12-19T20:01:25+0000",
       "metrics": {
-        "views": 9,
+        "views": 16,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18139886443816915",
       "text": "Write a sentence on a slip of paper. Cut it into individual words. Scramble them.\nNow hand it over and say nothing.\nThat",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-18T14:16:10+0000",
       "metrics": {
         "views": 26,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18134707258842816",
-      "text": "A kid who goes quiet when you ask them to study isn't lazy.\nSometimes structure feels like a wall — not a door.\nThe ques",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhF60lMEWaJ",
-      "timestamp": "2026-12-18T14:01:27+0000",
-      "metrics": {
-        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
