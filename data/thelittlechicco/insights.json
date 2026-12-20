@@ -1,15 +1,15 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-19T22:20:45.940Z",
+  "updated_at": "2026-12-20T01:13:38.722Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwFYxYvm&_nc_oc=AdpbZpVAk7IYzfNX13UwqXXw7tf1brfNrNR2ebHcoJfkuSmJrWOr-ftN1ZXXAXxbBGI&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=teeoGZNmEOB9fIEt5tG1nw&_nc_tpa=Q5bMBQJp7lreGkav97dgpOamcEIBQTAUozt-Fmw9pGeIp7UIuYxeYX2uy_NtWdHmSjuV1-iy5Jpi_c8u0A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXiSra4h-sSS08sMIGv2j6qjQAG3GfpnK5Elguq_vsV3A&oe=6B2CE3CA"
+    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwGjZh_F&_nc_oc=AdrieVOch0YgZ2O88Zjn92PZVNPj6A8MF76h4jM1yezkl3tunijvqFrTS1-D6w16dQc&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=3cYUWJ348LZZqud6mK_wIw&_nc_tpa=Q5bMBQKNdoOxkUiiTTdfUKRfnxQADJgu3C-KByZQfYYjhgtVWMyWiAIYgH56cZA1Qvq3B8dWOFse0aTY3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUHlTyieb_F-2lmqlb-jU_rfS0DytfidoVq2d_2ZsFdLA&oe=6B2CE3CA"
   },
   "summary": {
     "followers_count": 3,
-    "views": 55,
-    "likes": 0,
+    "views": 73,
+    "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18114597698190283",
+      "text": "Kids don't build routines by deciding to — they build them by doing the same small thing enough times that it stops feel",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhJdarAINX3",
+      "timestamp": "2026-12-19T23:01:28+0000",
+      "metrics": {
+        "views": 18,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18133830317476772",
       "text": "When a kid cries over something that seems small, they're usually not crying about that thing.\nIt's the feeling they cou",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "17916307311307704",
-      "text": "Spell something together — but backwards.\nTake turns adding one letter at a time, out loud, no peeking.\nSilly, a little ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhIR4yIjapl",
-      "timestamp": "2026-12-19T12:01:29+0000",
+      "id": "18114597698190283",
+      "text": "Kids don't build routines by deciding to — they build them by doing the same small thing enough times that it stops feel",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhJdarAINX3",
+      "timestamp": "2026-12-19T23:01:28+0000",
       "metrics": {
-        "views": 6,
+        "views": 18,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18133830317476772",
       "text": "When a kid cries over something that seems small, they're usually not crying about that thing.\nIt's the feeling they cou",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-18T17:01:18+0000",
       "metrics": {
         "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17999829489061034",
-      "text": "Structured habits stick better when kids don't feel like they're building a habit.\nA routine that starts tiny — same spo",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhF8gfQlObo",
-      "timestamp": "2026-12-18T14:16:10+0000",
-      "metrics": {
-        "views": 26,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
