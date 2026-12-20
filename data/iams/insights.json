@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-20T18:36:12.774Z",
+  "updated_at": "2026-12-20T22:33:48.898Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwHuNDt1&_nc_oc=Adp392pVFDzZQRn0W5fIZZSkaGhCbTOLOENkib9o0inyz8nyfY_YtS5apKPGn3PnDaY&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=BWhS70O1uTmm8tSs1jmZEg&_nc_tpa=Q5bMBQLhrRPW19Hvb82URdcrZVRKqkJGRmHXl4079GfoCB9OnmKQmJGJOH8ZkFo3UVjXeLk3ttn6SB_LGg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVvJwEEu7zCd6imSxL8y4p1uwnRJ_A2dElBvHoXNGhErQ&oe=6B2DE75E"
+    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwE2Cv7z&_nc_oc=AdrzfVf-7gb9bQU_IDFTtzXaavfapwOIysixk4ORaBSaD_xLGznNqpaYn7KHuBio_no&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=acjusUGI0jUV_aAaN4DZQA&_nc_tpa=Q5bMBQIAzZrsWVE8LH2ebiUsuhw4DyXNYxKTz1g2dzOtj2Od4uZ53mGJmBnDaHj8hK1jQg6zZxG94mqGgg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVLF8KQjub68S5M99osHJIjNsx-B9mmHBvRjtxiLd4SCQ&oe=6B2E1F9E"
   },
   "summary": {
     "followers_count": 1411,
-    "views": 79,
+    "views": 224,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 175,
-    "engagement_rate": 221.52,
+    "engagement_total": 173,
+    "engagement_rate": 77.23,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -42,7 +42,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_eywPnW-d",
       "timestamp": "2026-12-16T02:01:04+0000",
       "metrics": {
-        "views": 5695,
+        "views": 5696,
         "likes": 6,
         "replies": 36,
         "reposts": 4,
@@ -57,7 +57,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhFfV9HINw6",
       "timestamp": "2026-12-18T10:01:19+0000",
       "metrics": {
-        "views": 867,
+        "views": 868,
         "likes": 0,
         "replies": 20,
         "reposts": 0,
@@ -99,6 +99,21 @@
   ],
   "recent_posts": [
     {
+      "id": "18155883490564760",
+      "text": "Fish and chips right opposite Urangan Pier just makes sense 🐟 Migaloo's took out Queensland's Best Fish & Chips 2026 an",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhL4Ee_CYgL",
+      "timestamp": "2026-12-20T21:32:32+0000",
+      "metrics": {
+        "views": 114,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18292121530293533",
       "text": "Christmas at The Barrel in Bundaberg 🎄 The home of Bundaberg ginger beer is all dressed up — gold kangaroos on the wind",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhKfiPRk807",
@@ -119,7 +134,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhJxfKSjNgc",
       "timestamp": "2026-12-20T01:56:31+0000",
       "metrics": {
-        "views": 297,
+        "views": 302,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -134,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhJROQ4jFa3",
       "timestamp": "2026-12-19T21:14:36+0000",
       "metrics": {
-        "views": 189,
+        "views": 192,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -149,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhIObA4Ce8p",
       "timestamp": "2026-12-19T11:30:52+0000",
       "metrics": {
-        "views": 112,
+        "views": 113,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -164,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhHMySwjPps",
       "timestamp": "2026-12-19T01:57:21+0000",
       "metrics": {
-        "views": 195,
+        "views": 196,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -209,7 +224,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhFfV9HINw6",
       "timestamp": "2026-12-18T10:01:19+0000",
       "metrics": {
-        "views": 867,
+        "views": 868,
         "likes": 0,
         "replies": 20,
         "reposts": 0,
@@ -232,21 +247,6 @@
         "shares": 0
       },
       "engagement": 1
-    },
-    {
-      "id": "18138427108780851",
-      "text": "Everyone told me onsen is awkward — the nakedness, the rules, not knowing where to look.\nFirst time in, I forgot all of ",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhEoZqrkVzZ",
-      "timestamp": "2026-12-18T02:01:14+0000",
-      "metrics": {
-        "views": 62,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
     }
   ]
 }
