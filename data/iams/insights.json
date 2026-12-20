@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-20T06:36:15.932Z",
+  "updated_at": "2026-12-20T13:32:37.228Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwGqUCJz&_nc_oc=AdrjoDKsmcEOgEh1sFDp4sRvg8Z5gtTK9n5uE3vnauvljYjxLnSUlEqgSkvp0ryNAag&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=U-OXyQESRbhE2ydcUTFZ4g&_nc_tpa=Q5bMBQJyK0o31Q-kSN4--QRSwOC-4AKTJBxXx4qLx7hrWKywGybQfjhCNHTFNWd4pdaVlid7c58gh1F1GA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVUJr-EQ2QTSST4lp48PRHj3_JNfhaZu43LNg2_dAHMig&oe=6B2D3E9E"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwERImKG&_nc_oc=AdqraI1EXTTbSWSMFgT1VLfL2l8U8uE_dVnmHFgnYgmTv3-sf7ModnjzYPTz2M1FmP4&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=beOS7qq2EBKITEAv8ZPQdA&_nc_tpa=Q5bMBQLGlxluzpq1Nt3hocQBabNn0Kd9tm-4phcMdq99EDqTsd3A1B1d0QtaZdeQtozmJ9euJaGflMhKwQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUWo5s2fsgmdad5g_ylusbdLFe-6DkkA4ZvRrv5DK2qcQ&oe=6B2DAF1E"
   },
   "summary": {
-    "followers_count": 1412,
-    "views": 807,
-    "likes": 6,
-    "replies": 3,
+    "followers_count": 1411,
+    "views": 68,
+    "likes": 0,
+    "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 176,
-    "engagement_rate": 21.81,
+    "engagement_total": 175,
+    "engagement_rate": 257.35,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -42,7 +42,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_eywPnW-d",
       "timestamp": "2026-12-16T02:01:04+0000",
       "metrics": {
-        "views": 5691,
+        "views": 5692,
         "likes": 6,
         "replies": 36,
         "reposts": 4,
@@ -99,12 +99,27 @@
   ],
   "recent_posts": [
     {
+      "id": "18292121530293533",
+      "text": "Christmas at The Barrel in Bundaberg 🎄 The home of Bundaberg ginger beer is all dressed up — gold kangaroos on the wind",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhKfiPRk807",
+      "timestamp": "2026-12-20T08:38:55+0000",
+      "metrics": {
+        "views": 51,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18041463674909990",
       "text": "Mullaway Beach on the Coffs Coast is such a quiet little gem 🏖️ Sleepy village energy, a headland walk with views out t",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhJxfKSjNgc",
       "timestamp": "2026-12-20T01:56:31+0000",
       "metrics": {
-        "views": 282,
+        "views": 294,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -119,7 +134,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhJROQ4jFa3",
       "timestamp": "2026-12-19T21:14:36+0000",
       "metrics": {
-        "views": 187,
+        "views": 189,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -134,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhIObA4Ce8p",
       "timestamp": "2026-12-19T11:30:52+0000",
       "metrics": {
-        "views": 108,
+        "views": 112,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -149,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhHMySwjPps",
       "timestamp": "2026-12-19T01:57:21+0000",
       "metrics": {
-        "views": 194,
+        "views": 195,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -164,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhGu0crjD5w",
       "timestamp": "2026-12-18T21:35:29+0000",
       "metrics": {
-        "views": 125,
+        "views": 126,
         "likes": 0,
         "replies": 2,
         "reposts": 0,
@@ -232,21 +247,6 @@
         "shares": 0
       },
       "engagement": 0
-    },
-    {
-      "id": "18114441490915872",
-      "text": "Gold Coast thing nobody talks about: locals never actually go to Surfers Paradise.\nWe live 10 mins away and genuinely fo",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhDWAEYm0t-",
-      "timestamp": "2026-12-17T14:01:12+0000",
-      "metrics": {
-        "views": 4535,
-        "likes": 5,
-        "replies": 65,
-        "reposts": 1,
-        "quotes": 0,
-        "shares": 2
-      },
-      "engagement": 71
     }
   ]
 }
