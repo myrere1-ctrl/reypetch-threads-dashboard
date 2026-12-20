@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-20T13:34:02.990Z",
+  "updated_at": "2026-12-20T18:37:34.324Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=uiaJNdbs-pcQ7kNvwHKVa5X&_nc_oc=AdqIKBGHNd1Mmqks1a6UjErqljDqDALLIfeZo1j2EiRa4F83vJPq9Xj4sPJKz0Wbyac&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=HEiqONPXQVB2oLuhwEqesQ&_nc_tpa=Q5bMBQIgnYG8vuRDKso-l4uG8crMNgb9N9omNQDUrCKBHLEtIgPB8BbHjhDSDzsg-BMGriHNzavjPau3gw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWKw-zAg3V4N8sR2PAvfj-28okbVdPSx_hRLrYUdUkLZA&oe=6B2DAA5D"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=uiaJNdbs-pcQ7kNvwGZaXrp&_nc_oc=Adp_6odN54mBpAovIHKejMONb655NmVF7ACvxWqbsyj24pjEzScXuJPkbstPqiBhSFg&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=LDpyyyijr-x5ZFeEkmN8TQ&_nc_tpa=Q5bMBQJxkxviBOEQ9v6RYAcRhIsW3fNzx2-q0aaqHbK1HuqD_mFMe4JDL_qLWpI7sXvx7-vx0TA-UWjWEQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXtVXOpC13l443MqTlMFRGFAvzLF_1_q2k6K6ZFt72ZBg&oe=6B2DE29D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 0,
+    "views": 11,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 8,
-    "engagement_rate": 0,
+    "engagement_total": 6,
+    "engagement_rate": 54.55,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -97,6 +97,51 @@
     }
   ],
   "recent_posts": [
+    {
+      "id": "17960320497029798",
+      "text": "She came home from school and said she was fine.\nShe wasn't fine. She was just done explaining herself for the day.\nI st",
+      "permalink": "https://www.threads.com/@momalexas/post/DhLasailDC1",
+      "timestamp": "2026-12-20T17:16:09+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17877355482642413",
+      "text": "Mine kept tuning out when a lesson felt like a lesson — but a good story? She'd sit still for that.\nThere's something ab",
+      "permalink": "https://www.threads.com/@momalexas/post/DhLZAprCV9x",
+      "timestamp": "2026-12-20T17:01:27+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17927402595530578",
+      "text": "My youngest kept losing interest the moment letters felt like a lesson.\nSomething clicked when I stopped announcing it a",
+      "permalink": "https://www.threads.com/@momalexas/post/DhLEaD2keuo",
+      "timestamp": "2026-12-20T14:01:24+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18119947577030151",
       "text": "Give two siblings a magnifying glass and one room to investigate.\nThey write down (or draw) five things they notice that",
@@ -194,51 +239,6 @@
       "timestamp": "2026-12-17T14:01:20+0000",
       "metrics": {
         "views": 1,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17942500620127330",
-      "text": "There was a phase where I felt guilty every time the house went quiet.\nLike quiet meant I was missing something, not doi",
-      "permalink": "https://www.threads.com/@momalexas/post/DhBF1rKFmow",
-      "timestamp": "2026-12-16T17:01:30+0000",
-      "metrics": {
-        "views": 17,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18090290144520506",
-      "text": "When mine were small, I thought introducing English early meant making it feel important.\nIt didn't. The moments it actu",
-      "permalink": "https://www.threads.com/@momalexas/post/DhAxQ9HoGR6",
-      "timestamp": "2026-12-16T14:01:45+0000",
-      "metrics": {
-        "views": 5,
-        "likes": 0,
-        "replies": 2,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 2
-    },
-    {
-      "id": "18124978657985583",
-      "text": "She wasn't crying — she was just very still, holding the book, not ready to talk.\nI almost filled the silence. Almost.\nS",
-      "permalink": "https://www.threads.com/@momalexas/post/Dg-hCK0HLl7",
-      "timestamp": "2026-12-15T17:01:25+0000",
-      "metrics": {
-        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
