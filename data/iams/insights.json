@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-20T01:11:54.122Z",
+  "updated_at": "2026-12-20T06:36:15.932Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwFA4GAU&_nc_oc=AdpIK3OLeA_ssvl0SuGn1PgpWS7sNtU9c_ASrk0vA-KAhmUCWE1_O4O2KMpUnO9dKJw&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Xjnl8FzRw69s6N4C9LoPig&_nc_tpa=Q5bMBQLt7qc46L2i_7v_jveCU-xjW1u-gkWzvIOiFqmE5XAeVzPyHOuobq2vaxtYeuH7GOTFtI0m5oNALw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWkUd44_-QrHI4KRcmKQM_ZJkuQRlKqWqA2r1KSUrTdBg&oe=6B2D065E"
+    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwGqUCJz&_nc_oc=AdrjoDKsmcEOgEh1sFDp4sRvg8Z5gtTK9n5uE3vnauvljYjxLnSUlEqgSkvp0ryNAag&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=U-OXyQESRbhE2ydcUTFZ4g&_nc_tpa=Q5bMBQJyK0o31Q-kSN4--QRSwOC-4AKTJBxXx4qLx7hrWKywGybQfjhCNHTFNWd4pdaVlid7c58gh1F1GA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVUJr-EQ2QTSST4lp48PRHj3_JNfhaZu43LNg2_dAHMig&oe=6B2D3E9E"
   },
   "summary": {
     "followers_count": 1412,
-    "views": 500,
+    "views": 807,
     "likes": 6,
     "replies": 3,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 197,
-    "engagement_rate": 39.4,
+    "engagement_total": 176,
+    "engagement_rate": 21.81,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -27,7 +27,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhDWAEYm0t-",
       "timestamp": "2026-12-17T14:01:12+0000",
       "metrics": {
-        "views": 4532,
+        "views": 4535,
         "likes": 5,
         "replies": 65,
         "reposts": 1,
@@ -42,7 +42,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_eywPnW-d",
       "timestamp": "2026-12-16T02:01:04+0000",
       "metrics": {
-        "views": 5690,
+        "views": 5691,
         "likes": 6,
         "replies": 36,
         "reposts": 4,
@@ -52,27 +52,12 @@
       "engagement": 46
     },
     {
-      "id": "18021992291988026",
-      "text": "I just realized Osaka hit different because nobody there is performing for tourists — they're just living.\nPacked lunch ",
-      "permalink": "https://www.threads.com/@iams_ichi/post/Dg6VOu6FgLZ",
-      "timestamp": "2026-12-14T02:01:18+0000",
-      "metrics": {
-        "views": 1020,
-        "likes": 15,
-        "replies": 6,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 21
-    },
-    {
       "id": "18580245442075830",
       "text": "Unpopular opinion: not having a fixed itinerary is actually the worst advice for solo Europe travel.\nThe best moments I ",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhFfV9HINw6",
       "timestamp": "2026-12-18T10:01:19+0000",
       "metrics": {
-        "views": 863,
+        "views": 867,
         "likes": 0,
         "replies": 20,
         "reposts": 0,
@@ -95,16 +80,46 @@
         "shares": 0
       },
       "engagement": 10
+    },
+    {
+      "id": "18121780405818370",
+      "text": "Dinner in Melbourne: omakase counter, eight courses, genuinely didn't check the price until after.\nLunch the next day: a",
+      "permalink": "https://www.threads.com/@iams_ichi/post/Dg_6RA7liym",
+      "timestamp": "2026-12-16T06:01:07+0000",
+      "metrics": {
+        "views": 1251,
+        "likes": 0,
+        "replies": 8,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 8
     }
   ],
   "recent_posts": [
+    {
+      "id": "18041463674909990",
+      "text": "Mullaway Beach on the Coffs Coast is such a quiet little gem 🏖️ Sleepy village energy, a headland walk with views out t",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhJxfKSjNgc",
+      "timestamp": "2026-12-20T01:56:31+0000",
+      "metrics": {
+        "views": 282,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18110940692369161",
       "text": "Still thinking about yesterday morning at Markets at the Pier in Urangan 🌿 Stalls under the trees at Pier Park — handma",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhJROQ4jFa3",
       "timestamp": "2026-12-19T21:14:36+0000",
       "metrics": {
-        "views": 184,
+        "views": 187,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -119,7 +134,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhIObA4Ce8p",
       "timestamp": "2026-12-19T11:30:52+0000",
       "metrics": {
-        "views": 101,
+        "views": 108,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -134,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhHMySwjPps",
       "timestamp": "2026-12-19T01:57:21+0000",
       "metrics": {
-        "views": 191,
+        "views": 194,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -179,7 +194,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhFfV9HINw6",
       "timestamp": "2026-12-18T10:01:19+0000",
       "metrics": {
-        "views": 863,
+        "views": 867,
         "likes": 0,
         "replies": 20,
         "reposts": 0,
@@ -224,7 +239,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhDWAEYm0t-",
       "timestamp": "2026-12-17T14:01:12+0000",
       "metrics": {
-        "views": 4532,
+        "views": 4535,
         "likes": 5,
         "replies": 65,
         "reposts": 1,
@@ -232,21 +247,6 @@
         "shares": 2
       },
       "engagement": 71
-    },
-    {
-      "id": "18290923366291096",
-      "text": "El Born at 9am, before the market fills up — just locals cutting through on their way somewhere, a small bakery smell dr",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhC6h-eEbEC",
-      "timestamp": "2026-12-17T10:01:10+0000",
-      "metrics": {
-        "views": 342,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
     }
   ]
 }
