@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-20T18:38:08.067Z",
+  "updated_at": "2026-12-20T22:35:55.562Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwGHwoHy&_nc_oc=Ado2bSx1jc33yO_neNnhNMyC_CXtpLyh_2TSm0uT858L5pWfzqKOJ8I8Dd0L5Lw-lFM&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=5-LFqRK6wBtgJZZA1yaeZw&_nc_tpa=Q5bMBQK38rMMwRnWJx2Nq_ABTxjtSJ8lubfGiE9la0YuXDijayUxPUAEyUrrWA25RyeMxtxnmBgr66YPjA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQV0hjU9iD9-bjNIIeqlv-6u0kZGOjzzup_k8Y3UfzDSbg&oe=6B2DFD0A"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwEOtca6&_nc_oc=Adr5cKsaovOGjKfPk0ycbdJ2yDQBnQAnFXzITDipB5GhXOMlZ3pKZTetA08yZ_vOUpg&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=wjj9Y6eLxMoLyP2oSgZmzw&_nc_tpa=Q5bMBQILlKvlDEEyba77rTkgImE8i2HELxkRXErUcg3BJvVySuOHYssEr2fwG04bWE-45jf4y6vldIKBpw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWgskIDdy90PBUJ1PVFL_VZWdNFiyOI9eOAciohZ08SDQ&oe=6B2E354A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 52,
+    "views": 61,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "17948069193388033",
+      "text": "The design challenge with early English for young learners: too much too fast, and they shut down. Too bare, and there's",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhLtoZAH8gj",
+      "timestamp": "2026-12-20T20:01:38+0000",
+      "metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18016994360768511",
       "text": "A kid who struggles to form sentences out loud will sometimes write one — if the pressure of real-time conversation is o",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18114597698190283",
-      "text": "Kids don't build routines by deciding to — they build them by doing the same small thing enough times that it stops feel",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhJdarAINX3",
-      "timestamp": "2026-12-19T23:01:28+0000",
+      "id": "17948069193388033",
+      "text": "The design challenge with early English for young learners: too much too fast, and they shut down. Too bare, and there's",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhLtoZAH8gj",
+      "timestamp": "2026-12-20T20:01:38+0000",
       "metrics": {
-        "views": 18,
+        "views": 9,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18016994360768511",
       "text": "A kid who struggles to form sentences out loud will sometimes write one — if the pressure of real-time conversation is o",
@@ -222,21 +237,6 @@
       "text": "Early writing practice has one tricky design constraint: the page can't feel like a test.\nKids who freeze up around writ",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhIfnrHlFlP",
       "timestamp": "2026-12-19T14:01:29+0000",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17916307311307704",
-      "text": "Spell something together — but backwards.\nTake turns adding one letter at a time, out loud, no peeking.\nSilly, a little ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhIR4yIjapl",
-      "timestamp": "2026-12-19T12:01:29+0000",
       "metrics": {
         "views": 6,
         "likes": 0,
