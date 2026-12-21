@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-21T02:22:12.636Z",
+  "updated_at": "2026-12-21T09:19:44.948Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwHjfZlL&_nc_oc=AdrMMKpb2ZPqObdAtLVLSqYb3jqMwHRupN93mL48CdeUtxSrSYXaeVvq5YZTVQz06vQ&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=ygPlI1YzJ7yeSbL5p8D5QA&_nc_tpa=Q5bMBQIGxgUwS2f3hMzWpfEgeKtgsiPjcG1e4obfGeRsVU66JKDNhZxaq-oaz3mq4wEBKbN2UT42M2kgTw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWwGM3C1fZkP_unK6WQ7XTaOBGk24kiw86tER91g09Tjg&oe=6B2E6D8A"
+    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwFyY9M3&_nc_oc=AdrWoUzvLqNm22nVKgFvwQ9QMCSm3s5xGEsdNW36qq97OYFTHia9zJAklOcXnrWR5cQ&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=FLOGZygSVyDkcSUXPbvg9w&_nc_tpa=Q5bMBQK9feaqIGOZ3_6V3laW0FC9T-8Mm4Krix6QVBN-E8FjFUS5MGQppoMrIN67pnZrHxyiBgT89V9vGg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW10jXqp_eSv-Jtk5lD-OHeol4Sr83uWKwRqHq-ci1dqg&oe=6B2EA5CA"
   },
   "summary": {
     "followers_count": 3,
-    "views": 70,
+    "views": 21,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -21,12 +21,27 @@
   },
   "top_posts": [
     {
+      "id": "18142833694759523",
+      "text": "When a child suddenly bursts into tears over something tiny — a wrong color cup, a sock that feels off — the small thing",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhNACDZFT6u",
+      "timestamp": "2026-12-21T08:01:39+0000",
+      "metrics": {
+        "views": 21,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18124326077077212",
       "text": "When a kid shuts down mid-task, the instinct is to push through it.\nBut sometimes the shutdown is the message — they hit",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhMCNtBkfGZ",
       "timestamp": "2026-12-20T23:01:33+0000",
       "metrics": {
-        "views": 9,
+        "views": 10,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18134265398483137",
-      "text": "A tutoring session that starts with a game almost always goes further than one that starts with a worksheet.\nNot because",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhK2ryvIdej",
-      "timestamp": "2026-12-20T12:01:30+0000",
+      "id": "18142833694759523",
+      "text": "When a child suddenly bursts into tears over something tiny — a wrong color cup, a sock that feels off — the small thing",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhNACDZFT6u",
+      "timestamp": "2026-12-21T08:01:39+0000",
       "metrics": {
-        "views": 17,
+        "views": 21,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18124326077077212",
       "text": "When a kid shuts down mid-task, the instinct is to push through it.\nBut sometimes the shutdown is the message — they hit",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhMCNtBkfGZ",
       "timestamp": "2026-12-20T23:01:33+0000",
       "metrics": {
-        "views": 9,
+        "views": 10,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-19T17:01:27+0000",
       "metrics": {
         "views": 14,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18100971227129929",
-      "text": "A child who won't write a single sentence will sometimes fill a whole page — if you give them a frame to fill in rather ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhIhS48m3oF",
-      "timestamp": "2026-12-19T14:16:06+0000",
-      "metrics": {
-        "views": 9,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
