@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-21T09:17:24.722Z",
+  "updated_at": "2026-12-21T19:14:27.480Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzIifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwE9VO4W&_nc_oc=AdoyQwp7VqMmxhT26RoCbzVR4nDiLw1U9dJeJjDombu3iLIsSSzGmrKAyoxO1OY9ZWQ&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=GRa6oJmb1TDrtHYghbaIhQ&_nc_tpa=Q5bMBQKe45WKTzQ2v4G_WaMIBOu1OcHa6KOTogm10hCG4k1HDCqpSZ19AD5qYi0L6cTOUgQZvbLjNVy1RQ&_nc_ct=FQQlChUILDwVAhUCAAAA&oh=00_AQXFrNNEahQSNyNQi-BnzAq6wAgMqg0FdCQZPCy0UOhJCA&oe=6B2EC85E"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=EBmhjtGPqmsQ7kNvwEeMO_K&_nc_oc=AdqGes6boxWqAt9ag7jiz7YpRrjzDCs0MLVK7OwQgcbJtFgDIbTp3ue43Oseje02KIo&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=wXfUPt3eLoFU9v-C-MmAZA&_nc_tpa=Q5bMBQLmIsTLLQ0eJk6qIADhZXihxDOOQ3tJTatrkwka2nDnXdB78_CN9d8j6lnnWhCZdZPSuCG9WYWOxg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUraqKSPGIcCi1T4Ecn5MwllHzGX-C-FaVnIF1UND5VdQ&oe=6B2F38DE"
   },
   "summary": {
     "followers_count": 1411,
-    "views": 166,
-    "likes": 5,
-    "replies": 2,
+    "views": 1200,
+    "likes": 20,
+    "replies": 6,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 170,
-    "engagement_rate": 102.41,
+    "engagement_total": 172,
+    "engagement_rate": 14.33,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -27,7 +27,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhDWAEYm0t-",
       "timestamp": "2026-12-17T14:01:12+0000",
       "metrics": {
-        "views": 4539,
+        "views": 4540,
         "likes": 5,
         "replies": 65,
         "reposts": 1,
@@ -42,7 +42,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_eywPnW-d",
       "timestamp": "2026-12-16T02:01:04+0000",
       "metrics": {
-        "views": 5697,
+        "views": 5698,
         "likes": 6,
         "replies": 36,
         "reposts": 4,
@@ -72,14 +72,14 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhMyPu7mzdA",
       "timestamp": "2026-12-21T06:01:10+0000",
       "metrics": {
-        "views": 761,
+        "views": 1207,
         "likes": 2,
-        "replies": 7,
+        "replies": 8,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 9
+      "engagement": 10
     },
     {
       "id": "18121780405818370",
@@ -99,12 +99,42 @@
   ],
   "recent_posts": [
     {
+      "id": "17882922033567663",
+      "text": "There's a stretch along the Great Ocean Road past the main lookouts — once the tour buses thin out, it gets genuinely qu",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhNpLbMFp6w",
+      "timestamp": "2026-12-21T14:01:11+0000",
+      "metrics": {
+        "views": 88,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "18153420658489564",
+      "text": "Barcelona eats dinner at 10pm like it's completely normal.\nYou show up at 8 and the restaurant is literally just... staf",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhNNuIgG2Dx",
+      "timestamp": "2026-12-21T10:01:15+0000",
+      "metrics": {
+        "views": 416,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 3
+    },
+    {
       "id": "17948478555094049",
       "text": "Plaça de Catalunya to Sagrada Família is literally the mandatory side quest as soon as you touch down in Barcelona. You ",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhM-670kt9k",
       "timestamp": "2026-12-21T07:52:12+0000",
       "metrics": {
-        "views": 18,
+        "views": 21,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -119,14 +149,14 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhMyPu7mzdA",
       "timestamp": "2026-12-21T06:01:10+0000",
       "metrics": {
-        "views": 761,
+        "views": 1207,
         "likes": 2,
-        "replies": 7,
+        "replies": 8,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 9
+      "engagement": 10
     },
     {
       "id": "18083038814425697",
@@ -134,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhMWy9hmC87",
       "timestamp": "2026-12-21T02:01:19+0000",
       "metrics": {
-        "views": 159,
+        "views": 170,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -149,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhL4Ee_CYgL",
       "timestamp": "2026-12-20T21:32:32+0000",
       "metrics": {
-        "views": 197,
+        "views": 209,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -164,7 +194,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhKfiPRk807",
       "timestamp": "2026-12-20T08:38:55+0000",
       "metrics": {
-        "views": 53,
+        "views": 54,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -179,7 +209,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhJxfKSjNgc",
       "timestamp": "2026-12-20T01:56:31+0000",
       "metrics": {
-        "views": 302,
+        "views": 303,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -194,7 +224,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhJROQ4jFa3",
       "timestamp": "2026-12-19T21:14:36+0000",
       "metrics": {
-        "views": 193,
+        "views": 194,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -209,7 +239,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhIObA4Ce8p",
       "timestamp": "2026-12-19T11:30:52+0000",
       "metrics": {
-        "views": 115,
+        "views": 116,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -217,36 +247,6 @@
         "shares": 0
       },
       "engagement": 0
-    },
-    {
-      "id": "18355551403284665",
-      "text": "Walking Urangan Pier never gets old for me 🏖️ It stretches 868 metres out into the bay — one of the longest piers in Au",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhHMySwjPps",
-      "timestamp": "2026-12-19T01:57:21+0000",
-      "metrics": {
-        "views": 196,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18104582765682872",
-      "text": "Esplanade coffee mornings in Urangan are my favourite slow start ☕ Spotted the Natural Bean sign along the cafe strip an",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhGu0crjD5w",
-      "timestamp": "2026-12-18T21:35:29+0000",
-      "metrics": {
-        "views": 126,
-        "likes": 0,
-        "replies": 2,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 2
     }
   ]
 }
