@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-20T22:33:48.898Z",
+  "updated_at": "2026-12-21T02:20:13.798Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwE2Cv7z&_nc_oc=AdrzfVf-7gb9bQU_IDFTtzXaavfapwOIysixk4ORaBSaD_xLGznNqpaYn7KHuBio_no&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=acjusUGI0jUV_aAaN4DZQA&_nc_tpa=Q5bMBQIAzZrsWVE8LH2ebiUsuhw4DyXNYxKTz1g2dzOtj2Od4uZ53mGJmBnDaHj8hK1jQg6zZxG94mqGgg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVLF8KQjub68S5M99osHJIjNsx-B9mmHBvRjtxiLd4SCQ&oe=6B2E1F9E"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwFoUmVY&_nc_oc=AdoBdO7B2Jwbg2Hn120kX8sxmxTidBxltuQEsoAt_JjT3sMj-1GKjEC_ZuROliJiiP8&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=1CIFkYCVvwtRX-PNbRAcUA&_nc_tpa=Q5bMBQKZw6H-ciOlh__Xb_vrYBOY2xgxL5qniSFNuJHtqAwJLj8nuiY8fTXTyPeRs5jRdj1MHXes5XdoLg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUeUgtzOzVmFh0d1hkgaxEGflwBj0unixIpSuwC0OPS8g&oe=6B2E57DE"
   },
   "summary": {
     "followers_count": 1411,
-    "views": 224,
-    "likes": 0,
+    "views": 275,
+    "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 173,
-    "engagement_rate": 77.23,
+    "engagement_total": 163,
+    "engagement_rate": 59.27,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -27,7 +27,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhDWAEYm0t-",
       "timestamp": "2026-12-17T14:01:12+0000",
       "metrics": {
-        "views": 4535,
+        "views": 4536,
         "likes": 5,
         "replies": 65,
         "reposts": 1,
@@ -67,21 +67,6 @@
       "engagement": 20
     },
     {
-      "id": "18092391602709299",
-      "text": "Tasmania wilderness is genuinely one of the quietest places I've ever stood — and I mean that in the best possible way.\n",
-      "permalink": "https://www.threads.com/@iams_ichi/post/Dg7no41Ff14",
-      "timestamp": "2026-12-14T14:01:25+0000",
-      "metrics": {
-        "views": 135,
-        "likes": 7,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 10
-    },
-    {
       "id": "18121780405818370",
       "text": "Dinner in Melbourne: omakase counter, eight courses, genuinely didn't check the price until after.\nLunch the next day: a",
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_6RA7liym",
@@ -95,16 +80,46 @@
         "shares": 0
       },
       "engagement": 8
+    },
+    {
+      "id": "18104781440538633",
+      "text": "Clocked in by the ocean, knocking back ginger beers in the QLD heat, and actually enjoying life for once. peak coastal e",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhB87URo_RA",
+      "timestamp": "2026-12-17T01:02:20+0000",
+      "metrics": {
+        "views": 379,
+        "likes": 0,
+        "replies": 4,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 1
+      },
+      "engagement": 4
     }
   ],
   "recent_posts": [
+    {
+      "id": "18083038814425697",
+      "text": "Japan is the only place I've seen someone apologize to a vending machine for taking too long to choose.\nThe politeness i",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhMWy9hmC87",
+      "timestamp": "2026-12-21T02:01:19+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18155883490564760",
       "text": "Fish and chips right opposite Urangan Pier just makes sense 🐟 Migaloo's took out Queensland's Best Fish & Chips 2026 an",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhL4Ee_CYgL",
       "timestamp": "2026-12-20T21:32:32+0000",
       "metrics": {
-        "views": 114,
+        "views": 176,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -232,21 +247,6 @@
         "shares": 0
       },
       "engagement": 20
-    },
-    {
-      "id": "18582752143079167",
-      "text": "Unpopular opinion: Tasmania wilderness is wasted on people who treat it like a bucket-list tick.\nYou need to sit in the ",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhFD34iG0eT",
-      "timestamp": "2026-12-18T06:01:17+0000",
-      "metrics": {
-        "views": 310,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
     }
   ]
 }
