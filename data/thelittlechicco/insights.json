@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-21T09:19:44.948Z",
+  "updated_at": "2026-12-21T19:16:11.901Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwFyY9M3&_nc_oc=AdrWoUzvLqNm22nVKgFvwQ9QMCSm3s5xGEsdNW36qq97OYFTHia9zJAklOcXnrWR5cQ&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=FLOGZygSVyDkcSUXPbvg9w&_nc_tpa=Q5bMBQK9feaqIGOZ3_6V3laW0FC9T-8Mm4Krix6QVBN-E8FjFUS5MGQppoMrIN67pnZrHxyiBgT89V9vGg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW10jXqp_eSv-Jtk5lD-OHeol4Sr83uWKwRqHq-ci1dqg&oe=6B2EA5CA"
+    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwHNBrq_&_nc_oc=AdqszLWceJyfzGwoe7F5D-rBtPBP_J4a5kWZ0lvc803HTdHIxYrdPu0mYC7Jmx0pdu4&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=KAKCy-AgJ9xpygfMcOMsUA&_nc_tpa=Q5bMBQJ91f-89uBumdO7KWCJQj3ft4GW6lNnmh2gYArajw8wr8rEtt9E0VFRsxP9DyP06JY-_XHxzTehCg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVHLesdPOFiJHZyJqFVROzKpL2WnZZLAg9CcE07n2P-fw&oe=6B2F4E8A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 21,
+    "views": 46,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,51 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18022600442747311",
+      "text": "A child who says 'I don't care' right after something goes wrong usually cares the most.\nThat phrase is often a door clo",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhN90CRmgq_",
+      "timestamp": "2026-12-21T17:01:30+0000",
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18117908528131535",
+      "text": "Tutoring materials have a pacing problem — most try to cover too much in one sitting, and kids mentally exit before they",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhNpO3AG4iw",
+      "timestamp": "2026-12-21T14:01:40+0000",
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18388328626231031",
+      "text": "Write a word on a piece of paper. Ask them to draw what it means — not write, just draw.\nNo pressure, no spelling, no wr",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhNbeaAIMa0",
+      "timestamp": "2026-12-21T12:01:27+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18142833694759523",
       "text": "When a child suddenly bursts into tears over something tiny — a wrong color cup, a sock that feels off — the small thing",
@@ -40,51 +85,6 @@
       "text": "When a kid shuts down mid-task, the instinct is to push through it.\nBut sometimes the shutdown is the message — they hit",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhMCNtBkfGZ",
       "timestamp": "2026-12-20T23:01:33+0000",
-      "metrics": {
-        "views": 10,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17948069193388033",
-      "text": "The design challenge with early English for young learners: too much too fast, and they shut down. Too bare, and there's",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhLtoZAH8gj",
-      "timestamp": "2026-12-20T20:01:38+0000",
-      "metrics": {
-        "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18016994360768511",
-      "text": "A kid who struggles to form sentences out loud will sometimes write one — if the pressure of real-time conversation is o",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhLZA3wHBpk",
-      "timestamp": "2026-12-20T17:01:28+0000",
-      "metrics": {
-        "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18123327235787022",
-      "text": "A child who goes quiet during something new isn't being shy.\nThey're usually processing — taking in more than they can s",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhLEb6Qmxan",
-      "timestamp": "2026-12-20T14:01:39+0000",
       "metrics": {
         "views": 10,
         "likes": 0,
@@ -98,6 +98,51 @@
   ],
   "recent_posts": [
     {
+      "id": "18022600442747311",
+      "text": "A child who says 'I don't care' right after something goes wrong usually cares the most.\nThat phrase is often a door clo",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhN90CRmgq_",
+      "timestamp": "2026-12-21T17:01:30+0000",
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18117908528131535",
+      "text": "Tutoring materials have a pacing problem — most try to cover too much in one sitting, and kids mentally exit before they",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhNpO3AG4iw",
+      "timestamp": "2026-12-21T14:01:40+0000",
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18388328626231031",
+      "text": "Write a word on a piece of paper. Ask them to draw what it means — not write, just draw.\nNo pressure, no spelling, no wr",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhNbeaAIMa0",
+      "timestamp": "2026-12-21T12:01:27+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18142833694759523",
       "text": "When a child suddenly bursts into tears over something tiny — a wrong color cup, a sock that feels off — the small thing",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhNACDZFT6u",
@@ -163,7 +208,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhLEb6Qmxan",
       "timestamp": "2026-12-20T14:01:39+0000",
       "metrics": {
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -192,51 +237,6 @@
       "text": "Grammar review materials have a layout problem — cram in too many rules and kids check out before they even start.\nThe d",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhKbN_uEdG_",
       "timestamp": "2026-12-20T08:01:30+0000",
-      "metrics": {
-        "views": 14,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18114597698190283",
-      "text": "Kids don't build routines by deciding to — they build them by doing the same small thing enough times that it stops feel",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhJdarAINX3",
-      "timestamp": "2026-12-19T23:01:28+0000",
-      "metrics": {
-        "views": 18,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18133830317476772",
-      "text": "When a kid cries over something that seems small, they're usually not crying about that thing.\nIt's the feeling they cou",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhJIz7nmmlF",
-      "timestamp": "2026-12-19T20:01:25+0000",
-      "metrics": {
-        "views": 16,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18139886443816915",
-      "text": "Write a sentence on a slip of paper. Cut it into individual words. Scramble them.\nNow hand it over and say nothing.\nThat",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhI0N5rmyHm",
-      "timestamp": "2026-12-19T17:01:27+0000",
       "metrics": {
         "views": 14,
         "likes": 0,
