@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-21T02:20:13.798Z",
+  "updated_at": "2026-12-21T09:17:24.722Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwFoUmVY&_nc_oc=AdoBdO7B2Jwbg2Hn120kX8sxmxTidBxltuQEsoAt_JjT3sMj-1GKjEC_ZuROliJiiP8&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=1CIFkYCVvwtRX-PNbRAcUA&_nc_tpa=Q5bMBQKZw6H-ciOlh__Xb_vrYBOY2xgxL5qniSFNuJHtqAwJLj8nuiY8fTXTyPeRs5jRdj1MHXes5XdoLg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUeUgtzOzVmFh0d1hkgaxEGflwBj0unixIpSuwC0OPS8g&oe=6B2E57DE"
+    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzIifQ%3D%3D&_nc_ohc=fwEvil4Nf9oQ7kNvwE9VO4W&_nc_oc=AdoyQwp7VqMmxhT26RoCbzVR4nDiLw1U9dJeJjDombu3iLIsSSzGmrKAyoxO1OY9ZWQ&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=GRa6oJmb1TDrtHYghbaIhQ&_nc_tpa=Q5bMBQKe45WKTzQ2v4G_WaMIBOu1OcHa6KOTogm10hCG4k1HDCqpSZ19AD5qYi0L6cTOUgQZvbLjNVy1RQ&_nc_ct=FQQlChUILDwVAhUCAAAA&oh=00_AQXFrNNEahQSNyNQi-BnzAq6wAgMqg0FdCQZPCy0UOhJCA&oe=6B2EC85E"
   },
   "summary": {
     "followers_count": 1411,
-    "views": 275,
-    "likes": 1,
-    "replies": 0,
+    "views": 166,
+    "likes": 5,
+    "replies": 2,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 163,
-    "engagement_rate": 59.27,
+    "engagement_total": 170,
+    "engagement_rate": 102.41,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -27,7 +27,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhDWAEYm0t-",
       "timestamp": "2026-12-17T14:01:12+0000",
       "metrics": {
-        "views": 4536,
+        "views": 4539,
         "likes": 5,
         "replies": 65,
         "reposts": 1,
@@ -42,7 +42,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dg_eywPnW-d",
       "timestamp": "2026-12-16T02:01:04+0000",
       "metrics": {
-        "views": 5696,
+        "views": 5697,
         "likes": 6,
         "replies": 36,
         "reposts": 4,
@@ -57,7 +57,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhFfV9HINw6",
       "timestamp": "2026-12-18T10:01:19+0000",
       "metrics": {
-        "views": 868,
+        "views": 870,
         "likes": 0,
         "replies": 20,
         "reposts": 0,
@@ -65,6 +65,21 @@
         "shares": 0
       },
       "engagement": 20
+    },
+    {
+      "id": "17933725665437251",
+      "text": "Unpopular opinion: the Gold Coast is actually better in winter than summer.\nTourists leave, the beaches go quiet, the li",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhMyPu7mzdA",
+      "timestamp": "2026-12-21T06:01:10+0000",
+      "metrics": {
+        "views": 761,
+        "likes": 2,
+        "replies": 7,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 9
     },
     {
       "id": "18121780405818370",
@@ -80,31 +95,46 @@
         "shares": 0
       },
       "engagement": 8
-    },
-    {
-      "id": "18104781440538633",
-      "text": "Clocked in by the ocean, knocking back ginger beers in the QLD heat, and actually enjoying life for once. peak coastal e",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhB87URo_RA",
-      "timestamp": "2026-12-17T01:02:20+0000",
-      "metrics": {
-        "views": 379,
-        "likes": 0,
-        "replies": 4,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 1
-      },
-      "engagement": 4
     }
   ],
   "recent_posts": [
+    {
+      "id": "17948478555094049",
+      "text": "Plaça de Catalunya to Sagrada Família is literally the mandatory side quest as soon as you touch down in Barcelona. You ",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhM-670kt9k",
+      "timestamp": "2026-12-21T07:52:12+0000",
+      "metrics": {
+        "views": 18,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17933725665437251",
+      "text": "Unpopular opinion: the Gold Coast is actually better in winter than summer.\nTourists leave, the beaches go quiet, the li",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhMyPu7mzdA",
+      "timestamp": "2026-12-21T06:01:10+0000",
+      "metrics": {
+        "views": 761,
+        "likes": 2,
+        "replies": 7,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 9
+    },
     {
       "id": "18083038814425697",
       "text": "Japan is the only place I've seen someone apologize to a vending machine for taking too long to choose.\nThe politeness i",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhMWy9hmC87",
       "timestamp": "2026-12-21T02:01:19+0000",
       "metrics": {
-        "views": 0,
+        "views": 159,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -119,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhL4Ee_CYgL",
       "timestamp": "2026-12-20T21:32:32+0000",
       "metrics": {
-        "views": 176,
+        "views": 197,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -134,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhKfiPRk807",
       "timestamp": "2026-12-20T08:38:55+0000",
       "metrics": {
-        "views": 51,
+        "views": 53,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -164,7 +194,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhJROQ4jFa3",
       "timestamp": "2026-12-19T21:14:36+0000",
       "metrics": {
-        "views": 192,
+        "views": 193,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -179,7 +209,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhIObA4Ce8p",
       "timestamp": "2026-12-19T11:30:52+0000",
       "metrics": {
-        "views": 113,
+        "views": 115,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -217,36 +247,6 @@
         "shares": 0
       },
       "engagement": 2
-    },
-    {
-      "id": "18476338888185324",
-      "text": "Hinterland locals don't go up there for the views.\nThey go for the excuse to drive slow, stop at a random fruit stall, a",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhF6zOaEQHc",
-      "timestamp": "2026-12-18T14:01:15+0000",
-      "metrics": {
-        "views": 338,
-        "likes": 0,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 3
-    },
-    {
-      "id": "18580245442075830",
-      "text": "Unpopular opinion: not having a fixed itinerary is actually the worst advice for solo Europe travel.\nThe best moments I ",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhFfV9HINw6",
-      "timestamp": "2026-12-18T10:01:19+0000",
-      "metrics": {
-        "views": 868,
-        "likes": 0,
-        "replies": 20,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 20
     }
   ]
 }
