@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-21T09:19:04.370Z",
+  "updated_at": "2026-12-21T19:15:43.924Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=oHftzbmPutgQ7kNvwHj9STF&_nc_oc=AdpOTqAgeW4iRPd2TxrB3glnnCOGy0sw807noT_fQa1BRMkXCsqRavL6lw4P4yBUqxI&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=cTfZqScEmliIBxt8hXgMHg&_nc_tpa=Q5bMBQK7Z0swD2vt0FZxkFV3OBODDnku5NgrKWvSElrjzMZzcr-ZQRsfW87HIuqwpQif1lH97pSSd1fENg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUDKm9USsVZAOxTwpifbO6iBcQuZIm5dhHNCHoAzhwTKg&oe=6B2EC39D"
+    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=oHftzbmPutgQ7kNvwFI-mfg&_nc_oc=AdouTHo7cOMlI3ExRhGKk8W83EWgAB_gFqrnMjw0kDZaVnNyjK1jnbMYMhlJaIZwA2s&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=tNKdCUFYrZp6G89U3hvlJg&_nc_tpa=Q5bMBQKzSWNtT3lxrf2HOQJSzRBOWmY_-rvKMhdZsQe3U9YOMmMQgGPeK8zAnQdTCAgbJ1uNU7I04BpsrA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUWaYeHdTCBGj3NMTEEMRMGrz4jnCRSoafYRZjqb42-CQ&oe=6B2F341D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 2,
-    "likes": 0,
-    "replies": 0,
+    "views": 15,
+    "likes": 1,
+    "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 6,
-    "engagement_rate": 300,
+    "engagement_rate": 40,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -34,6 +34,21 @@
         "shares": 0
       },
       "engagement": 2
+    },
+    {
+      "id": "18430835962152301",
+      "text": "She spent forty minutes arranging small rocks by size on the porch.\nNot because I asked. Because something in her needed",
+      "permalink": "https://www.threads.com/@momalexas/post/DhNpNPhlO5G",
+      "timestamp": "2026-12-21T14:01:27+0000",
+      "metrics": {
+        "views": 11,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
     },
     {
       "id": "18100944176692340",
@@ -79,14 +94,31 @@
         "shares": 0
       },
       "engagement": 1
+    }
+  ],
+  "recent_posts": [
+    {
+      "id": "18110474768378957",
+      "text": "My youngest would engage with letters for maybe two minutes before drifting — unless I hid the lesson inside something t",
+      "permalink": "https://www.threads.com/@momalexas/post/DhN91V4mu7-",
+      "timestamp": "2026-12-21T17:01:41+0000",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
-      "id": "18189162640444575",
-      "text": "Ben asked Grandpa, \"Who is brave at work?\"\n\nGrandpa smiled: \"Guess by their tools!\"\n\nSwipe for 2 mystery jobs and tell m",
-      "permalink": "https://www.threads.com/@momalexas/post/Dg0UsIZAnaY",
-      "timestamp": "2026-12-11T18:00:36+0000",
+      "id": "18430835962152301",
+      "text": "She spent forty minutes arranging small rocks by size on the porch.\nNot because I asked. Because something in her needed",
+      "permalink": "https://www.threads.com/@momalexas/post/DhNpNPhlO5G",
+      "timestamp": "2026-12-21T14:01:27+0000",
       "metrics": {
-        "views": 2,
+        "views": 11,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -94,9 +126,7 @@
         "shares": 0
       },
       "engagement": 1
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "17960320497029798",
       "text": "She came home from school and said she was fine.\nShe wasn't fine. She was just done explaining herself for the day.\nI st",
@@ -209,36 +239,6 @@
       "timestamp": "2026-12-17T17:01:29+0000",
       "metrics": {
         "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18025815590730917",
-      "text": "Rainy afternoons used to make me anxious — like I had to fill the time or I was failing somehow.\nThe ones I remember bes",
-      "permalink": "https://www.threads.com/@momalexas/post/DhDXsyClkLz",
-      "timestamp": "2026-12-17T14:16:03+0000",
-      "metrics": {
-        "views": 5,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17971474686249487",
-      "text": "Rainy afternoon, restless energy, and she wanted to decide what we did next.\nI almost took over — I had a plan already f",
-      "permalink": "https://www.threads.com/@momalexas/post/DhDWA9gIQ1N",
-      "timestamp": "2026-12-17T14:01:20+0000",
-      "metrics": {
-        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
