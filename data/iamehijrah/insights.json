@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-20T22:34:37.280Z",
+  "updated_at": "2026-12-21T02:21:06.568Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwGfGT2l&_nc_oc=AdqnzLamVi6hD5YLBIcg_lN1aot5rwdvwCIvSBpfmCOGl3tMky-GocGSyDM4qBACMDE&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=mB6yOZZfWq3OVZQKWK1zIw&_nc_tpa=Q5bMBQKrC4uTPozdD-QyExF4w9XzTQq3Miie6bGpi4TLu8xdWEWIYDCb_f-eW-TQC-JxAoV2s0Dyt_cmXA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUsrzAYZnvWdmyftowe9a0RSigtj3XZsgmW21IqscEKSw&oe=6B2E1113"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwFtkB4n&_nc_oc=Adq7Q57R_T9y9b0wKrU2xYMcsBbx07FY0uMN8IXjZWndRfOkJIPKiSVaQPSWRgN7kko&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=UAGfO8NsidV8nA1y3IFOrQ&_nc_tpa=Q5bMBQLjyNEay4pZEQNy7ux4NwKb-rWtGsornkVZRwZ-GgfLvdPqMCUzpM-Y_DzF3hT_c4vAgg7fXRK9qg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQU3xCOcKD9AUuRZmu_SSvCbnHJ_8Csw_KJamzTct8z4Kw&oe=6B2E4953"
   },
   "summary": {
     "followers_count": 11,
-    "views": 0,
+    "views": 10,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18126923128947963",
+      "text": "Nenek aku nggak pernah tidur tanpa baca Ayat Kursi dulu.\nBeliau bilang, \"Itu kunci rumah — bukan pintu, tapi hati.\"\nDulu",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhMP8hGlWCF",
+      "timestamp": "2026-12-21T01:01:28+0000",
+      "metrics": {
+        "views": 10,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18134995027850451",
       "text": "Unpopular opinion: rindu Tanah Suci itu kadang justru datang pas kamu ngerasa paling jauh dari sana.\nBukan pas lagi raji",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18100664429682573",
-      "text": "Habis Subuh, aku sering duduk sebentar dan bisik-bisik hauqalah pelan-pelan.\nBukan karena lagi down — tapi justru biar i",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhFz-deFPYW",
-      "timestamp": "2026-12-18T13:01:37+0000",
+      "id": "18126923128947963",
+      "text": "Nenek aku nggak pernah tidur tanpa baca Ayat Kursi dulu.\nBeliau bilang, \"Itu kunci rumah — bukan pintu, tapi hati.\"\nDulu",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhMP8hGlWCF",
+      "timestamp": "2026-12-21T01:01:28+0000",
       "metrics": {
-        "views": 6,
+        "views": 10,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18134995027850451",
       "text": "Unpopular opinion: rindu Tanah Suci itu kadang justru datang pas kamu ngerasa paling jauh dari sana.\nBukan pas lagi raji",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-18T01:01:48+0000",
       "metrics": {
         "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18123241231771506",
-      "text": "Ibu aku orangnya jarang ceramah — tapi satu hal yang beliau selalu ulang:\n\"Kalau mau muhasabah, jangan tanya 'udah ngapa",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhEM9-qmTiW",
-      "timestamp": "2026-12-17T22:01:32+0000",
-      "metrics": {
-        "views": 13,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
