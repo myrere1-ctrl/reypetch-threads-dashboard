@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-20T22:35:55.562Z",
+  "updated_at": "2026-12-21T02:22:12.636Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwEOtca6&_nc_oc=Adr5cKsaovOGjKfPk0ycbdJ2yDQBnQAnFXzITDipB5GhXOMlZ3pKZTetA08yZ_vOUpg&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=wjj9Y6eLxMoLyP2oSgZmzw&_nc_tpa=Q5bMBQILlKvlDEEyba77rTkgImE8i2HELxkRXErUcg3BJvVySuOHYssEr2fwG04bWE-45jf4y6vldIKBpw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWgskIDdy90PBUJ1PVFL_VZWdNFiyOI9eOAciohZ08SDQ&oe=6B2E354A"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=eSsT8GmyT_UQ7kNvwHjfZlL&_nc_oc=AdrMMKpb2ZPqObdAtLVLSqYb3jqMwHRupN93mL48CdeUtxSrSYXaeVvq5YZTVQz06vQ&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=ygPlI1YzJ7yeSbL5p8D5QA&_nc_tpa=Q5bMBQIGxgUwS2f3hMzWpfEgeKtgsiPjcG1e4obfGeRsVU66JKDNhZxaq-oaz3mq4wEBKbN2UT42M2kgTw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWwGM3C1fZkP_unK6WQ7XTaOBGk24kiw86tER91g09Tjg&oe=6B2E6D8A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 61,
+    "views": 70,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18124326077077212",
+      "text": "When a kid shuts down mid-task, the instinct is to push through it.\nBut sometimes the shutdown is the message — they hit",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhMCNtBkfGZ",
+      "timestamp": "2026-12-20T23:01:33+0000",
+      "metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "17948069193388033",
       "text": "The design challenge with early English for young learners: too much too fast, and they shut down. Too bare, and there's",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18123834550810716",
-      "text": "Grammar review materials have a layout problem — cram in too many rules and kids check out before they even start.\nThe d",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhKbN_uEdG_",
-      "timestamp": "2026-12-20T08:01:30+0000",
+      "id": "18124326077077212",
+      "text": "When a kid shuts down mid-task, the instinct is to push through it.\nBut sometimes the shutdown is the message — they hit",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhMCNtBkfGZ",
+      "timestamp": "2026-12-20T23:01:33+0000",
       "metrics": {
-        "views": 14,
+        "views": 9,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "17948069193388033",
       "text": "The design challenge with early English for young learners: too much too fast, and they shut down. Too bare, and there's",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-19T14:16:06+0000",
       "metrics": {
         "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18100711793698004",
-      "text": "Early writing practice has one tricky design constraint: the page can't feel like a test.\nKids who freeze up around writ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhIfnrHlFlP",
-      "timestamp": "2026-12-19T14:01:29+0000",
-      "metrics": {
-        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
