@@ -1,10 +1,10 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-22T16:58:33.046Z",
+  "updated_at": "2026-12-22T22:11:17.130Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwERAWTp&_nc_oc=AdoTHdUjaPYb5_a_42WkINJ4xzl5ObTCKyrfP2dEz8LnoSgN5CDqiDgUeyRbvGUWSOw&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=aKEMuDHW1Yq6zpBn7tQgnA&_nc_tpa=Q5bMBQL48NG2AYOPY0naxPDJ9FHKCgWT4fs9lBkI2Z5dk17YcklGJJKEKmQ5ftGhdySaVzPBOAjR4xNl2g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVMiHjxfERslPAAQ2-uIOUYfYwc0gHXwwmQ3-qZHE3Rww&oe=6B307BD3"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwEH-O5P&_nc_oc=AdqOXmSXXHjL8kpvhomi_wSmmxL2XoTRP5a0K_RueiISEBinYziyrlGXlSBTVabh-RQ&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=34ZV0DgQcCTP_UOpGYBkBw&_nc_tpa=Q5bMBQJoCs1XUO_QbRnMklqprq8XhxzWYzBimwIfNDDRUcIpQeO-QgcYARmgHj0xxyeXPnkCMLGrwtf3_g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXChobVLDv4mgxPnCfR32ke1U-r6FGUkCb_VCsmJHLU8Q&oe=6B30B413"
   },
   "summary": {
     "followers_count": 11,
@@ -21,12 +21,27 @@
   },
   "top_posts": [
     {
+      "id": "18119492074842843",
+      "text": "Unpopular opinion: Surat Yasin itu bukan cuma untuk orang yang sudah meninggal.\nAku baca pas lagi hidup — pas lagi cemas",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhRE8YHD04R",
+      "timestamp": "2026-12-22T22:01:32+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18201641293397111",
       "text": "Ibu aku nggak pernah terlambat sholat — bahkan pas lagi masak, beliau matiin kompor dulu sebelum adzan selesai.\nWaktu ak",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQbwWcFKDo",
       "timestamp": "2026-12-22T16:01:37+0000",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,12 +94,14 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "17962339602286738",
-      "text": "Dulu aku pikir La Hawla Wala Quwwata Illa Billah itu cuma diucap pas lagi kaget atau susah.\nTernyata aku pakai cara yang",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhPoRGblYnZ",
-      "timestamp": "2026-12-22T08:31:43+0000",
+      "id": "18119492074842843",
+      "text": "Unpopular opinion: Surat Yasin itu bukan cuma untuk orang yang sudah meninggal.\nAku baca pas lagi hidup — pas lagi cemas",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhRE8YHD04R",
+      "timestamp": "2026-12-22T22:01:32+0000",
       "metrics": {
         "views": 0,
         "likes": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18201641293397111",
       "text": "Ibu aku nggak pernah terlambat sholat — bahkan pas lagi masak, beliau matiin kompor dulu sebelum adzan selesai.\nWaktu ak",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQbwWcFKDo",
       "timestamp": "2026-12-22T16:01:37+0000",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-21T16:01:52+0000",
       "metrics": {
         "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18106689845067959",
-      "text": "Pernah nggak, udah pasrah tapi hati masih gelisah — kayak husnudzon sama Allah itu susah beneran dipraktekin?\nAku sering",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhNsqLHFqNu",
-      "timestamp": "2026-12-21T14:31:36+0000",
-      "metrics": {
-        "views": 13,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
