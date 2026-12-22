@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-22T09:10:55.591Z",
+  "updated_at": "2026-12-22T16:58:33.046Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwG3-vei&_nc_oc=AdqoggPehfbE2CKP5MJeOkyAEeLwy-9jsI4TL63hBuSzuU319SNHm8vLUsKp-bixYXw&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=4lb3otfkmMvtGg3mRjpbfg&_nc_tpa=Q5bMBQJz4GopTbMxHjmkVrW-j70AyoLKJIlOWpncWaX78iAEjPesehMtNtJ5YNF_Q4dP66grfMfZexK-YA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXvDnWjOGf8Lb4F846ngNLKmzM43miQlm-qsxvDn_tcNQ&oe=6B300B53"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwERAWTp&_nc_oc=AdoTHdUjaPYb5_a_42WkINJ4xzl5ObTCKyrfP2dEz8LnoSgN5CDqiDgUeyRbvGUWSOw&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=aKEMuDHW1Yq6zpBn7tQgnA&_nc_tpa=Q5bMBQL48NG2AYOPY0naxPDJ9FHKCgWT4fs9lBkI2Z5dk17YcklGJJKEKmQ5ftGhdySaVzPBOAjR4xNl2g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVMiHjxfERslPAAQ2-uIOUYfYwc0gHXwwmQ3-qZHE3Rww&oe=6B307BD3"
   },
   "summary": {
     "followers_count": 11,
-    "views": 0,
+    "views": 7,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,66 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18201641293397111",
+      "text": "Ibu aku nggak pernah terlambat sholat — bahkan pas lagi masak, beliau matiin kompor dulu sebelum adzan selesai.\nWaktu ak",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQbwWcFKDo",
+      "timestamp": "2026-12-22T16:01:37+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18095315060244803",
+      "text": "Dulu aku mikir sedekah itu soal jumlahnya — kalau belum ada lebih, nanti aja.\nTernyata yang bikin hati berat bukan karen",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQRb75FDEI",
+      "timestamp": "2026-12-22T14:31:27+0000",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18108167396643664",
+      "text": "Kapan terakhir kita doain orang tua — bukan karena momen tertentu, tapi cuma karena kangen dan takut waktu terus jalan?\n",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQHLAkkTqj",
+      "timestamp": "2026-12-22T13:01:46+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17985473601177473",
+      "text": "Capek nunggu sesuatu yang belum jelas kapan datengnya?\nAku juga. Dan sabar itu ternyata bukan \"diem aja\" — tapi tetap ja",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhP82ZmHGlY",
+      "timestamp": "2026-12-22T11:31:34+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "17962339602286738",
       "text": "Dulu aku pikir La Hawla Wala Quwwata Illa Billah itu cuma diucap pas lagi kaget atau susah.\nTernyata aku pakai cara yang",
@@ -34,12 +94,29 @@
         "shares": 0
       },
       "engagement": 0
+    }
+  ],
+  "recent_posts": [
+    {
+      "id": "18201641293397111",
+      "text": "Ibu aku nggak pernah terlambat sholat — bahkan pas lagi masak, beliau matiin kompor dulu sebelum adzan selesai.\nWaktu ak",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQbwWcFKDo",
+      "timestamp": "2026-12-22T16:01:37+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
-      "id": "18150403393517062",
-      "text": "4 hal soal sholawat yang baru aku sadarin belakangan (yang ke-3 agak bikin malu sih):\n1. Sholawat Nariyah — pertama kali",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhPTreKG8qv",
-      "timestamp": "2026-12-22T05:31:49+0000",
+      "id": "18095315060244803",
+      "text": "Dulu aku mikir sedekah itu soal jumlahnya — kalau belum ada lebih, nanti aja.\nTernyata yang bikin hati berat bukan karen",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQRb75FDEI",
+      "timestamp": "2026-12-22T14:31:27+0000",
       "metrics": {
         "views": 1,
         "likes": 0,
@@ -51,12 +128,12 @@
       "engagement": 0
     },
     {
-      "id": "17956674564352433",
-      "text": "Pernah ngerasa terpuruk banget, tapi masih bisa bangun pagi ini?\nItu udah cukup jadi alasan syukur yang besar.\nAku inget",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhO0w6CGDvy",
-      "timestamp": "2026-12-22T01:01:40+0000",
+      "id": "18108167396643664",
+      "text": "Kapan terakhir kita doain orang tua — bukan karena momen tertentu, tapi cuma karena kangen dan takut waktu terus jalan?\n",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQHLAkkTqj",
+      "timestamp": "2026-12-22T13:01:46+0000",
       "metrics": {
-        "views": 6,
+        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -66,12 +143,12 @@
       "engagement": 0
     },
     {
-      "id": "17968873011228763",
-      "text": "Malam ini aku tanya diri sendiri — kapan terakhir baca Al-Waqiah, bukan karena rutinitas, tapi karena beneran butuh?\nJuj",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhOgMC8Afxy",
-      "timestamp": "2026-12-21T22:01:53+0000",
+      "id": "17985473601177473",
+      "text": "Capek nunggu sesuatu yang belum jelas kapan datengnya?\nAku juga. Dan sabar itu ternyata bukan \"diem aja\" — tapi tetap ja",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhP82ZmHGlY",
+      "timestamp": "2026-12-22T11:31:34+0000",
       "metrics": {
-        "views": 4,
+        "views": 0,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -80,23 +157,6 @@
       },
       "engagement": 0
     },
-    {
-      "id": "18424505101082751",
-      "text": "Lagi buntu dan rasanya semua berat banget?\nAku pernah. Dan yang pelan-pelan nolong bukan solusinya — tapi sholat Dhuha-n",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhN2_WGmrLu",
-      "timestamp": "2026-12-21T16:01:52+0000",
-      "metrics": {
-        "views": 9,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    }
-  ],
-  "recent_posts": [
     {
       "id": "17962339602286738",
       "text": "Dulu aku pikir La Hawla Wala Quwwata Illa Billah itu cuma diucap pas lagi kaget atau susah.\nTernyata aku pakai cara yang",
@@ -178,67 +238,7 @@
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhNsqLHFqNu",
       "timestamp": "2026-12-21T14:31:36+0000",
       "metrics": {
-        "views": 11,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17916786888574061",
-      "text": "4 amalan kecil yang pelan-pelan ngajarin aku bersyukur (yang ke-3 sering aku skip padahal penting banget)\n1. Dzikir pagi",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhNiYsjm28v",
-      "timestamp": "2026-12-21T13:01:50+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18056776451817728",
-      "text": "Unpopular opinion: tahajjud itu justru paling berat bukan pas kamu lagi susah — tapi pas kamu lagi \"baik-baik aja\".\nKare",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhNYDc3oNGa",
-      "timestamp": "2026-12-21T11:31:33+0000",
-      "metrics": {
-        "views": 15,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18505845829109061",
-      "text": "Nenek aku nggak pernah skip dzikir pagi — bahkan pas beliau lagi sakit pun.\nWaktu aku tanya kenapa, beliau cuma bilang: ",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhNDcaQHDj7",
-      "timestamp": "2026-12-21T08:31:28+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18380344777245632",
-      "text": "",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhM4iqtkd_q",
-      "timestamp": "2026-12-21T06:55:39+0000",
-      "metrics": {
-        "views": 6,
+        "views": 13,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
