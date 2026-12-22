@@ -1,25 +1,40 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-21T19:15:43.924Z",
+  "updated_at": "2026-12-22T01:38:50.622Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=oHftzbmPutgQ7kNvwFI-mfg&_nc_oc=AdouTHo7cOMlI3ExRhGKk8W83EWgAB_gFqrnMjw0kDZaVnNyjK1jnbMYMhlJaIZwA2s&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=tNKdCUFYrZp6G89U3hvlJg&_nc_tpa=Q5bMBQKzSWNtT3lxrf2HOQJSzRBOWmY_-rvKMhdZsQe3U9YOMmMQgGPeK8zAnQdTCAgbJ1uNU7I04BpsrA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUWaYeHdTCBGj3NMTEEMRMGrz4jnCRSoafYRZjqb42-CQ&oe=6B2F341D"
+    "picture": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=oHftzbmPutgQ7kNvwGztqlV&_nc_oc=Adqa84aowDjPkcr7O7inyk_rTRqkkUZUw17kz3xOCAIrhBjm50teH02DChkQmu4oo8g&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=9oliHKhP_WMscb-EOm2tfg&_nc_tpa=Q5bMBQLygQCBMPHghe4MVx0aF9LYF_ai5CIBn9KqV1X11m7qsnPSmiME0Z7SeXdrHM_Fb_TulgUG3GTKTg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUksr7cDZRaZsAvbIkVu9JjayPtsUU3uFpRus64eAlsyg&oe=6B2FA49D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 15,
+    "views": 19,
     "likes": 1,
-    "replies": 1,
+    "replies": 2,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 6,
-    "engagement_rate": 40,
+    "engagement_total": 7,
+    "engagement_rate": 36.84,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18430835962152301",
+      "text": "She spent forty minutes arranging small rocks by size on the porch.\nNot because I asked. Because something in her needed",
+      "permalink": "https://www.threads.com/@momalexas/post/DhNpNPhlO5G",
+      "timestamp": "2026-12-21T14:01:27+0000",
+      "metrics": {
+        "views": 11,
+        "likes": 0,
+        "replies": 2,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 2
+    },
     {
       "id": "18090290144520506",
       "text": "When mine were small, I thought introducing English early meant making it feel important.\nIt didn't. The moments it actu",
@@ -34,21 +49,6 @@
         "shares": 0
       },
       "engagement": 2
-    },
-    {
-      "id": "18430835962152301",
-      "text": "She spent forty minutes arranging small rocks by size on the porch.\nNot because I asked. Because something in her needed",
-      "permalink": "https://www.threads.com/@momalexas/post/DhNpNPhlO5G",
-      "timestamp": "2026-12-21T14:01:27+0000",
-      "metrics": {
-        "views": 11,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
     },
     {
       "id": "18100944176692340",
@@ -120,12 +120,12 @@
       "metrics": {
         "views": 11,
         "likes": 0,
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 1
+      "engagement": 2
     },
     {
       "id": "17960320497029798",
