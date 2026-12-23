@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-23T02:36:48.634Z",
+  "updated_at": "2026-12-23T10:27:24.136Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwGljlbP&_nc_oc=AdqKDVbMP0snz2oKWvO_Ero8qGvSaApmdyiAUFPj2hAbI6ZGt9zjr99QQLv643Pg2aU&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Sx2bitHjAX_TrRv4YmmWcw&_nc_tpa=Q5bMBQIH5GyIifsdYhbyejsn6ub2-sOZtd2lxseoy_ZAAlOySFGg9uO5tph7VIHle2R1QGhzVrcM4A3QEw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWbfdgtxbzwg5IQ4jW95pNhVCJP3pSaIcY-E2qprg1DRQ&oe=6B30EC53"
+    "picture": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwFw8BBT&_nc_oc=AdouYIkVTMfKVrIzKR198_Kov0JofEDLQ8Uf3S_XpCPXCLrchAc6iaPoSTXxnAwGN9c&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=LznScJEpUUFlOmweprrkKw&_nc_tpa=Q5bMBQKUYgGFrCrwgvg78Oi785448OK0QJVBMuKCAT4VN6eJYXbwHaTBergRtr33qtjCSw-1t3h8dCh-Wg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVYXvOm-eg7zTaaSnB6Md57k8tsHhhTwKEB332GLdyNFQ&oe=6B315CD3"
   },
   "summary": {
     "followers_count": 11,
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,36 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18130863200317796",
+      "text": "Jam 3 pagi, overthinking belum juga berhenti — itu titik aku akhirnya bangun buat tahajjud.\nBukan karena tiba-tiba alim.",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhSNB4tlRHK",
+      "timestamp": "2026-12-23T08:31:25+0000",
+      "metrics": {
+        "views": 14,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18405641704205599",
+      "text": "Dulu aku mikir dzikir pagi & petang itu cuma rutinitas — asal dibaca, asal kelar, lanjut aktivitas.\nTernyata yang bikin ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhR4bWzjdWZ",
+      "timestamp": "2026-12-23T05:31:24+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "17935875942425497",
       "text": "Istighfar itu... aku sering ucap cepat-cepat, kayak ngejar target.\nTapi belakangan aku coba pelan — satu kalimat, sambil",
@@ -64,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18095315060244803",
-      "text": "Dulu aku mikir sedekah itu soal jumlahnya — kalau belum ada lebih, nanti aja.\nTernyata yang bikin hati berat bukan karen",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQRb75FDEI",
-      "timestamp": "2026-12-22T14:31:27+0000",
+      "id": "18130863200317796",
+      "text": "Jam 3 pagi, overthinking belum juga berhenti — itu titik aku akhirnya bangun buat tahajjud.\nBukan karena tiba-tiba alim.",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhSNB4tlRHK",
+      "timestamp": "2026-12-23T08:31:25+0000",
       "metrics": {
-        "views": 1,
+        "views": 14,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -81,10 +113,10 @@
       "engagement": 0
     },
     {
-      "id": "18108167396643664",
-      "text": "Kapan terakhir kita doain orang tua — bukan karena momen tertentu, tapi cuma karena kangen dan takut waktu terus jalan?\n",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQHLAkkTqj",
-      "timestamp": "2026-12-22T13:01:46+0000",
+      "id": "18405641704205599",
+      "text": "Dulu aku mikir dzikir pagi & petang itu cuma rutinitas — asal dibaca, asal kelar, lanjut aktivitas.\nTernyata yang bikin ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhR4bWzjdWZ",
+      "timestamp": "2026-12-23T05:31:24+0000",
       "metrics": {
         "views": 3,
         "likes": 0,
@@ -94,9 +126,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "17935875942425497",
       "text": "Istighfar itu... aku sering ucap cepat-cepat, kayak ngejar target.\nTapi belakangan aku coba pelan — satu kalimat, sambil",
@@ -209,36 +239,6 @@
       "timestamp": "2026-12-22T05:31:49+0000",
       "metrics": {
         "views": 1,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17956674564352433",
-      "text": "Pernah ngerasa terpuruk banget, tapi masih bisa bangun pagi ini?\nItu udah cukup jadi alasan syukur yang besar.\nAku inget",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhO0w6CGDvy",
-      "timestamp": "2026-12-22T01:01:40+0000",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17968873011228763",
-      "text": "Malam ini aku tanya diri sendiri — kapan terakhir baca Al-Waqiah, bukan karena rutinitas, tapi karena beneran butuh?\nJuj",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhOgMC8Afxy",
-      "timestamp": "2026-12-21T22:01:53+0000",
-      "metrics": {
-        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
