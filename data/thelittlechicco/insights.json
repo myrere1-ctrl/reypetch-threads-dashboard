@@ -1,21 +1,21 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-22T22:12:19.769Z",
+  "updated_at": "2026-12-23T02:38:00.644Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=Y-fkRKWcXnsQ7kNvwGu9WEN&_nc_oc=AdpTs_8HzBjzIk6iGlAVPa2z57cB7FJ2OrbTmjQ9NSp-nW7WcXySYu-s6IdOs1MDB-M&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=cyCvNo4Mp7ybSHIbrkOV_g&_nc_tpa=Q5bMBQKwPk9byOonxUNSMdxQCHmadjeN8P6By6RGWorNzuhZZTsE62HGe1p0POEIwbpQnswWb47dNCk3Sw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWDJSpdD-KDUFkdiM53PLPNqbk05PvA8YSEMxJPJyh-7w&oe=6B30D84A"
+    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=Y-fkRKWcXnsQ7kNvwHqPTvF&_nc_oc=AdqrIaZ-GpAEwQvzajb1N91joTop-eAebkezVM2osyaTyhPbi3oun1Q9--JlJ9V9uG4&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=SGrWYTfU0CwCTTcsEVrmtQ&_nc_tpa=Q5bMBQKW9D3L5PtHfkE_Q3ojriS2YSh3o0XnpMopyxyTvEg6Lgo9DqTaNqwDnzEoHj6aT5-NxOnJMDJTAg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVLxAmAel4sHbPY7XhFUDreR8nX4-DNFHUD4PyzWshr0A&oe=6B31108A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 78,
+    "views": 81,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 2,
-    "engagement_rate": 2.56,
+    "engagement_rate": 2.47,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -36,12 +36,27 @@
       "engagement": 2
     },
     {
+      "id": "18121454738121214",
+      "text": "The tricky part of designing a first sentence workbook is figuring out where writing actually breaks down — and for most",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhRLzJSiYjg",
+      "timestamp": "2026-12-22T23:01:27+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18080338877767616",
       "text": "A child who suddenly refuses to do something they were fine with yesterday isn't being difficult.\nSomething shifted — an",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhQ3MlRGhe-",
       "timestamp": "2026-12-22T20:01:25+0000",
       "metrics": {
-        "views": 29,
+        "views": 30,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18127822999923139",
-      "text": "Structured habits stick better when they start tiny — not an hour of study, but five minutes in the same spot, same time",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhQN_xVEeeX",
-      "timestamp": "2026-12-22T14:01:24+0000",
+      "id": "18121454738121214",
+      "text": "The tricky part of designing a first sentence workbook is figuring out where writing actually breaks down — and for most",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhRLzJSiYjg",
+      "timestamp": "2026-12-22T23:01:27+0000",
       "metrics": {
-        "views": 11,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18080338877767616",
       "text": "A child who suddenly refuses to do something they were fine with yesterday isn't being difficult.\nSomething shifted — an",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhQ3MlRGhe-",
       "timestamp": "2026-12-22T20:01:25+0000",
       "metrics": {
-        "views": 29,
+        "views": 30,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-21T17:01:30+0000",
       "metrics": {
         "views": 8,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18117908528131535",
-      "text": "Tutoring materials have a pacing problem — most try to cover too much in one sitting, and kids mentally exit before they",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhNpO3AG4iw",
-      "timestamp": "2026-12-21T14:01:40+0000",
-      "metrics": {
-        "views": 12,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
