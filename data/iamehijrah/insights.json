@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-22T22:11:17.130Z",
+  "updated_at": "2026-12-23T02:36:48.634Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwEH-O5P&_nc_oc=AdqOXmSXXHjL8kpvhomi_wSmmxL2XoTRP5a0K_RueiISEBinYziyrlGXlSBTVabh-RQ&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=34ZV0DgQcCTP_UOpGYBkBw&_nc_tpa=Q5bMBQJoCs1XUO_QbRnMklqprq8XhxzWYzBimwIfNDDRUcIpQeO-QgcYARmgHj0xxyeXPnkCMLGrwtf3_g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXChobVLDv4mgxPnCfR32ke1U-r6FGUkCb_VCsmJHLU8Q&oe=6B30B413"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=PMIT1T1iSo4Q7kNvwGljlbP&_nc_oc=AdqKDVbMP0snz2oKWvO_Ero8qGvSaApmdyiAUFPj2hAbI6ZGt9zjr99QQLv643Pg2aU&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Sx2bitHjAX_TrRv4YmmWcw&_nc_tpa=Q5bMBQIH5GyIifsdYhbyejsn6ub2-sOZtd2lxseoy_ZAAlOySFGg9uO5tph7VIHle2R1QGhzVrcM4A3QEw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWbfdgtxbzwg5IQ4jW95pNhVCJP3pSaIcY-E2qprg1DRQ&oe=6B30EC53"
   },
   "summary": {
     "followers_count": 11,
-    "views": 7,
+    "views": 15,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -21,12 +21,27 @@
   },
   "top_posts": [
     {
+      "id": "17935875942425497",
+      "text": "Istighfar itu... aku sering ucap cepat-cepat, kayak ngejar target.\nTapi belakangan aku coba pelan — satu kalimat, sambil",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhRZiqREbJ3",
+      "timestamp": "2026-12-23T01:01:32+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18119492074842843",
       "text": "Unpopular opinion: Surat Yasin itu bukan cuma untuk orang yang sudah meninggal.\nAku baca pas lagi hidup — pas lagi cemas",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhRE8YHD04R",
       "timestamp": "2026-12-22T22:01:32+0000",
       "metrics": {
-        "views": 0,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,12 +94,14 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "17985473601177473",
-      "text": "Capek nunggu sesuatu yang belum jelas kapan datengnya?\nAku juga. Dan sabar itu ternyata bukan \"diem aja\" — tapi tetap ja",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhP82ZmHGlY",
-      "timestamp": "2026-12-22T11:31:34+0000",
+      "id": "17935875942425497",
+      "text": "Istighfar itu... aku sering ucap cepat-cepat, kayak ngejar target.\nTapi belakangan aku coba pelan — satu kalimat, sambil",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhRZiqREbJ3",
+      "timestamp": "2026-12-23T01:01:32+0000",
       "metrics": {
         "views": 0,
         "likes": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18119492074842843",
       "text": "Unpopular opinion: Surat Yasin itu bukan cuma untuk orang yang sudah meninggal.\nAku baca pas lagi hidup — pas lagi cemas",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhRE8YHD04R",
       "timestamp": "2026-12-22T22:01:32+0000",
       "metrics": {
-        "views": 0,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-21T22:01:53+0000",
       "metrics": {
         "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18424505101082751",
-      "text": "Lagi buntu dan rasanya semua berat banget?\nAku pernah. Dan yang pelan-pelan nolong bukan solusinya — tapi sholat Dhuha-n",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhN2_WGmrLu",
-      "timestamp": "2026-12-21T16:01:52+0000",
-      "metrics": {
-        "views": 9,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
