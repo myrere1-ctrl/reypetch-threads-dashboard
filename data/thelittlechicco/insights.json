@@ -1,21 +1,21 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-23T02:38:00.644Z",
+  "updated_at": "2026-12-23T10:28:19.798Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=Y-fkRKWcXnsQ7kNvwHqPTvF&_nc_oc=AdqrIaZ-GpAEwQvzajb1N91joTop-eAebkezVM2osyaTyhPbi3oun1Q9--JlJ9V9uG4&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=SGrWYTfU0CwCTTcsEVrmtQ&_nc_tpa=Q5bMBQKW9D3L5PtHfkE_Q3ojriS2YSh3o0XnpMopyxyTvEg6Lgo9DqTaNqwDnzEoHj6aT5-NxOnJMDJTAg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVLxAmAel4sHbPY7XhFUDreR8nX4-DNFHUD4PyzWshr0A&oe=6B31108A"
+    "picture": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=Y-fkRKWcXnsQ7kNvwHwYaPv&_nc_oc=Adq09iTtKUNLZ9hXQlLat2LlVfpm_IISIvgbapB05VKGy7JHPUfHFsCpyJDHxlLjQSI&_nc_zt=24&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=AUNLNw8cq-KvO2155Zqd0A&_nc_tpa=Q5bMBQKv9gAJmZjMUrVF3NSyWJLUWffqajxuzD7o8DySV45e75HdbDl5OgecpLwm3wBqumWaIkmQua7B3w&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQU8iIfwtsZnVgA3qf3wts_xx98mfHJlt5C8JLpnebQ1JQ&oe=6B31810A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 81,
-    "likes": 1,
+    "views": 7,
+    "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 2,
-    "engagement_rate": 2.47,
+    "engagement_rate": 28.57,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -34,6 +34,21 @@
         "shares": 0
       },
       "engagement": 2
+    },
+    {
+      "id": "17897667936685655",
+      "text": "A child who goes quiet right after being corrected isn't sulking — they're usually trying to hold something together.\nTh",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhSJlnDFpkB",
+      "timestamp": "2026-12-23T08:01:21+0000",
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
       "id": "18121454738121214",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18022756481953459",
-      "text": "Structured study habits don't stick because a child was told to sit down and focus.\nThey stick because the routine becam",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhQPr3NFQaC",
-      "timestamp": "2026-12-22T14:16:09+0000",
+      "id": "17897667936685655",
+      "text": "A child who goes quiet right after being corrected isn't sulking — they're usually trying to hold something together.\nTh",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhSJlnDFpkB",
+      "timestamp": "2026-12-23T08:01:21+0000",
       "metrics": {
-        "views": 9,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18121454738121214",
       "text": "The tricky part of designing a first sentence workbook is figuring out where writing actually breaks down — and for most",
@@ -193,7 +208,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhPkyyeFR4b",
       "timestamp": "2026-12-22T08:01:22+0000",
       "metrics": {
-        "views": 2,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-21T20:01:26+0000",
       "metrics": {
         "views": 14,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18022600442747311",
-      "text": "A child who says 'I don't care' right after something goes wrong usually cares the most.\nThat phrase is often a door clo",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhN90CRmgq_",
-      "timestamp": "2026-12-21T17:01:30+0000",
-      "metrics": {
-        "views": 8,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
