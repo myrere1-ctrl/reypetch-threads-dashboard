@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-24T18:57:02.894Z",
+  "updated_at": "2026-12-24T23:35:51.194Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=cF1rUxcs7IwQ7kNvwEKECYb&_nc_oc=AdrfYyD3yxGh24Q2xvNXzK84n-2ykt3i9kBkS7Wo77UygZEmM5A3z-Nyyz8VX4-6VKA&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=E170oCNpzZqI85Sqt3woXg&_nc_tpa=Q5bMBQLcjOBXXOBrLS1c0jAv4_qBdGoWXRYSIqhs7iwDVw6AQ1JCyDQMjfoWPX4uuPcMAzLBsahMbVlRdg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXNR9YxEtcOZIIUDv38S-Cd1Xwuptp0sG66aBH3c3T0ig&oe=6B332D5E"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=cF1rUxcs7IwQ7kNvwEps4FX&_nc_oc=AdrfqREED0SK_ajw_DwbXSQaaq9Ly_APdq4CX7mLqbXkOULf4En0qUB6n1TPtrUOQro&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=-r4xnfV1TOXlrRp_Vuer8w&_nc_tpa=Q5bMBQKshVtdyNQtIWXJ5Qt1sDvpVV8mUiDqDLK9Yq4HUPS0ZsqR-gFy6oNjFFUiHB0Qws_eo_mXMADI9g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWKbEt04etPtcw8pwRg4syN7-e04_LSMPA_GhZDR15cfA&oe=6B33659E"
   },
   "summary": {
     "followers_count": 1412,
-    "views": 227,
-    "likes": 2,
+    "views": 265,
+    "likes": 4,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 123,
-    "engagement_rate": 54.19,
+    "engagement_total": 121,
+    "engagement_rate": 45.66,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -27,7 +27,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhQOAhmm4H9",
       "timestamp": "2026-12-22T14:01:30+0000",
       "metrics": {
-        "views": 5618,
+        "views": 5621,
         "likes": 4,
         "replies": 83,
         "reposts": 0,
@@ -87,7 +87,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhPygy7GyXS",
       "timestamp": "2026-12-22T10:01:13+0000",
       "metrics": {
-        "views": 194,
+        "views": 195,
         "likes": 0,
         "replies": 2,
         "reposts": 0,
@@ -99,12 +99,27 @@
   ],
   "recent_posts": [
     {
+      "id": "18151570495611407",
+      "text": "Merry Christmas 🎄\nWherever you are and whoever you're with today, hope it's a warm one 🤍",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhWJK5II7op",
+      "timestamp": "2026-12-24T21:14:07+0000",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "17990923632003183",
       "text": "Tasmania wilderness hits different when you stop fighting the silence.\nNo background noise, no crowd hum — just you and ",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhVXkKFFD33",
       "timestamp": "2026-12-24T14:01:12+0000",
       "metrics": {
-        "views": 88,
+        "views": 95,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -119,7 +134,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhU8GtHoUul",
       "timestamp": "2026-12-24T10:01:15+0000",
       "metrics": {
-        "views": 68,
+        "views": 70,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -149,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhUFK1flbqO",
       "timestamp": "2026-12-24T02:01:13+0000",
       "metrics": {
-        "views": 516,
+        "views": 532,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,7 +239,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhQOAhmm4H9",
       "timestamp": "2026-12-22T14:01:30+0000",
       "metrics": {
-        "views": 5618,
+        "views": 5621,
         "likes": 4,
         "replies": 83,
         "reposts": 0,
@@ -232,21 +247,6 @@
         "shares": 0
       },
       "engagement": 87
-    },
-    {
-      "id": "17925253233244272",
-      "text": "Everyone told me French waiters are rude. What they actually mean is: French waiters won't perform enthusiasm they don't",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhPygy7GyXS",
-      "timestamp": "2026-12-22T10:01:13+0000",
-      "metrics": {
-        "views": 194,
-        "likes": 0,
-        "replies": 2,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 2
     }
   ]
 }
