@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-23T23:14:30.192Z",
+  "updated_at": "2026-12-24T03:27:39.146Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=EBmhjtGPqmsQ7kNvwEoDIAo&_nc_oc=Adp2gzJ8lK1JLWf5FPwBFyTw3-77t5PHD4z-TskKEhxMYqk6b2pTokhvuqBB595OqtQ&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=c6mlk0citfR3vo4x8EPyqw&_nc_tpa=Q5bMBQK0Iq6m9oOLagEpUxuUO0eaEPlq5JaASB-VoolX-zaifUdSe2DuMqhf9yDXNxZ1NWaqcp8yIwh9cA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUdDUXlLdxabx6yBxGKRqtqa6GrVcN2xVxokkyhJH10sQ&oe=6B32141E"
+    "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=EBmhjtGPqmsQ7kNvwFvoQhi&_nc_oc=AdqS3siHIwszvocpRyz9UIjD-ncxeIjC375lXGWoCFmYO1u7DFUmsXby_P8G0DrryK4&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=t9Co4CCeMiszgtuRiujMQg&_nc_tpa=Q5bMBQIoSWxZxTcAmdINSYfX0SfmO1pHOWibgUGgMY8_GbnMTicUIzwFGBEoC7he7WrfHY7quwr9ZTjahA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXVMuYqxFIH1Z7mf572f7ztlq3za8kxf-Tb_SD_63jR6A&oe=6B324C5E"
   },
   "summary": {
     "followers_count": 1412,
-    "views": 2860,
-    "likes": 66,
-    "replies": 15,
+    "views": 3399,
+    "likes": 72,
+    "replies": 25,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 144,
-    "engagement_rate": 5.03,
+    "engagement_rate": 4.24,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -27,7 +27,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhQOAhmm4H9",
       "timestamp": "2026-12-22T14:01:30+0000",
       "metrics": {
-        "views": 5540,
+        "views": 5593,
         "likes": 4,
         "replies": 82,
         "reposts": 0,
@@ -99,12 +99,27 @@
   ],
   "recent_posts": [
     {
+      "id": "18025735637958434",
+      "text": "Unpopular opinion: Kyoto is better when you stop trying to see all of it.\nThe temples will still be there. The quiet all",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhUFK1flbqO",
+      "timestamp": "2026-12-24T02:01:13+0000",
+      "metrics": {
+        "views": 404,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18124551331778910",
       "text": "NSW south coast towns have this unspoken rule: the bakery closes when it feels like it, the servo is also the post offic",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhSyxrmltO0",
       "timestamp": "2026-12-23T14:01:15+0000",
       "metrics": {
-        "views": 73,
+        "views": 76,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -119,7 +134,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhSXTk7JNGe",
       "timestamp": "2026-12-23T10:01:13+0000",
       "metrics": {
-        "views": 247,
+        "views": 250,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -134,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhR72MqlvEl",
       "timestamp": "2026-12-23T06:01:17+0000",
       "metrics": {
-        "views": 323,
+        "views": 348,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -149,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhRgXTDFp3n",
       "timestamp": "2026-12-23T02:01:07+0000",
       "metrics": {
-        "views": 482,
+        "views": 484,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -164,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhQOAhmm4H9",
       "timestamp": "2026-12-22T14:01:30+0000",
       "metrics": {
-        "views": 5540,
+        "views": 5593,
         "likes": 4,
         "replies": 82,
         "reposts": 0,
@@ -225,21 +240,6 @@
       "timestamp": "2026-12-22T02:01:10+0000",
       "metrics": {
         "views": 409,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
-    },
-    {
-      "id": "17882922033567663",
-      "text": "There's a stretch along the Great Ocean Road past the main lookouts — once the tour buses thin out, it gets genuinely qu",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhNpLbMFp6w",
-      "timestamp": "2026-12-21T14:01:11+0000",
-      "metrics": {
-        "views": 152,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
