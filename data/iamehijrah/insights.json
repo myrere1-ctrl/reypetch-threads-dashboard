@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-23T23:15:16.322Z",
+  "updated_at": "2026-12-24T03:28:24.462Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kWm3V7YSsAcQ7kNvwF0jtD-&_nc_oc=AdrfCvwt2ngRfBvgHtn_4xFY890imMfXPqn2Tqc-tw8HU-6hYHWmAPcmqtg7qsiV180&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=9QZAb2cSD9Ppbuj-FQq8PA&_nc_tpa=Q5bMBQLoJCrTNcpqp30wtsmO7iaP-oB894uCRj7ThRieXZvmeY9GbgpHxYICdwmj1SNpe9-xBWTokCjh9Q&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW2nkaq8HvoKLQgVcknVTuGrvTrACpZOiqZF65ozAaZkA&oe=6B323DD3"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kWm3V7YSsAcQ7kNvwEhFnNm&_nc_oc=Adqn9eaNeTZHK5IUVu0g2zT_Ad4ZnZhapN61UZR65l6JjA7zPruTn8s5XBlJorq7_L4&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=4GummBwIt6OngVUvGtBVBg&_nc_tpa=Q5bMBQLCrKctcKRHbXYYD-4h9xfQjbZHvbUl_aHjLvM03xnGsLEK--x0Ut4UAbF8xFqcCXitpFbUzsmyLA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW_M8AxPp6nYDRH0KG8j_YRTO5YkXpzEsH7G6HF016GMQ&oe=6B327613"
   },
   "summary": {
     "followers_count": 11,
-    "views": 33,
+    "views": 35,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -21,12 +21,27 @@
   },
   "top_posts": [
     {
+      "id": "18358197331264127",
+      "text": "Jarang orang bahas ini: sholawat itu bukan cuma \"poin ibadah\" — tapi obat hati yang underrated banget.\nAku mulai rutinin",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhT-XGem2eL",
+      "timestamp": "2026-12-24T01:01:44+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18120524651148462",
       "text": "Kapan terakhir kamu baca Ayat Kursi bukan karena kebiasaan, tapi beneran ngerasa butuh perlindungan-Nya?\nMalam ini aku b",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhTpvgWCYTy",
       "timestamp": "2026-12-23T22:01:34+0000",
       "metrics": {
-        "views": 11,
+        "views": 15,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "17964496035294817",
-      "text": "Hal paling biasa yang ternyata bukan hal biasa:\nBangun pagi ini. Masih bisa gerakin jari. Masih ada yang nelpon \"halo ka",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhShoWaFlwx",
-      "timestamp": "2026-12-23T11:31:29+0000",
+      "id": "18358197331264127",
+      "text": "Jarang orang bahas ini: sholawat itu bukan cuma \"poin ibadah\" — tapi obat hati yang underrated banget.\nAku mulai rutinin",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhT-XGem2eL",
+      "timestamp": "2026-12-24T01:01:44+0000",
       "metrics": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18120524651148462",
       "text": "Kapan terakhir kamu baca Ayat Kursi bukan karena kebiasaan, tapi beneran ngerasa butuh perlindungan-Nya?\nMalam ini aku b",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhTpvgWCYTy",
       "timestamp": "2026-12-23T22:01:34+0000",
       "metrics": {
-        "views": 11,
+        "views": 15,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-22T22:01:32+0000",
       "metrics": {
         "views": 7,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18201641293397111",
-      "text": "Ibu aku nggak pernah terlambat sholat — bahkan pas lagi masak, beliau matiin kompor dulu sebelum adzan selesai.\nWaktu ak",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhQbwWcFKDo",
-      "timestamp": "2026-12-22T16:01:37+0000",
-      "metrics": {
-        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
