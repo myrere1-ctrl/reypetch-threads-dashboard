@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-24T23:36:49.383Z",
+  "updated_at": "2026-12-25T06:27:38.506Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kWm3V7YSsAcQ7kNvwGTVc-w&_nc_oc=AdrypotK_5mUkdfA3xIc_a9O4urvmZUa3JbZIoEvLjjstoI-SzkZ2kT3w3Xrirq6cTM&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=oMFvYkeSZd9WcdJDGxaIUQ&_nc_tpa=Q5bMBQJS8_tMED11DOGtzO7_pTNoUzeTxqfAHeVGtmW2JhK1ejW3ESeF9D4yPoyZb91O4m8g7aiKh-ZYKg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX2SkcoM1SYtLWQx5E84wagDJk1X_R1AqSGGl1JQrenDg&oe=6B338F53"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kWm3V7YSsAcQ7kNvwFE_55z&_nc_oc=Adohc38YOjUbNFbGeEoCq3kb5zGnb0SsMheFycIwOnri2gOu9YwoekmY9sVbuIt_ddU&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=CGkQZbi4Gbm_2Jtbr3P-kw&_nc_tpa=Q5bMBQIylH1j6NQqse00M-MddlbUxkQHXFAak1AwGe5_6hy_GRdz29nGAp7VFU1sO-5qEIbHodB-J7rFfQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXsO6rBpkSMdnfopsyxbQvJc1F9APx56QAzmUqn0QzpnA&oe=6B33C793"
   },
   "summary": {
     "followers_count": 11,
-    "views": 24,
+    "views": 31,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,36 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18138625132666036",
+      "text": "4 amalan malam yang aku syukurin sekarang — terutama yang ke-3 (dulu sering aku skip):\n1. Tahajjud — dua rakaat aja, tap",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhXCBTXjowp",
+      "timestamp": "2026-12-25T05:31:25+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18462077662130910",
+      "text": "Unpopular opinion: dzikir pagi & petang itu bukan soal kuantitas — tapi soal niat kamu beneran \"hadir\" atau cuma lewat.\n",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhWjIWsEc-W",
+      "timestamp": "2026-12-25T01:01:31+0000",
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18111076400459800",
       "text": "Pernah ngerasa buntu banget — sampai nggak tau harus minta tolong ke siapa lagi?\nAku pernah di titik itu. Diam-diam nang",
@@ -64,12 +94,14 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18087223643739308",
-      "text": "Nenek aku selalu bilang — sedekah itu jangan nunggu lebih dulu.\nWaktu kecil aku heran. Gimana sedekah kalau lagi pas-pas",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhVQwbeG_Y2",
-      "timestamp": "2026-12-24T13:01:43+0000",
+      "id": "18138625132666036",
+      "text": "4 amalan malam yang aku syukurin sekarang — terutama yang ke-3 (dulu sering aku skip):\n1. Tahajjud — dua rakaat aja, tap",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhXCBTXjowp",
+      "timestamp": "2026-12-25T05:31:25+0000",
       "metrics": {
         "views": 0,
         "likes": 0,
@@ -81,12 +113,12 @@
       "engagement": 0
     },
     {
-      "id": "18031122290868415",
-      "text": "Ada doa yang aku baca tiap abis sholat — khusus buat orang tua. Namanya Doa Rabbighfirli Waliwaalidayya.\nPendek banget. ",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhVGdV7G_aV",
-      "timestamp": "2026-12-24T11:31:43+0000",
+      "id": "18462077662130910",
+      "text": "Unpopular opinion: dzikir pagi & petang itu bukan soal kuantitas — tapi soal niat kamu beneran \"hadir\" atau cuma lewat.\n",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhWjIWsEc-W",
+      "timestamp": "2026-12-25T01:01:31+0000",
       "metrics": {
-        "views": 12,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +126,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18111076400459800",
       "text": "Pernah ngerasa buntu banget — sampai nggak tau harus minta tolong ke siapa lagi?\nAku pernah di titik itu. Diam-diam nang",
@@ -209,36 +239,6 @@
       "timestamp": "2026-12-24T01:01:44+0000",
       "metrics": {
         "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18120524651148462",
-      "text": "Kapan terakhir kamu baca Ayat Kursi bukan karena kebiasaan, tapi beneran ngerasa butuh perlindungan-Nya?\nMalam ini aku b",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhTpvgWCYTy",
-      "timestamp": "2026-12-23T22:01:34+0000",
-      "metrics": {
-        "views": 15,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18125272001519186",
-      "text": "Pernah ngerasa ibadah jalan, tapi hati kayak kosong — dan itu lebih menyesakkan dari nggak ibadah sama sekali?\nAku lagi ",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhTAjCKEZwB",
-      "timestamp": "2026-12-23T16:01:36+0000",
-      "metrics": {
-        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
