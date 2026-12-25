@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-25T06:28:10.434Z",
+  "updated_at": "2026-12-25T14:55:10.516Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_Iz5t0li1bcQ7kNvwEPvXR1&_nc_oc=AdofF-boDg-_YHWwnT7y4RsEp52SNaEAJwvKiQ7KA71z5pHY2_2B8zp1IEP6wjZ4748&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=YkB8IpXUyB6tAMazY7zaeg&_nc_tpa=Q5bMBQJuRL8ifmfhkjeQpLD4tg8Dq4a1cal92JblS8x-s_dOwpwE-E8_Oqmobrb3KB6rAb1tXn8A_8Spsw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWfCLMhqTKivDa1ZcRBF-GlDbaiiSA1QrqNgHL6z9zwhg&oe=6B33D15D"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_Iz5t0li1bcQ7kNvwFkkQrR&_nc_oc=AdpkAwVD5pnFYHH5JN3eC7BExWTU8jwKRHJEXYrOICRLgSx6C_APrsU_Ej0-I794sp0&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=J4zVsAZ4uVm9V7hgz7u2BA&_nc_tpa=Q5bMBQLvKwBefO0fcpYA2clBtIkhWNs_iTPctxxAQsIfQlnqiSwTMQ8KsaDUt9IpIiBdmeXWd1Gug73v6g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUR_e-nLK6GIc8Fn9wivoicPiDmFIYyt6HcprsbXAYKtw&oe=6B3441DD"
   },
   "summary": {
     "followers_count": 106,
-    "views": 9,
+    "views": 4,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 4,
-    "engagement_rate": 44.44,
+    "engagement_rate": 100,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -26,7 +26,7 @@
       "permalink": "https://www.threads.com/@momalexas/post/DhNpNPhlO5G",
       "timestamp": "2026-12-21T14:01:27+0000",
       "metrics": {
-        "views": 12,
+        "views": 13,
         "likes": 0,
         "replies": 2,
         "reposts": 0,
@@ -49,6 +49,21 @@
         "shares": 0
       },
       "engagement": 2
+    },
+    {
+      "id": "18121534973127018",
+      "text": "She wasn't angry about the small thing I said no to.\nShe was angry because she'd been holding something in all day and t",
+      "permalink": "https://www.threads.com/@momalexas/post/DhX8ZXXkbyg",
+      "timestamp": "2026-12-25T14:01:32+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
       "id": "18089764031706772",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18137544874682386",
-      "text": "Fables kept coming up — not because I planned for them, but because my daughters would actually ask to hear them again.\n",
-      "permalink": "https://www.threads.com/@momalexas/post/DhVXm4kkcda",
-      "timestamp": "2026-12-24T14:01:35+0000",
+      "id": "18121534973127018",
+      "text": "She wasn't angry about the small thing I said no to.\nShe was angry because she'd been holding something in all day and t",
+      "permalink": "https://www.threads.com/@momalexas/post/DhX8ZXXkbyg",
+      "timestamp": "2026-12-25T14:01:32+0000",
       "metrics": {
-        "views": 4,
+        "views": 0,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18089764031706772",
       "text": "Merry Christmas, lovely mums! 🎄❤️\n\nHope today brings you hot coffee while it's still hot, happy little faces, and at le",
@@ -231,21 +246,6 @@
         "shares": 0
       },
       "engagement": 0
-    },
-    {
-      "id": "18430835962152301",
-      "text": "She spent forty minutes arranging small rocks by size on the porch.\nNot because I asked. Because something in her needed",
-      "permalink": "https://www.threads.com/@momalexas/post/DhNpNPhlO5G",
-      "timestamp": "2026-12-21T14:01:27+0000",
-      "metrics": {
-        "views": 12,
-        "likes": 0,
-        "replies": 2,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 2
     }
   ]
 }
