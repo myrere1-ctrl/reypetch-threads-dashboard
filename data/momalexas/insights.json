@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-25T14:55:10.516Z",
+  "updated_at": "2026-12-25T20:40:25.692Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_Iz5t0li1bcQ7kNvwFkkQrR&_nc_oc=AdpkAwVD5pnFYHH5JN3eC7BExWTU8jwKRHJEXYrOICRLgSx6C_APrsU_Ej0-I794sp0&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=J4zVsAZ4uVm9V7hgz7u2BA&_nc_tpa=Q5bMBQLvKwBefO0fcpYA2clBtIkhWNs_iTPctxxAQsIfQlnqiSwTMQ8KsaDUt9IpIiBdmeXWd1Gug73v6g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUR_e-nLK6GIc8Fn9wivoicPiDmFIYyt6HcprsbXAYKtw&oe=6B3441DD"
+    "picture": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_Iz5t0li1bcQ7kNvwFLvHE0&_nc_oc=AdqfuFgDDo9PjShD8Cfu9h-7QVAHlI-eYp0mvH6H7AWdfUnJC5DWbr6CH22hrPiyN4k&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=FIkOO51f0muWpzNfuVS5Yw&_nc_tpa=Q5bMBQIA0aoa-mu_2FWOm1CwcJIws6C82RYmhfoDi0hOVNVQ5JjSq-xz0_TkEnRvmVPTtpaXypA2oKcCGQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUhVd8__plv69sVcYHcO53JL0-aEoeCONrle-U2egk8GQ&oe=6B34B25D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 4,
+    "views": 12,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 4,
-    "engagement_rate": 100,
+    "engagement_rate": 33.33,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -51,12 +51,27 @@
       "engagement": 2
     },
     {
+      "id": "18143566678651986",
+      "text": "My daughters always remembered the fable. Not always the lesson — but the story stayed with them, and the lesson followe",
+      "permalink": "https://www.threads.com/@momalexas/post/DhYQ-s0FgAh",
+      "timestamp": "2026-12-25T17:01:23+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18121534973127018",
       "text": "She wasn't angry about the small thing I said no to.\nShe was angry because she'd been holding something in all day and t",
       "permalink": "https://www.threads.com/@momalexas/post/DhX8ZXXkbyg",
       "timestamp": "2026-12-25T14:01:32+0000",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18089571743719431",
-      "text": "She was quiet on the way home — not tired quiet, different quiet.\nI asked what was wrong. She said nothing. I asked agai",
-      "permalink": "https://www.threads.com/@momalexas/post/DhVsMcuFsYe",
-      "timestamp": "2026-12-24T17:01:28+0000",
+      "id": "18143566678651986",
+      "text": "My daughters always remembered the fable. Not always the lesson — but the story stayed with them, and the lesson followe",
+      "permalink": "https://www.threads.com/@momalexas/post/DhYQ-s0FgAh",
+      "timestamp": "2026-12-25T17:01:23+0000",
       "metrics": {
-        "views": 1,
+        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18121534973127018",
       "text": "She wasn't angry about the small thing I said no to.\nShe was angry because she'd been holding something in all day and t",
       "permalink": "https://www.threads.com/@momalexas/post/DhX8ZXXkbyg",
       "timestamp": "2026-12-25T14:01:32+0000",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-22T14:01:26+0000",
       "metrics": {
         "views": 2,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18110474768378957",
-      "text": "My youngest would engage with letters for maybe two minutes before drifting — unless I hid the lesson inside something t",
-      "permalink": "https://www.threads.com/@momalexas/post/DhN91V4mu7-",
-      "timestamp": "2026-12-21T17:01:41+0000",
-      "metrics": {
-        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
