@@ -1,39 +1,54 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-25T14:55:44.367Z",
+  "updated_at": "2026-12-25T20:40:59.974Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=Y-fkRKWcXnsQ7kNvwHoNSO5&_nc_oc=Adooc4WGLchYu9valK668Xh37q-b8kHkLtsJ5uN_b0aUNS55IjpWbAmEkr7fiOLnI6w&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=v_JWg0y53mR6gT_GFsuHVw&_nc_tpa=Q5bMBQIsPuC4ULSNJdznOyttIHBXJD_cG2Ff52FxC4ekbgizeuE_Yyr5rFAV1_lLhZbj7OXNVZuH07Fvfw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXHcnuNOJGa9WgAB0unBmGrOZRKNhc9EFv7XxhmvUnxLw&oe=6B345C4A"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzIifQ%3D%3D&_nc_ohc=_e_Hf1UiQ8cQ7kNvwHWq6Vt&_nc_oc=Adp-gsK4SYMNvksPY7ANR0z-me6IpFvO-9yDvKUeVf9vPgdNClknUjLuKiVSBexrYZo&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=ZJFfO_3rUCcB00aTHsFb-g&_nc_tpa=Q5bMBQLFbZKwOV6Wl2S8vDp9VEWAhnu3Oqy0W8uAACWTVRORiIRrFxhcvT0PvlRVA_wJoOgXk5wLRYfPHA&_nc_ct=FQQlChUILDwVAhUCAAAA&oh=00_AQXAP0j6RJUz-OYKCRxXNspLeOEdORP6Vgbbop6vQ9nMcQ&oe=6B34948A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 13,
+    "views": 87,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 2,
-    "engagement_rate": 15.38,
+    "engagement_total": 0,
+    "engagement_rate": 0,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
     {
-      "id": "18424454995088381",
-      "text": "Write a grammar rule on a sticky note — just one — and stick it somewhere unexpected. The fridge. The bathroom mirror. A",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhOnAbtHzOi",
-      "timestamp": "2026-12-21T23:01:28+0000",
+      "id": "18117215558230888",
+      "text": "A child who says \"I don't want to do it\" after one glance at a task is almost never refusing the task.\nThey're refusing ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhYlln7o-vi",
+      "timestamp": "2026-12-25T20:01:28+0000",
       "metrics": {
-        "views": 9,
+        "views": 11,
         "likes": 0,
-        "replies": 2,
+        "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 2
+      "engagement": 0
+    },
+    {
+      "id": "17982436695186862",
+      "text": "A child who goes quiet during a learning task isn't always stuck.\nSometimes they're thinking. Sometimes they're embarras",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhYQ_hdmwC-",
+      "timestamp": "2026-12-25T17:01:30+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
       "id": "18682246363048225",
@@ -41,7 +56,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhX8ZTvlDtP",
       "timestamp": "2026-12-25T14:01:31+0000",
       "metrics": {
-        "views": 2,
+        "views": 12,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -56,7 +71,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhXuqLVlvKj",
       "timestamp": "2026-12-25T12:01:29+0000",
       "metrics": {
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18083985131784187",
-      "text": "Ask a child to circle every -ing word on a page and they'll do it dutifully.\nCall it a word hunt and suddenly they're le",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhWVZhmo41x",
-      "timestamp": "2026-12-24T23:01:32+0000",
+      "id": "18117215558230888",
+      "text": "A child who says \"I don't want to do it\" after one glance at a task is almost never refusing the task.\nThey're refusing ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhYlln7o-vi",
+      "timestamp": "2026-12-25T20:01:28+0000",
       "metrics": {
-        "views": 9,
+        "views": 11,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,29 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
+    {
+      "id": "17982436695186862",
+      "text": "A child who goes quiet during a learning task isn't always stuck.\nSometimes they're thinking. Sometimes they're embarras",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhYQ_hdmwC-",
+      "timestamp": "2026-12-25T17:01:30+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18682246363048225",
       "text": "Summer is weirdly good for grammar.\nKids aren't performing for anyone — no test coming, no grade hovering. That low-stak",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhX8ZTvlDtP",
       "timestamp": "2026-12-25T14:01:31+0000",
       "metrics": {
-        "views": 2,
+        "views": 12,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -118,7 +148,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhXuqLVlvKj",
       "timestamp": "2026-12-25T12:01:29+0000",
       "metrics": {
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -209,36 +239,6 @@
       "timestamp": "2026-12-24T14:01:26+0000",
       "metrics": {
         "views": 7,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18085899215376223",
-      "text": "Tutoring works best when a child isn't sure they're being taught.\nThe moment it feels like a lesson, something closes. T",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhVJ3n0FNGc",
-      "timestamp": "2026-12-24T12:01:32+0000",
-      "metrics": {
-        "views": 25,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18144012340649350",
-      "text": "Classroom review is a weird design problem — the content can't be new, but it can't feel like repetition either.\nThe goa",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhUuZFoHBvX",
-      "timestamp": "2026-12-24T08:01:26+0000",
-      "metrics": {
-        "views": 31,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
