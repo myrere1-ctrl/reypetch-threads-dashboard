@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-25T14:53:49.891Z",
+  "updated_at": "2026-12-25T20:39:08.815Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzIifQ%3D%3D&_nc_ohc=cF1rUxcs7IwQ7kNvwHHU-T-&_nc_oc=AdoRsG6s_EPtPNvJvJDtCxSqJ8WYtEoCI82i3Q66fy7FJIqbooTOxIlOEywgmlBmqMI&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=GdCmzOVzvuY0qLNpBG0KcA&_nc_tpa=Q5bMBQL3sT5mTyL2lA7r9esUsdLO8SR5bDkskTbZMeNyNgne_yqBsfejIpJ8Rbtn5XNnw3Cp47KLC53Vbw&_nc_ct=FQQlChUILDwVAhUCAAAA&oh=00_AQUxE3X4AaKUgf21p2CWwLxiLov1BaeWUGwXF4-ygHkLMg&oe=6B34469E"
+    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=cF1rUxcs7IwQ7kNvwE3QI97&_nc_oc=Adosxl7oRjiS1s4uavmA4Mjm03ohB_2ntv3dOyuJCZmNyMyamzgYuVSYZnn6vmYK_V8&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=ve3u1ufOXEOmzxlwNKe-uA&_nc_tpa=Q5bMBQItIvjPZ_4TdLmA_v3M75zasFN27Y61deUUpKcgTIDPJCYmDYQwFSzu7-tvtckfYheBATYLdhb6Xw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXwp5qHb25DKkW1iabCji5ncJIcHhGW4Tfc9eNOh3wQJg&oe=6B34B71E"
   },
   "summary": {
     "followers_count": 1413,
-    "views": 3184,
-    "likes": 75,
-    "replies": 3,
+    "views": 4707,
+    "likes": 99,
+    "replies": 5,
     "reposts": 0,
     "quotes": 1,
     "profile_views": null,
-    "engagement_total": 138,
-    "engagement_rate": 4.33,
+    "engagement_total": 140,
+    "engagement_rate": 2.97,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -57,14 +57,14 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhWp9IdoNVk",
       "timestamp": "2026-12-25T02:01:08+0000",
       "metrics": {
-        "views": 3777,
+        "views": 5321,
         "likes": 4,
-        "replies": 7,
+        "replies": 9,
         "reposts": 0,
         "quotes": 2,
-        "shares": 8
+        "shares": 10
       },
-      "engagement": 13
+      "engagement": 15
     },
     {
       "id": "18153420658489564",
@@ -99,12 +99,27 @@
   ],
   "recent_posts": [
     {
+      "id": "17916390963310624",
+      "text": "Collingwood coffee mornings are elite ☕ Proud Mary on Oxford St had me geeking out — warehouse vibes, a huge brew bar, a",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhYlXTaEycA",
+      "timestamp": "2026-12-25T19:59:02+0000",
+      "metrics": {
+        "views": 84,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18045336998647366",
       "text": "Drove past a dry creek bed in the outback just west of Longreach — no sign, no lookout, nothing.\nStopped because the lig",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhX8XgSFc3y",
       "timestamp": "2026-12-25T14:01:16+0000",
       "metrics": {
-        "views": 32,
+        "views": 56,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -119,7 +134,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhXg6MwHBO8",
       "timestamp": "2026-12-25T10:01:20+0000",
       "metrics": {
-        "views": 305,
+        "views": 311,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -134,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhXFcK_AGlq",
       "timestamp": "2026-12-25T06:01:18+0000",
       "metrics": {
-        "views": 102,
+        "views": 106,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -149,14 +164,14 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhWp9IdoNVk",
       "timestamp": "2026-12-25T02:01:08+0000",
       "metrics": {
-        "views": 3777,
+        "views": 5321,
         "likes": 4,
-        "replies": 7,
+        "replies": 9,
         "reposts": 0,
         "quotes": 2,
-        "shares": 8
+        "shares": 10
       },
-      "engagement": 13
+      "engagement": 15
     },
     {
       "id": "18151570495611407",
@@ -164,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhWJK5II7op",
       "timestamp": "2026-12-24T21:14:07+0000",
       "metrics": {
-        "views": 15,
+        "views": 16,
         "likes": 0,
         "replies": 2,
         "reposts": 0,
@@ -179,7 +194,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhVXkKFFD33",
       "timestamp": "2026-12-24T14:01:12+0000",
       "metrics": {
-        "views": 128,
+        "views": 129,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -224,7 +239,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhUFK1flbqO",
       "timestamp": "2026-12-24T02:01:13+0000",
       "metrics": {
-        "views": 549,
+        "views": 550,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -232,21 +247,6 @@
         "shares": 0
       },
       "engagement": 0
-    },
-    {
-      "id": "18124551331778910",
-      "text": "NSW south coast towns have this unspoken rule: the bakery closes when it feels like it, the servo is also the post offic",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhSyxrmltO0",
-      "timestamp": "2026-12-23T14:01:15+0000",
-      "metrics": {
-        "views": 81,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 1
     }
   ]
 }
