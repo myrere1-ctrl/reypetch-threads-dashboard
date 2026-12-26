@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-26T08:49:23.662Z",
+  "updated_at": "2026-12-26T15:46:58.554Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_Iz5t0li1bcQ7kNvwHagRFw&_nc_oc=AdqPCMSxEp36A7Tr5WksbhfrMPS848aGb1z8viSr2Zsj5ZMH9B4TxDIF0TcTSeR_jY4&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=FPPdzRkZKjhIlzuEnk_SQw&_nc_tpa=Q5bMBQIa6GHuIBbCGQC4FWVBiTg3I-KYoHg1q25y32BFAFNleLE0gTGJbalNV0tdXBrHdfsnfEIG2wi-HQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXM7OX8zQE03x2AtWLe8OE88AJEwoTd-HdSE_3ORPOYAg&oe=6B355B1D"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_Iz5t0li1bcQ7kNvwF16n8B&_nc_oc=Adq53vkFP3vgbvtIlfgH8yDB7R2vvzaozDErV5b9UfhxT83qzoe0gACtAlPU5IztLmU&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=0ZeARwgW4KwWlnXhLJ4t4A&_nc_tpa=Q5bMBQKh2sGvBtpfZhaVowGo-Vx0LWnvw1kxUEs5D_4BQm3qJAvQS7G_WbXgLJYwW18GtmD8HDDsYhFaKQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVQxjKrLjaODooLuB_aH-1DgtV8uFtON02E4B5ue2THLA&oe=6B35CB9D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 0,
+    "views": 18,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 4,
-    "engagement_rate": 0,
+    "engagement_rate": 22.22,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -51,12 +51,27 @@
       "engagement": 2
     },
     {
+      "id": "17971084286981888",
+      "text": "I used to step in the moment one of my daughters seemed uncertain about a choice.\nStarted waiting instead. Just... waiti",
+      "permalink": "https://www.threads.com/@momalexas/post/DhahMuPmwR3",
+      "timestamp": "2026-12-26T14:01:36+0000",
+      "metrics": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18143566678651986",
       "text": "My daughters always remembered the fable. Not always the lesson — but the story stayed with them, and the lesson followe",
       "permalink": "https://www.threads.com/@momalexas/post/DhYQ-s0FgAh",
       "timestamp": "2026-12-25T17:01:23+0000",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18089764031706772",
-      "text": "Merry Christmas, lovely mums! 🎄❤️\n\nHope today brings you hot coffee while it's still hot, happy little faces, and at le",
-      "permalink": "https://www.threads.com/@momalexas/post/DhWJp4TEjrE",
-      "timestamp": "2026-12-24T21:18:21+0000",
+      "id": "17971084286981888",
+      "text": "I used to step in the moment one of my daughters seemed uncertain about a choice.\nStarted waiting instead. Just... waiti",
+      "permalink": "https://www.threads.com/@momalexas/post/DhahMuPmwR3",
+      "timestamp": "2026-12-26T14:01:36+0000",
       "metrics": {
-        "views": 0,
+        "views": 15,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18143566678651986",
       "text": "My daughters always remembered the fable. Not always the lesson — but the story stayed with them, and the lesson followe",
       "permalink": "https://www.threads.com/@momalexas/post/DhYQ-s0FgAh",
       "timestamp": "2026-12-25T17:01:23+0000",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-22T17:01:29+0000",
       "metrics": {
         "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17947772697185999",
-      "text": "She kept asking to play the game again.\nNot to win. Just because she liked the rhythm of it.\nThat's when I stopped worry",
-      "permalink": "https://www.threads.com/@momalexas/post/DhQOAAmIShd",
-      "timestamp": "2026-12-22T14:01:26+0000",
-      "metrics": {
-        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
