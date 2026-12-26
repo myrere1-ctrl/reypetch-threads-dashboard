@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-26T20:13:52.423Z",
+  "updated_at": "2026-12-26T23:48:02.326Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_e_Hf1UiQ8cQ7kNvwHpYUsJ&_nc_oc=Adpx2DCQQQsgF8duWXL_1uB5QkqcqbC4C2Y9wYXNAW6yr76feaCMJE6sfwU8C47_2UI&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=ipRlqDqdJSipWcJC9BKhEQ&_nc_tpa=Q5bMBQIwe4rMIrLHwa2geqnIF6NnldWYM3ugUyehEE0fNG-3enmW61wIsrvvhnNaznLSki45eJYv_GrXJw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUsZVFO6WForZ0mOdlLSSulSJiTyjrYRmKqaraPAEKWZQ&oe=6B35E60A"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_e_Hf1UiQ8cQ7kNvwHC-8oG&_nc_oc=Adp3lh3HD5WKW_J8JtPvMlKepJCnnb6qz04ABX7yAPXL0P_8Xwt4Wz6NUU2PqIIf-fM&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=tPkD4H_rdFzqQtI-UKBFuQ&_nc_tpa=Q5bMBQJQjEm8dnGYEn-fTD5Dikd9qlTyt4HRKw6qKsYdB18qm8DcDhJg1DIR5kTosPRba-oLSb2tbDZADA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYgS_FE7MzjozG-jDF4lUzLg2Pyy_Oz2ICiWzA4mmcF-Q&oe=6B361E4A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 24,
+    "views": 31,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -21,12 +21,27 @@
   },
   "top_posts": [
     {
+      "id": "17881887987636021",
+      "text": "Homeschool writing block tip: grab a stack of sticky notes and write one word on each — a mix of nouns, verbs, adjective",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhbe_acml-u",
+      "timestamp": "2026-12-26T23:01:32+0000",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "17912019582603761",
       "text": "A child who shuts down mid-task and says nothing isn't being difficult.\nSometimes they're carrying a feeling they don't ",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhbKX7hlIVW",
       "timestamp": "2026-12-26T20:01:23+0000",
       "metrics": {
-        "views": 0,
+        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18142149757787425",
-      "text": "Kids learn words differently than adults expect — not by memorizing definitions, but by bumping into the same word in en",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhZ3_bfnPQe",
-      "timestamp": "2026-12-26T08:01:31+0000",
+      "id": "17881887987636021",
+      "text": "Homeschool writing block tip: grab a stack of sticky notes and write one word on each — a mix of nouns, verbs, adjective",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhbe_acml-u",
+      "timestamp": "2026-12-26T23:01:32+0000",
       "metrics": {
-        "views": 11,
+        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "17912019582603761",
       "text": "A child who shuts down mid-task and says nothing isn't being difficult.\nSometimes they're carrying a feeling they don't ",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhbKX7hlIVW",
       "timestamp": "2026-12-26T20:01:23+0000",
       "metrics": {
-        "views": 0,
+        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-25T14:01:31+0000",
       "metrics": {
         "views": 13,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17921278233354775",
-      "text": "The design challenge with no-pressure learning isn't making things easier — it's making the difficulty invisible enough ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhXuqLVlvKj",
-      "timestamp": "2026-12-25T12:01:29+0000",
-      "metrics": {
-        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
