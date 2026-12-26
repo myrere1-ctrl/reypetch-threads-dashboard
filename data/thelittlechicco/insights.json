@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-25T20:40:59.974Z",
+  "updated_at": "2026-12-26T01:22:48.074Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzIifQ%3D%3D&_nc_ohc=_e_Hf1UiQ8cQ7kNvwHWq6Vt&_nc_oc=Adp-gsK4SYMNvksPY7ANR0z-me6IpFvO-9yDvKUeVf9vPgdNClknUjLuKiVSBexrYZo&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=ZJFfO_3rUCcB00aTHsFb-g&_nc_tpa=Q5bMBQLFbZKwOV6Wl2S8vDp9VEWAhnu3Oqy0W8uAACWTVRORiIRrFxhcvT0PvlRVA_wJoOgXk5wLRYfPHA&_nc_ct=FQQlChUILDwVAhUCAAAA&oh=00_AQXAP0j6RJUz-OYKCRxXNspLeOEdORP6Vgbbop6vQ9nMcQ&oe=6B34948A"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_e_Hf1UiQ8cQ7kNvwHxg3pS&_nc_oc=AdpO5Hcn3aobaA8N6jSF6r9ai50GiZQPtMiAOR2qKkc9LhOY8WJ45L1AceAGRbzcTQc&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Ofp_dgNxkVZYnYtJ2nhOPQ&_nc_tpa=Q5bMBQIn2sjhOf0RIGJ466-Y4Ml53O7o3-z_95gDk6q2cg_DjV6ui-80EvOInGpIdeBMfXHGr1SZk8po-g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXellWOuei_sqtagHgyMZYZzIVKN3lTX3gUf_rr6SqnQw&oe=6B35050A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 87,
+    "views": 189,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -21,12 +21,27 @@
   },
   "top_posts": [
     {
+      "id": "18198539320398898",
+      "text": "Say a sentence out loud, then clap once for every word.\nChallenge: how many words was that?\nKids who can hear the rhythm",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhY6MNxFE-R",
+      "timestamp": "2026-12-25T23:01:35+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18117215558230888",
       "text": "A child who says \"I don't want to do it\" after one glance at a task is almost never refusing the task.\nThey're refusing ",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhYlln7o-vi",
       "timestamp": "2026-12-25T20:01:28+0000",
       "metrics": {
-        "views": 11,
+        "views": 151,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18007850825809245",
-      "text": "Write a simple sentence on a strip of paper, cut the words apart, scramble them.\nChallenge: put it back together before ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhXTMSmFk7a",
-      "timestamp": "2026-12-25T08:01:29+0000",
+      "id": "18198539320398898",
+      "text": "Say a sentence out loud, then clap once for every word.\nChallenge: how many words was that?\nKids who can hear the rhythm",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhY6MNxFE-R",
+      "timestamp": "2026-12-25T23:01:35+0000",
       "metrics": {
-        "views": 7,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18117215558230888",
       "text": "A child who says \"I don't want to do it\" after one glance at a task is almost never refusing the task.\nThey're refusing ",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhYlln7o-vi",
       "timestamp": "2026-12-25T20:01:28+0000",
       "metrics": {
-        "views": 11,
+        "views": 151,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-24T17:01:24+0000",
       "metrics": {
         "views": 1,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18018615827760734",
-      "text": "When a child shuts down around a new language, it's almost never about the language.\nIt's about not wanting to look unsu",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhVXloVm7Ff",
-      "timestamp": "2026-12-24T14:01:26+0000",
-      "metrics": {
-        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
