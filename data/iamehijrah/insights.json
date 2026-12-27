@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-27T18:57:59.048Z",
+  "updated_at": "2026-12-27T22:58:45.974Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NOKW4wZ5YdkQ7kNvwFm7995&_nc_oc=Adra0AjAyPjUhFbuMI3cXf_W1nee2al9byAXtCqSjmD-jQchwFOBNkMp8Fo9cSZwTC0&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=bFLmQBW8bCMruZ0bHjjIqQ&_nc_tpa=Q5bMBQJeQKHFEz0GvFBNE9x9-4vh1gJGJWb4ylMwHM3lPsvp0WvW4wlgI39J1xmlLsXOERtaCCYybNodzA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLgYxmD5fDibcCBES6dTVOeVkwRYAvGVXNSFx355Spbg&oe=6B374B93"
+    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NOKW4wZ5YdkQ7kNvwER3x0w&_nc_oc=AdogyuV8dZDkI-PR1nAZwGgFXrqq9bNhcuBy1Z2N4JMkOJt030K3cajJpuB9wQ7-3M4&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=SJBRhGTsBpz1BN9yJYEqAQ&_nc_tpa=Q5bMBQInmL4JlxxpfVTTsYs9OsQy-sZfT0NYs6Gq9FRMMzn1wNFdSzpzw1pBtW8LFzPtsqRa5wGMCmBmfg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZD3ZP5KBMpqGWLUS6AZvB4d0gofoGlIBpmXcKjJmlyqA&oe=6B3783D3"
   },
   "summary": {
     "followers_count": 11,
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18100068260694957",
+      "text": "Pagi ini mataku susah kebuka, tapi kaki tetap jalan ke tempat wudhu. Dan itu... cukup.\nDzikir pagi aku baca pelan-pelan.",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhd87Grmjsm",
+      "timestamp": "2026-12-27T22:01:35+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18129493504712950",
       "text": "Pernah nggak, habis sujud — tiba-tiba nangis tanpa tau alasannya?\nAku sering. Dan belakangan baru nyadar: mungkin itu ka",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18137704762704432",
-      "text": "Lagi di titik semua kerasa nggak cukup — dan syukur terasa susah banget dipaksain?\nAku pernah di sana. Bukan lebay, tapi",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhXWn0EFSE3",
-      "timestamp": "2026-12-25T08:31:27+0000",
+      "id": "18100068260694957",
+      "text": "Pagi ini mataku susah kebuka, tapi kaki tetap jalan ke tempat wudhu. Dan itu... cukup.\nDzikir pagi aku baca pelan-pelan.",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhd87Grmjsm",
+      "timestamp": "2026-12-27T22:01:35+0000",
       "metrics": {
-        "views": 10,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18129493504712950",
       "text": "Pernah nggak, habis sujud — tiba-tiba nangis tanpa tau alasannya?\nAku sering. Dan belakangan baru nyadar: mungkin itu ka",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-24T16:01:34+0000",
       "metrics": {
         "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18477762730136689",
-      "text": "Pernah sholat 5 waktu tapi ngerasa kayak... absen doang?\nAku pernah di titik itu. Sholat jalan, tapi hati kemana-mana.\nY",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhVbElwmwIa",
-      "timestamp": "2026-12-24T14:31:51+0000",
-      "metrics": {
-        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
