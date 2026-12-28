@@ -1,15 +1,15 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-28T02:58:22.214Z",
+  "updated_at": "2026-12-28T11:55:14.644Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_e_Hf1UiQ8cQ7kNvwHZKG4D&_nc_oc=AdpPONo3W4o02r-2x4PMvhl7_1mj1mYGtTPr57YCngbnjIlimSaQS2myFY3lPCgHbq0&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=1nMTEDZWhea5YGWeX26m8g&_nc_tpa=Q5bMBQIcaSyEkrdltXrLruuoHGZmQOO3LC_VRTZjj8uSVt0pl7cYhgfNe7VX2JtAVkttRDIw3k_IBaDZKQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYE4BnqqBQnvf_czAo9khzQrxeaP_Ttw5Sh-zosDHvPiw&oe=6B37A80A"
+    "picture": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=_e_Hf1UiQ8cQ7kNvwEUQYYD&_nc_oc=AdrPUUQuS7lcgdgBVIl3Z_QOfSzHNTCq4P9CD6MNPpxZq-_RGaW8SM8nJgpLFJ7jeJA&_nc_zt=24&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=H_1aE_eR61QxfpqYr6LM1A&_nc_tpa=Q5bMBQJt3wUVvtCgZ2-G0CmpN2Rtz0TRMtjRMPdANLqzFwZIYbHJHTQREVvaOY63F4cCWLEx77tIWKCaeQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQY-CR2wzXd1ui63G4qYq6oitfuAmh2WhEOX3_YFVtzMjw&oe=6B38188A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 58,
-    "likes": 1,
+    "views": 15,
+    "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18077256650685427",
+      "text": "Classroom review pages are hard to design well — not because the content is complicated, but because review can feel lik",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhfBmtWltWU",
+      "timestamp": "2026-12-28T08:01:44+0000",
+      "metrics": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18104099144661859",
       "text": "A kid who suddenly refuses to do something they were fine with yesterday isn't being inconsistent.\nSometimes a small cha",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18028745150712970",
-      "text": "Repetition gets a bad reputation in learning circles.\nBut kids don't experience the fifth encounter with a rule the same",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhc4QYxlTiB",
-      "timestamp": "2026-12-27T12:01:33+0000",
+      "id": "18077256650685427",
+      "text": "Classroom review pages are hard to design well — not because the content is complicated, but because review can feel lik",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhfBmtWltWU",
+      "timestamp": "2026-12-28T08:01:44+0000",
       "metrics": {
-        "views": 16,
+        "views": 15,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18104099144661859",
       "text": "A kid who suddenly refuses to do something they were fine with yesterday isn't being inconsistent.\nSometimes a small cha",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-26T17:01:23+0000",
       "metrics": {
         "views": 2,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18109650593178035",
-      "text": "Grab a handful of index cards and write one word on each — nouns, verbs, whatever they've been learning.\nShuffle. Flip t",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhahL2FG28A",
-      "timestamp": "2026-12-26T14:01:28+0000",
-      "metrics": {
-        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
