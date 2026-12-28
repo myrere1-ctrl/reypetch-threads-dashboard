@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-28T11:54:16.312Z",
+  "updated_at": "2026-12-28T22:43:54.521Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NOKW4wZ5YdkQ7kNvwFjqpO1&_nc_oc=AdrHEge_a5YTbEPXk_b0ImrNZQiu-cBjE7XwGH4hWqht7SebmWMH3Ynig-MYWpkWJmY&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=_CMq_4bAGJCQZCWQzfRdNQ&_nc_tpa=Q5bMBQIgsWe6tkG_xM9WoZW5E2UYLaEpDuL9dt7Aglgt7JsVvarxw28_0MY5fq-OBZVjmVygj2LpErdpmA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaTtX0uG31SC9PIxu5Vf_khSuOs0Kc8Q7Lz9K-dzWAEow&oe=6B382C93"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NOKW4wZ5YdkQ7kNvwFo5wYe&_nc_oc=AdoTQmF8m0Jxy_pKPkw1B3H3N00Pew19RGUwXjhLNRLFumY3YYCkwsCQOeNYGszmyvk&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=F4ihNgyVn9ec2F8q5PlWqg&_nc_tpa=Q5bMBQLEFsgWXhw2f7qt-GSamIqQ-StSx75TNuVz5QJB_tBBDipqxLq07iL28MlsHyXAwzVU9i0k2flXfw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZoUDA8MbGtrmC1EuTXLaArXQRzf5kceAT-L3ASUF_GVw&oe=6B389D13"
   },
   "summary": {
     "followers_count": 11,
-    "views": 1,
+    "views": 50,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -21,72 +21,72 @@
   },
   "top_posts": [
     {
+      "id": "18124025771328565",
+      "text": "Capek banget hari ini — tapi masih bisa napas, masih bisa gerak, masih ada.\nLa hawla wala quwwata illa billah itu bukan ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhghxOoEZoi",
+      "timestamp": "2026-12-28T22:02:01+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18191002684422387",
+      "text": "Malam ini aku nanya ke diri sendiri — seberapa sering aku \"menerima takdir\" tapi dalam hati masih ngerasa Allah salah pi",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhf4iIoFUqN",
+      "timestamp": "2026-12-28T16:01:42+0000",
+      "metrics": {
+        "views": 16,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18231109129340031",
+      "text": "Kalau doamu belum dijawab — bukan berarti diabaikan.\nMalam ini aku nanya ke diri sendiri: aku udah beneran pasrah, atau ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhfuNcalnkP",
+      "timestamp": "2026-12-28T14:31:29+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18144194356750517",
+      "text": "Ada doa yang aku baru tahu — dan langsung jadi andalan tiap overthinking nyerang.\nNamanya Doa Nabi Yunus. Pendek, tapi i",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhfj9QDG_as",
+      "timestamp": "2026-12-28T13:01:54+0000",
+      "metrics": {
+        "views": 23,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "17994677814076056",
       "text": "Pernah ngerasa sholat 5 waktu itu udah jalan, tapi kok kayak... kosong aja?\nAku sempat di fase itu. Tepat waktu, gerakan",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhfZor_D3Ls",
       "timestamp": "2026-12-28T11:31:43+0000",
       "metrics": {
         "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18114848723353389",
-      "text": "Nenek aku selalu bilang, sedekah itu bukan soal besarnya — tapi soal kebiasaannya.\nDulu aku suka nunda, nunggu punya leb",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhfFCAoETrd",
-      "timestamp": "2026-12-28T08:31:40+0000",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18005950041101170",
-      "text": "Ada doa yang jarang disebut tapi aku ngerasa paling \"sampai\" buat orang tua — Doa Nabi Ibrahim untuk kedua orang tuanya.",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhewa9HDld2",
-      "timestamp": "2026-12-28T05:31:34+0000",
-      "metrics": {
-        "views": 2,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18116034299265875",
-      "text": "Dulu aku mikir sabar itu soal nahan — nahan nangis, nahan ngeluh, nahan semua yang pengen keluar.\nTernyata bukan. Sabar ",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DheRhfWCTcu",
-      "timestamp": "2026-12-28T01:01:35+0000",
-      "metrics": {
-        "views": 13,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18100068260694957",
-      "text": "Pagi ini mataku susah kebuka, tapi kaki tetap jalan ke tempat wudhu. Dan itu... cukup.\nDzikir pagi aku baca pelan-pelan.",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhd87Grmjsm",
-      "timestamp": "2026-12-27T22:01:35+0000",
-      "metrics": {
-        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -98,6 +98,66 @@
   ],
   "recent_posts": [
     {
+      "id": "18124025771328565",
+      "text": "Capek banget hari ini — tapi masih bisa napas, masih bisa gerak, masih ada.\nLa hawla wala quwwata illa billah itu bukan ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhghxOoEZoi",
+      "timestamp": "2026-12-28T22:02:01+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18191002684422387",
+      "text": "Malam ini aku nanya ke diri sendiri — seberapa sering aku \"menerima takdir\" tapi dalam hati masih ngerasa Allah salah pi",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhf4iIoFUqN",
+      "timestamp": "2026-12-28T16:01:42+0000",
+      "metrics": {
+        "views": 16,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18231109129340031",
+      "text": "Kalau doamu belum dijawab — bukan berarti diabaikan.\nMalam ini aku nanya ke diri sendiri: aku udah beneran pasrah, atau ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhfuNcalnkP",
+      "timestamp": "2026-12-28T14:31:29+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18144194356750517",
+      "text": "Ada doa yang aku baru tahu — dan langsung jadi andalan tiap overthinking nyerang.\nNamanya Doa Nabi Yunus. Pendek, tapi i",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhfj9QDG_as",
+      "timestamp": "2026-12-28T13:01:54+0000",
+      "metrics": {
+        "views": 23,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "17994677814076056",
       "text": "Pernah ngerasa sholat 5 waktu itu udah jalan, tapi kok kayak... kosong aja?\nAku sempat di fase itu. Tepat waktu, gerakan",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhfZor_D3Ls",
@@ -118,7 +178,7 @@
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhfFCAoETrd",
       "timestamp": "2026-12-28T08:31:40+0000",
       "metrics": {
-        "views": 1,
+        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -179,66 +239,6 @@
       "timestamp": "2026-12-25T16:01:33+0000",
       "metrics": {
         "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18131321311917907",
-      "text": "Unpopular opinion: ngerasa jauh dari Allah itu bukan tanda kamu gagal hijrah — tapi tanda kamu masih punya rasa.\nAku per",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhX_0T-kYVo",
-      "timestamp": "2026-12-25T14:31:25+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17921198310513341",
-      "text": "Sholat Dhuha itu bukan cuma \"sholat sunnah biar rezeki lancar\" — tapi aku ngerasa efeknya lebih ke sini: hati jadi lebih",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhX1jtnlMCj",
-      "timestamp": "2026-12-25T13:01:46+0000",
-      "metrics": {
-        "views": 10,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18007494308798213",
-      "text": "Kalau Allah mau jelek-in hidupmu — ngapain Dia masih bangunin kamu pagi ini?\nIni yang aku ulang-ulang tiap kali pikiran ",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhXrOJwGzN4",
-      "timestamp": "2026-12-25T11:31:26+0000",
-      "metrics": {
-        "views": 12,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18137704762704432",
-      "text": "Lagi di titik semua kerasa nggak cukup — dan syukur terasa susah banget dipaksain?\nAku pernah di sana. Bukan lebay, tapi",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhXWn0EFSE3",
-      "timestamp": "2026-12-25T08:31:27+0000",
-      "metrics": {
-        "views": 10,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
