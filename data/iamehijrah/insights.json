@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-27T22:58:45.974Z",
+  "updated_at": "2026-12-28T02:57:15.223Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NOKW4wZ5YdkQ7kNvwER3x0w&_nc_oc=AdogyuV8dZDkI-PR1nAZwGgFXrqq9bNhcuBy1Z2N4JMkOJt030K3cajJpuB9wQ7-3M4&_nc_zt=24&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=SJBRhGTsBpz1BN9yJYEqAQ&_nc_tpa=Q5bMBQInmL4JlxxpfVTTsYs9OsQy-sZfT0NYs6Gq9FRMMzn1wNFdSzpzw1pBtW8LFzPtsqRa5wGMCmBmfg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZD3ZP5KBMpqGWLUS6AZvB4d0gofoGlIBpmXcKjJmlyqA&oe=6B3783D3"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NOKW4wZ5YdkQ7kNvwFySaPY&_nc_oc=Ado4PuPyAYp0pT3m9njogmuEuK-36B3PhqDcyw7ElpfXz9OKKBq1THu8XOx-gDE_93s&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=iuku3J-rNy6jIRzADT0BTQ&_nc_tpa=Q5bMBQJqTfj7EpgBJMEmUqbawFok9QOBYFtRHNEOGaVWuNTGEsm91pUxGPjVFYBNk8WOAb0BakBntFc1fA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaZKIud8ITK_M2LW8a31Av-8G6RfjGvNh9l8VMRJX5GGA&oe=6B37BC13"
   },
   "summary": {
     "followers_count": 11,
-    "views": 2,
+    "views": 15,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18116034299265875",
+      "text": "Dulu aku mikir sabar itu soal nahan — nahan nangis, nahan ngeluh, nahan semua yang pengen keluar.\nTernyata bukan. Sabar ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DheRhfWCTcu",
+      "timestamp": "2026-12-28T01:01:35+0000",
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18100068260694957",
       "text": "Pagi ini mataku susah kebuka, tapi kaki tetap jalan ke tempat wudhu. Dan itu... cukup.\nDzikir pagi aku baca pelan-pelan.",
@@ -79,12 +94,14 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18007494308798213",
-      "text": "Kalau Allah mau jelek-in hidupmu — ngapain Dia masih bangunin kamu pagi ini?\nIni yang aku ulang-ulang tiap kali pikiran ",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhXrOJwGzN4",
-      "timestamp": "2026-12-25T11:31:26+0000",
+      "id": "18116034299265875",
+      "text": "Dulu aku mikir sabar itu soal nahan — nahan nangis, nahan ngeluh, nahan semua yang pengen keluar.\nTernyata bukan. Sabar ",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DheRhfWCTcu",
+      "timestamp": "2026-12-28T01:01:35+0000",
       "metrics": {
         "views": 12,
         "likes": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18100068260694957",
       "text": "Pagi ini mataku susah kebuka, tapi kaki tetap jalan ke tempat wudhu. Dan itu... cukup.\nDzikir pagi aku baca pelan-pelan.",
@@ -222,21 +237,6 @@
       "text": "Pernah ngerasa buntu banget — sampai nggak tau harus minta tolong ke siapa lagi?\nAku pernah di titik itu. Diam-diam nang",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhWOi9emXHa",
       "timestamp": "2026-12-24T22:01:39+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18188468152382430",
-      "text": "Malam ini kepala kamu lagi penuh banget, ya?\nAku juga. Dan kadang yang paling susah bukan masalahnya — tapi cara kita ng",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhVlVslkTiB",
-      "timestamp": "2026-12-24T16:01:34+0000",
       "metrics": {
         "views": 0,
         "likes": 0,
