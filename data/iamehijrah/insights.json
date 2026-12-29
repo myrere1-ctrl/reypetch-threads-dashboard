@@ -1,14 +1,14 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-29T13:43:37.453Z",
+  "updated_at": "2026-12-29T21:20:55.843Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NOKW4wZ5YdkQ7kNvwESJLvp&_nc_oc=AdpXP-TlRtgepg3ze4Xw8CGKN_-V67X7n7T_9-wa1sx3bd0y3e_Yw556k8lak2m3ZA4&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=VApR2rZqHeJnl4gNy-h5Lw&_nc_tpa=Q5bMBQKLh_yJ6DzaHoaVZIibGtqRHuHjbLTvN-eym9EinYpMuxYdiSgnwnHI1vtkI0NzNvWQ2waXHwlOkA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb_1xWHmjMTsX_lidIka79i4EYaQSTcuLzTv0oO_hpgnA&oe=6B397E13"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=mtx_Nc_je5QQ7kNvwG9lDG9&_nc_oc=AdoDIEo-x0q8icCndXcdiWVFqdULgpmB_00rlHXL-Un3i6zC2UP611jv-cgxsguNYc8&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=it3etF2ioMRxqtpzUsf1oQ&_nc_tpa=Q5bMBQKbzZAx6C-2nAf_-a-alZ9wlkdCv0ed3xuM4FcLxs4_HD8IRSTkh3m2joWQJQG6ZqW4Z7jKl-wrNw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQauLU7VOrYBSfSWnKSyS6X35u5thgv_NFNgvs_i6lEr1w&oe=6B39EE93"
   },
   "summary": {
     "followers_count": 11,
-    "views": 19,
+    "views": 40,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -21,12 +21,42 @@
   },
   "top_posts": [
     {
+      "id": "18081936242777026",
+      "text": "Ibu aku selalu bilang, persiapan Umroh itu bukan cuma soal koper dan dokumen.\nYang paling berat dibenerin justru niatnya",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhidUUGFMsg",
+      "timestamp": "2026-12-29T16:01:36+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18127609865062809",
+      "text": "Kalau kamu paling jujur sama Allah itu kapan?\nAku sadar — jawabanku selalu: habis Subuh, sebelum dunia mulai berisik.\nDi",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhiTANpFgr0",
+      "timestamp": "2026-12-29T14:31:29+0000",
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18208941910378890",
       "text": "Ngelakuin sesuatu yang bener tapi hati masih nanya \"ini dihitung ga ya?\" — itu tanda ikhlas lagi diuji.\nAku pernah di ti",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhiIvQuFuID",
       "timestamp": "2026-12-29T13:01:47+0000",
       "metrics": {
-        "views": 1,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -41,7 +71,7 @@
       "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhh-aKeodzl",
       "timestamp": "2026-12-29T11:31:32+0000",
       "metrics": {
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -64,12 +94,29 @@
         "shares": 0
       },
       "engagement": 0
+    }
+  ],
+  "recent_posts": [
+    {
+      "id": "18081936242777026",
+      "text": "Ibu aku selalu bilang, persiapan Umroh itu bukan cuma soal koper dan dokumen.\nYang paling berat dibenerin justru niatnya",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhidUUGFMsg",
+      "timestamp": "2026-12-29T16:01:36+0000",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
     },
     {
-      "id": "18134239082298222",
-      "text": "3 amalan yang pelan-pelan ngajarin aku husnudzon sama Allah (yang ke-3 paling sering aku skip):\n1. Istighfar — tiap nger",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhhVMuijkyL",
-      "timestamp": "2026-12-29T05:31:25+0000",
+      "id": "18127609865062809",
+      "text": "Kalau kamu paling jujur sama Allah itu kapan?\nAku sadar — jawabanku selalu: habis Subuh, sebelum dunia mulai berisik.\nDi",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhiTANpFgr0",
+      "timestamp": "2026-12-29T14:31:29+0000",
       "metrics": {
         "views": 12,
         "likes": 0,
@@ -81,29 +128,12 @@
       "engagement": 0
     },
     {
-      "id": "17982545057937750",
-      "text": "4 cara kecil yang diam-diam ngajarin aku bersyukur:\n1. Dzikir pagi — mulai hari dengan \"nyadar\" dulu sebelum gerak\n2. Su",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhg2XSGmPhO",
-      "timestamp": "2026-12-29T01:01:59+0000",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    }
-  ],
-  "recent_posts": [
-    {
       "id": "18208941910378890",
       "text": "Ngelakuin sesuatu yang bener tapi hati masih nanya \"ini dihitung ga ya?\" — itu tanda ikhlas lagi diuji.\nAku pernah di ti",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhiIvQuFuID",
       "timestamp": "2026-12-29T13:01:47+0000",
       "metrics": {
-        "views": 1,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -118,7 +148,7 @@
       "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhh-aKeodzl",
       "timestamp": "2026-12-29T11:31:32+0000",
       "metrics": {
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -209,36 +239,6 @@
       "timestamp": "2026-12-28T14:31:29+0000",
       "metrics": {
         "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18144194356750517",
-      "text": "Ada doa yang aku baru tahu — dan langsung jadi andalan tiap overthinking nyerang.\nNamanya Doa Nabi Yunus. Pendek, tapi i",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhfj9QDG_as",
-      "timestamp": "2026-12-28T13:01:54+0000",
-      "metrics": {
-        "views": 23,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17994677814076056",
-      "text": "Pernah ngerasa sholat 5 waktu itu udah jalan, tapi kok kayak... kosong aja?\nAku sempat di fase itu. Tepat waktu, gerakan",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhfZor_D3Ls",
-      "timestamp": "2026-12-28T11:31:43+0000",
-      "metrics": {
-        "views": 0,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
