@@ -1,15 +1,15 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-28T22:43:54.521Z",
+  "updated_at": "2026-12-29T04:43:47.307Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NOKW4wZ5YdkQ7kNvwFo5wYe&_nc_oc=AdoTQmF8m0Jxy_pKPkw1B3H3N00Pew19RGUwXjhLNRLFumY3YYCkwsCQOeNYGszmyvk&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=F4ihNgyVn9ec2F8q5PlWqg&_nc_tpa=Q5bMBQLEFsgWXhw2f7qt-GSamIqQ-StSx75TNuVz5QJB_tBBDipqxLq07iL28MlsHyXAwzVU9i0k2flXfw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZoUDA8MbGtrmC1EuTXLaArXQRzf5kceAT-L3ASUF_GVw&oe=6B389D13"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=NOKW4wZ5YdkQ7kNvwE8Pp3D&_nc_oc=AdpnhVQw6wfRUlvHtK0pHSoeGe8vvJrW-5NPkR0trOkqY1Wg5dGddRDxiUzwO7jmw5k&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=NEmut9prGqIWTBZW-b0oow&_nc_tpa=Q5bMBQJrqLHIpJQVUOqE71eKPp0N5voMKRu3J7JCxjrF8v-wfFpuYnq_39TLnSPo__9M8k-Pmen8lwk0tg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYbvtLz5UkUqTw-x8ZAPYnCIOckbTsBhLiCUqPnb7MS6Q&oe=6B390D93"
   },
   "summary": {
     "followers_count": 11,
-    "views": 50,
-    "likes": 0,
+    "views": 67,
+    "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
@@ -21,12 +21,27 @@
   },
   "top_posts": [
     {
+      "id": "17982545057937750",
+      "text": "4 cara kecil yang diam-diam ngajarin aku bersyukur:\n1. Dzikir pagi — mulai hari dengan \"nyadar\" dulu sebelum gerak\n2. Su",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhg2XSGmPhO",
+      "timestamp": "2026-12-29T01:01:59+0000",
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18124025771328565",
       "text": "Capek banget hari ini — tapi masih bisa napas, masih bisa gerak, masih ada.\nLa hawla wala quwwata illa billah itu bukan ",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhghxOoEZoi",
       "timestamp": "2026-12-28T22:02:01+0000",
       "metrics": {
-        "views": 3,
+        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "17994677814076056",
-      "text": "Pernah ngerasa sholat 5 waktu itu udah jalan, tapi kok kayak... kosong aja?\nAku sempat di fase itu. Tepat waktu, gerakan",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhfZor_D3Ls",
-      "timestamp": "2026-12-28T11:31:43+0000",
+      "id": "17982545057937750",
+      "text": "4 cara kecil yang diam-diam ngajarin aku bersyukur:\n1. Dzikir pagi — mulai hari dengan \"nyadar\" dulu sebelum gerak\n2. Su",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhg2XSGmPhO",
+      "timestamp": "2026-12-29T01:01:59+0000",
       "metrics": {
-        "views": 0,
+        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18124025771328565",
       "text": "Capek banget hari ini — tapi masih bisa napas, masih bisa gerak, masih ada.\nLa hawla wala quwwata illa billah itu bukan ",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhghxOoEZoi",
       "timestamp": "2026-12-28T22:02:01+0000",
       "metrics": {
-        "views": 3,
+        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-27T22:01:35+0000",
       "metrics": {
         "views": 2,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18129493504712950",
-      "text": "Pernah nggak, habis sujud — tiba-tiba nangis tanpa tau alasannya?\nAku sering. Dan belakangan baru nyadar: mungkin itu ka",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhYKIZ7FlN-",
-      "timestamp": "2026-12-25T16:01:33+0000",
-      "metrics": {
-        "views": 0,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
