@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-28T22:44:47.273Z",
+  "updated_at": "2026-12-29T04:44:47.076Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=-u98cz5IWD0Q7kNvwFcdCGM&_nc_oc=AdpuKxDc_QH_RQ5VxU8RTerPBPmdJOO3N7inN1MyfZUFWZmoegHBHTV4WVEzAzn8szk&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=tbJi8S7jmJOM8zA4-ONK9g&_nc_tpa=Q5bMBQJf_YpnDm-oPDhCvImBi__BAh29BlJQrwZcBdpNtyRFPZPDuuzLOLTw74-Ue_uEFNZXmH-LANUIbg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbRUZ9fO7Su25nh3NH4ztceshF23hGzuZa5LVA23p2D5w&oe=6B38C14A"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=-u98cz5IWD0Q7kNvwHIJ3fo&_nc_oc=Adpng7hvy3vy8VcwnQAdkIoy_ZKMjCyQrVAlVrcNcs0s2LsCt-JYBNciCohWZro_Xho&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=_A9BsDy6W_6jT0o6uXL35g&_nc_tpa=Q5bMBQIJPha3MsrJsY4G3XGzkP68HH_gc9BHUgc3FdPgY0MlOlm_pKepoM4cmJjKJLJJFKiWN_27LH992g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYvenEQqhbevT6Wy3Q0od3bT5NwybpcCCxc-GF-TdUnjg&oe=6B38F98A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 45,
+    "views": 53,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -21,6 +21,21 @@
   },
   "top_posts": [
     {
+      "id": "17983580127169336",
+      "text": "A kid who goes quiet mid-task isn't always stuck on the work.\nSometimes they're managing something much bigger internall",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhgok-XD6Rz",
+      "timestamp": "2026-12-28T23:01:31+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "17953482624380779",
       "text": "Kids learning a new language aren't translating in their heads — they're pattern-matching.\nThey hear something enough ti",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhgT-fyll8R",
@@ -72,21 +87,6 @@
       "timestamp": "2026-12-28T12:01:30+0000",
       "metrics": {
         "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18077256650685427",
-      "text": "Classroom review pages are hard to design well — not because the content is complicated, but because review can feel lik",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhfBmtWltWU",
-      "timestamp": "2026-12-28T08:01:44+0000",
-      "metrics": {
-        "views": 17,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -98,6 +98,21 @@
   ],
   "recent_posts": [
     {
+      "id": "17983580127169336",
+      "text": "A kid who goes quiet mid-task isn't always stuck on the work.\nSometimes they're managing something much bigger internall",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhgok-XD6Rz",
+      "timestamp": "2026-12-28T23:01:31+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "17953482624380779",
       "text": "Kids learning a new language aren't translating in their heads — they're pattern-matching.\nThey hear something enough ti",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhgT-fyll8R",
@@ -163,7 +178,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhfBmtWltWU",
       "timestamp": "2026-12-28T08:01:44+0000",
       "metrics": {
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-27T14:01:26+0000",
       "metrics": {
         "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18028745150712970",
-      "text": "Repetition gets a bad reputation in learning circles.\nBut kids don't experience the fifth encounter with a rule the same",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhc4QYxlTiB",
-      "timestamp": "2026-12-27T12:01:33+0000",
-      "metrics": {
-        "views": 17,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
