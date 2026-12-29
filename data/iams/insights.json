@@ -1,22 +1,22 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-29T04:42:46.383Z",
+  "updated_at": "2026-12-29T13:42:33.109Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=mRfqcCALO5kQ7kNvwEQrNvJ&_nc_oc=AdqABCax7f44rMayWBq0ijyHmH7EDXyNC5otYKdtYySJtJ65zZU-CsbWuLdK5bGq094&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=8rabMfxRBxJIqYLsntcFtA&_nc_tpa=Q5bMBQLqFJ7wZyMB4QIZV_t_fn9E7YeVo8Gkna33FurJgAqyvWgVnq5ln_rEhDcal7YVv1PpPdMv_wSD8A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaInQR1nOGu1wbC-n9ZnjE2DGrTrXtdhEHcIQHbWRiGaw&oe=6B391C1E"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=mRfqcCALO5kQ7kNvwFHGY6v&_nc_oc=AdoQUIgt33yIrPdTRxA5xK9OYt2Ba4nUwT5928KMeSEHwwXKeCj6M_RJe0-d40ZmYqA&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=5CFWn3GcJwd6kGQqsbb5Aw&_nc_tpa=Q5bMBQIItfpnk019S7lWKDPjilqSfAbxIk-ggvlLKTFHRXXKz1vt41y2bZNDfzaWReGkDGEjxURYdnJs3Q&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQY292XkmF4l7Cy2N-RlGV38chfFLzZUkqFQS48KAY4Ovw&oe=6B398C9E"
   },
   "summary": {
     "followers_count": 1414,
-    "views": 628,
-    "likes": 5,
-    "replies": 11,
+    "views": 1223,
+    "likes": 3,
+    "replies": 6,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 57,
-    "engagement_rate": 9.08,
+    "engagement_total": 68,
+    "engagement_rate": 5.56,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -27,7 +27,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhWp9IdoNVk",
       "timestamp": "2026-12-25T02:01:08+0000",
       "metrics": {
-        "views": 6770,
+        "views": 6772,
         "likes": 7,
         "replies": 28,
         "reposts": 0,
@@ -37,12 +37,27 @@
       "engagement": 37
     },
     {
+      "id": "18124303604322888",
+      "text": "Pulled over on a dirt road somewhere past Barcaldine right now.\nThe sky is doing something I genuinely don't have words ",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhhYmpxgFdI",
+      "timestamp": "2026-12-29T06:01:10+0000",
+      "metrics": {
+        "views": 1831,
+        "likes": 0,
+        "replies": 12,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 12
+    },
+    {
       "id": "18123563057605914",
       "text": "Burleigh Heads Beach is my Gold Coast happy place 🏖️ Golden sand, that famous right-hand point break rolling in, and Bu",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhZO056jJWZ",
       "timestamp": "2026-12-26T02:01:20+0000",
       "metrics": {
-        "views": 756,
+        "views": 757,
         "likes": 1,
         "replies": 6,
         "reposts": 0,
@@ -57,7 +72,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhfPR3doHqC",
       "timestamp": "2026-12-28T10:01:12+0000",
       "metrics": {
-        "views": 327,
+        "views": 341,
         "likes": 0,
         "replies": 3,
         "reposts": 0,
@@ -80,31 +95,46 @@
         "shares": 0
       },
       "engagement": 2
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18139712161667658",
-      "text": "The Hinterland has this thing where you drive up thinking it's just a quick escape — then you hit the Springbrook platea",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhfqvrJoDO-",
-      "timestamp": "2026-12-28T14:01:12+0000",
+      "id": "17982050942933866",
+      "text": "Paris has this thing where you think you need a plan — then you turn off a main street and suddenly you're just... stand",
+      "permalink": "https://www.threads.com/@iams_ichi/post/Dhh0qijm55o",
+      "timestamp": "2026-12-29T10:06:21+0000",
       "metrics": {
-        "views": 42,
+        "views": 181,
         "likes": 0,
-        "replies": 1,
+        "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 1
-    }
-  ],
-  "recent_posts": [
+      "engagement": 0
+    },
+    {
+      "id": "18124303604322888",
+      "text": "Pulled over on a dirt road somewhere past Barcaldine right now.\nThe sky is doing something I genuinely don't have words ",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhhYmpxgFdI",
+      "timestamp": "2026-12-29T06:01:10+0000",
+      "metrics": {
+        "views": 1831,
+        "likes": 0,
+        "replies": 12,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 12
+    },
     {
       "id": "18160255504534713",
       "text": "Kyoto in autumn — everyone heads to Arashiyama or Eikan-do.\nBut the stretch along the Philosopher's Path just past Ginka",
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhg9JnyjDZk",
       "timestamp": "2026-12-29T02:01:16+0000",
       "metrics": {
-        "views": 175,
+        "views": 191,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -119,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhfqvrJoDO-",
       "timestamp": "2026-12-28T14:01:12+0000",
       "metrics": {
-        "views": 42,
+        "views": 53,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -134,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhfPR3doHqC",
       "timestamp": "2026-12-28T10:01:12+0000",
       "metrics": {
-        "views": 327,
+        "views": 341,
         "likes": 0,
         "replies": 3,
         "reposts": 0,
@@ -149,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhez0NRDt8c",
       "timestamp": "2026-12-28T06:01:14+0000",
       "metrics": {
-        "views": 179,
+        "views": 184,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -164,7 +194,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DheYWQtG0rc",
       "timestamp": "2026-12-28T02:01:13+0000",
       "metrics": {
-        "views": 107,
+        "views": 111,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -179,7 +209,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhcgFVcDydf",
       "timestamp": "2026-12-27T08:29:50+0000",
       "metrics": {
-        "views": 243,
+        "views": 246,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -194,7 +224,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhcOsCwCQH_",
       "timestamp": "2026-12-27T05:57:49+0000",
       "metrics": {
-        "views": 354,
+        "views": 356,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -209,7 +239,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhbzBqjjjKE",
       "timestamp": "2026-12-27T01:56:06+0000",
       "metrics": {
-        "views": 237,
+        "views": 238,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -217,36 +247,6 @@
         "shares": 0
       },
       "engagement": 1
-    },
-    {
-      "id": "18109898273382930",
-      "text": "Sunday market mornings at St Kilda Esplanade Market 🌿 A Melbourne tradition since 1970 — 80+ makers right by the sea, h",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhbKEMaDtZ6",
-      "timestamp": "2026-12-26T19:58:12+0000",
-      "metrics": {
-        "views": 412,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18494472538114143",
-      "text": "Free camp gem alert 🏕️ Bendeela Recreation Area in Kangaroo Valley is a free camp on the Kangaroo River — booking is re",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhZ8gmjDIz8",
-      "timestamp": "2026-12-26T08:40:30+0000",
-      "metrics": {
-        "views": 331,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
     }
   ]
 }
