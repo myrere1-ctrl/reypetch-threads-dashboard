@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-30T09:35:05.457Z",
+  "updated_at": "2026-12-30T17:48:24.814Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=yO5q-MpLcmEQ7kNvwFHKMC_&_nc_oc=AdrJLwmWjgg3XqfmBgJgMdnncLiVEzFX0zLXNHbqdPSbr_jhuZfiMdKhso-ofXCWEdk&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=wxLtuMvcSCO550UnCiH6tA&_nc_tpa=Q5bMBQJ5XhhrOJF48He8mOpg_LAftlegNkBjVo4n0Bu91bN0L9bns-M1fjcx0fo1ufRN8M2bCvR_G5FNgg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbWDT1HagTGJbVlg6N4P4A4YVXCDGnOy8xWbzThUDhQgQ&oe=6B3AA11D"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=yO5q-MpLcmEQ7kNvwHSECJH&_nc_oc=Adplymwdg4lA8v33CzK4MPWhTyYoS-pN8gBqTjDAA38p7GYOP8GzT6SB0dfrLn3_jAY&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=XrHpBaS0n2pZE1GhCOgEPQ&_nc_tpa=Q5bMBQL_xI3ngIJMo2WJp9tCqDbg_kM5LPwHws__03n54usTXADK-rd0xIoIDaq2sjR_ySZtOEVNHbe_pA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYBcojDRz_6srMDse-L8Si9a8C7wElPUjP3hSziKZPFPA&oe=6B3B119D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 1,
+    "views": 17,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 5,
-    "engagement_rate": 500,
+    "engagement_rate": 29.41,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -26,7 +26,7 @@
       "permalink": "https://www.threads.com/@momalexas/post/DhNpNPhlO5G",
       "timestamp": "2026-12-21T14:01:27+0000",
       "metrics": {
-        "views": 14,
+        "views": 15,
         "likes": 1,
         "replies": 2,
         "reposts": 0,
@@ -51,6 +51,36 @@
       "engagement": 2
     },
     {
+      "id": "17924665152500519",
+      "text": "She used to ask me which choice was better before she'd even finished thinking.\nI started saying: what do you think?\nNot",
+      "permalink": "https://www.threads.com/@momalexas/post/DhlI9wGFAtK",
+      "timestamp": "2026-12-30T17:01:29+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17924252994548674",
+      "text": "She said she was fine.\nShe was not fine.\nSometimes the quietest answer is the one that needs the most room to breathe.\n\n",
+      "permalink": "https://www.threads.com/@momalexas/post/Dhk0W7dERu7",
+      "timestamp": "2026-12-30T14:01:25+0000",
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18125890433046988",
       "text": "One of my daughters would only open up when it was just the two of us — no sisters around, no audience.\nSame feelings, c",
       "permalink": "https://www.threads.com/@momalexas/post/DhikK9hoKbl",
@@ -64,39 +94,39 @@
         "shares": 0
       },
       "engagement": 0
-    },
-    {
-      "id": "18078739409493387",
-      "text": "Pick a fable — any short one. Read it once, then ask them to retell it back using only their hands and sounds, no words ",
-      "permalink": "https://www.threads.com/@momalexas/post/DhiPlXeFZVk",
-      "timestamp": "2026-12-29T14:01:36+0000",
-      "metrics": {
-        "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18130357751314966",
-      "text": "Bedtime reading was the thing I held onto too tightly.\nSome nights I was so focused on doing it right that I forgot it w",
-      "permalink": "https://www.threads.com/@momalexas/post/Dhf_YIhlN_W",
-      "timestamp": "2026-12-28T17:01:29+0000",
-      "metrics": {
-        "views": 8,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
     }
   ],
   "recent_posts": [
+    {
+      "id": "17924665152500519",
+      "text": "She used to ask me which choice was better before she'd even finished thinking.\nI started saying: what do you think?\nNot",
+      "permalink": "https://www.threads.com/@momalexas/post/DhlI9wGFAtK",
+      "timestamp": "2026-12-30T17:01:29+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17924252994548674",
+      "text": "She said she was fine.\nShe was not fine.\nSometimes the quietest answer is the one that needs the most room to breathe.\n\n",
+      "permalink": "https://www.threads.com/@momalexas/post/Dhk0W7dERu7",
+      "timestamp": "2026-12-30T14:01:25+0000",
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "18125890433046988",
       "text": "One of my daughters would only open up when it was just the two of us — no sisters around, no audience.\nSame feelings, c",
@@ -209,36 +239,6 @@
       "timestamp": "2026-12-26T17:01:27+0000",
       "metrics": {
         "views": 11,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17971084286981888",
-      "text": "I used to step in the moment one of my daughters seemed uncertain about a choice.\nStarted waiting instead. Just... waiti",
-      "permalink": "https://www.threads.com/@momalexas/post/DhahMuPmwR3",
-      "timestamp": "2026-12-26T14:01:36+0000",
-      "metrics": {
-        "views": 16,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18143566678651986",
-      "text": "My daughters always remembered the fable. Not always the lesson — but the story stayed with them, and the lesson followe",
-      "permalink": "https://www.threads.com/@momalexas/post/DhYQ-s0FgAh",
-      "timestamp": "2026-12-25T17:01:23+0000",
-      "metrics": {
-        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
