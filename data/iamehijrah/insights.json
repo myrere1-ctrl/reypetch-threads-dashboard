@@ -1,21 +1,21 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-30T17:47:51.207Z",
+  "updated_at": "2026-12-30T23:47:35.025Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=mtx_Nc_je5QQ7kNvwFq7E3-&_nc_oc=AdpqRjzAgPcVlPLrbyyVA6VfSAyNLXtrtJskSBEqSKBRErWxaaIkosTXQi3ex_F6vFo&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=upuJUKZf5lusadIaZN71qw&_nc_tpa=Q5bMBQKj2qAkQb6H9F_lRTPLiQFz7EpG5C5UuJ7T0fU-evbwnjhu97nFqrxS7xXU-mA8Pklk0XQVdtN_Dw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbdIM8WqLBOl3HHLDG8IWJjOfPZvW6_XnwQSpfRuDnztg&oe=6B3B07D3"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=mtx_Nc_je5QQ7kNvwFXT1aT&_nc_oc=AdrAp-dhIcu0gEbRbABFzCXFZHU5-U0twZi1-nPGWf-bwgbrENLJaHO2BeiSYO2vp88&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=9Mnpv9cnwlz5PrhCN01W8Q&_nc_tpa=Q5bMBQIOcwmUF8K1cE_gZkH2AyOLkkIkOj75mDGvxkK30jW9tk-QScsosQpCquy8jvzMaeGkCP5Wa3hL1Q&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaGZ2cnnRvGIRW-nDHsRr6OK4n2f8_icE_oHCqXQofLvg&oe=6B3B7853"
   },
   "summary": {
     "followers_count": 11,
-    "views": 2,
+    "views": 8,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 2,
-    "engagement_rate": 100,
+    "engagement_rate": 25,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -51,6 +51,21 @@
       "engagement": 1
     },
     {
+      "id": "18459568906132203",
+      "text": "Nenek aku selalu bilang, kalau udah bingung mau ngapain — diem, terus baca istighfar sampai hati tenang.\nDulu aku anggap",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhlrUg2mC3n",
+      "timestamp": "2026-12-30T22:01:41+0000",
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18134579665859089",
       "text": "Malam ini tiba-tiba rindu Tanah Suci — padahal belum pernah ke sana.\nAneh ya? Tapi entah kenapa hati sering ngerasa \"mau",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhlCHHPHPwt",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18158262799539451",
-      "text": "Tau ga, ada satu amalan yang aku lakuin tiap kali doa rasanya \"menggantung\" — belum dikabul, tapi juga belum tau kapan.\n",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhktiy1Gx3i",
-      "timestamp": "2026-12-30T13:01:52+0000",
+      "id": "18459568906132203",
+      "text": "Nenek aku selalu bilang, kalau udah bingung mau ngapain — diem, terus baca istighfar sampai hati tenang.\nDulu aku anggap",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhlrUg2mC3n",
+      "timestamp": "2026-12-30T22:01:41+0000",
       "metrics": {
-        "views": 0,
+        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18134579665859089",
       "text": "Malam ini tiba-tiba rindu Tanah Suci — padahal belum pernah ke sana.\nAneh ya? Tapi entah kenapa hati sering ngerasa \"mau",
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-29T16:01:36+0000",
       "metrics": {
         "views": 3,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18127609865062809",
-      "text": "Kalau kamu paling jujur sama Allah itu kapan?\nAku sadar — jawabanku selalu: habis Subuh, sebelum dunia mulai berisik.\nDi",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhiTANpFgr0",
-      "timestamp": "2026-12-29T14:31:29+0000",
-      "metrics": {
-        "views": 12,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
