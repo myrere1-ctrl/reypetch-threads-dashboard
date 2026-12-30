@@ -1,30 +1,60 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-30T02:00:40.997Z",
+  "updated_at": "2026-12-30T09:34:31.267Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=mtx_Nc_je5QQ7kNvwH6BN4C&_nc_oc=AdqvKYh5tPiQtSV18L98r-PekdTzdJPJbHX99kkDOX6vk95sfcekZGgQQi3JwmcdLBk&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=KTBarXLYZw2LnltjGxghqQ&_nc_tpa=Q5bMBQItQqCXxED5LfGwI6TOrBj9TVP2cfzaEFByEXD9bHBEPPw1FCItFF8V8Ts3u_bsKQEEqBqnzwutMw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYEzk2TzHx_qmY8Sl7_jmqiP54AxjjEqMpCY5rXaSgcyw&oe=6B3A26D3"
+    "picture": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=mtx_Nc_je5QQ7kNvwHZR1nU&_nc_oc=AdrLK5OkRuffh0L18n-mVjZvZO8A9dykXdG14rEF4LUxN_e82jNWxbNre6yZ1w1bX8o&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=qeDi4haUCbdNMgq7TKBkFA&_nc_tpa=Q5bMBQIn9ox9TGdByHBALtF7GItZAHesYDDdTRjOf4XzdzRUfN3IBEcubHjPJfAfoSV_v_u3bXcVtXL3cw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZ4pcCX6s97uvaqqKvW6Js0Vb_hb_-Obhq-xoeU29_TeQ&oe=6B3A9753"
   },
   "summary": {
     "followers_count": 11,
-    "views": 76,
-    "likes": 1,
+    "views": 0,
+    "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 0,
+    "engagement_total": 2,
     "engagement_rate": 0,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
     {
-      "id": "18125066425766978",
-      "text": "Nenek aku selalu bilang, doa untuk orang tua itu jangan nunggu momen — setiap habis sholat, langsung.\nDulu aku sering lu",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhjbHqGFdAt",
-      "timestamp": "2026-12-30T01:01:38+0000",
+      "id": "18134978642486291",
+      "text": "4 amalan sepertiga malam yang aku coba pelan-pelan — dan ternyata yang ke-3 paling berdampak:\n1. Tahajjud — walau cuma 2",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhjGguSm2J9",
+      "timestamp": "2026-12-29T22:01:33+0000",
+      "metrics": {
+        "views": 36,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "17982545057937750",
+      "text": "4 cara kecil yang diam-diam ngajarin aku bersyukur:\n1. Dzikir pagi — mulai hari dengan \"nyadar\" dulu sebelum gerak\n2. Su",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhg2XSGmPhO",
+      "timestamp": "2026-12-29T01:01:59+0000",
+      "metrics": {
+        "views": 6,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 1
+    },
+    {
+      "id": "18016326038776507",
+      "text": "Malem ini coba jujur — sholat 5 waktu aku udah lengkap, tapi apa beneran hadir?\nAtau cuma gerak, tapi pikiran masih di t",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhkOnP2FZV3",
+      "timestamp": "2026-12-30T08:31:35+0000",
       "metrics": {
         "views": 0,
         "likes": 0,
@@ -36,12 +66,12 @@
       "engagement": 0
     },
     {
-      "id": "18134978642486291",
-      "text": "4 amalan sepertiga malam yang aku coba pelan-pelan — dan ternyata yang ke-3 paling berdampak:\n1. Tahajjud — walau cuma 2",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhjGguSm2J9",
-      "timestamp": "2026-12-29T22:01:33+0000",
+      "id": "18123074309009856",
+      "text": "Pernah ngerasa berat keluarin uang, tapi habis sedekah malah hati jadi ringan?\nAku sering ngerasa \"tanggung\" kalau mau s",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhj6AbzkTya",
+      "timestamp": "2026-12-30T05:31:32+0000",
       "metrics": {
-        "views": 36,
+        "views": 0,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -51,42 +81,12 @@
       "engagement": 0
     },
     {
-      "id": "18081936242777026",
-      "text": "Ibu aku selalu bilang, persiapan Umroh itu bukan cuma soal koper dan dokumen.\nYang paling berat dibenerin justru niatnya",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhidUUGFMsg",
-      "timestamp": "2026-12-29T16:01:36+0000",
+      "id": "18125066425766978",
+      "text": "Nenek aku selalu bilang, doa untuk orang tua itu jangan nunggu momen — setiap habis sholat, langsung.\nDulu aku sering lu",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhjbHqGFdAt",
+      "timestamp": "2026-12-30T01:01:38+0000",
       "metrics": {
-        "views": 3,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18127609865062809",
-      "text": "Kalau kamu paling jujur sama Allah itu kapan?\nAku sadar — jawabanku selalu: habis Subuh, sebelum dunia mulai berisik.\nDi",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhiTANpFgr0",
-      "timestamp": "2026-12-29T14:31:29+0000",
-      "metrics": {
-        "views": 12,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18208941910378890",
-      "text": "Ngelakuin sesuatu yang bener tapi hati masih nanya \"ini dihitung ga ya?\" — itu tanda ikhlas lagi diuji.\nAku pernah di ti",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhiIvQuFuID",
-      "timestamp": "2026-12-29T13:01:47+0000",
-      "metrics": {
-        "views": 7,
+        "views": 0,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -98,6 +98,36 @@
   ],
   "recent_posts": [
     {
+      "id": "18016326038776507",
+      "text": "Malem ini coba jujur — sholat 5 waktu aku udah lengkap, tapi apa beneran hadir?\nAtau cuma gerak, tapi pikiran masih di t",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhkOnP2FZV3",
+      "timestamp": "2026-12-30T08:31:35+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18123074309009856",
+      "text": "Pernah ngerasa berat keluarin uang, tapi habis sedekah malah hati jadi ringan?\nAku sering ngerasa \"tanggung\" kalau mau s",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhj6AbzkTya",
+      "timestamp": "2026-12-30T05:31:32+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18125066425766978",
       "text": "Nenek aku selalu bilang, doa untuk orang tua itu jangan nunggu momen — setiap habis sholat, langsung.\nDulu aku sering lu",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhjbHqGFdAt",
@@ -119,13 +149,13 @@
       "timestamp": "2026-12-29T22:01:33+0000",
       "metrics": {
         "views": 36,
-        "likes": 0,
+        "likes": 1,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 0
+      "engagement": 1
     },
     {
       "id": "18081936242777026",
@@ -209,36 +239,6 @@
       "timestamp": "2026-12-29T05:31:25+0000",
       "metrics": {
         "views": 12,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17982545057937750",
-      "text": "4 cara kecil yang diam-diam ngajarin aku bersyukur:\n1. Dzikir pagi — mulai hari dengan \"nyadar\" dulu sebelum gerak\n2. Su",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhg2XSGmPhO",
-      "timestamp": "2026-12-29T01:01:59+0000",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18124025771328565",
-      "text": "Capek banget hari ini — tapi masih bisa napas, masih bisa gerak, masih ada.\nLa hawla wala quwwata illa billah itu bukan ",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhghxOoEZoi",
-      "timestamp": "2026-12-28T22:02:01+0000",
-      "metrics": {
-        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
