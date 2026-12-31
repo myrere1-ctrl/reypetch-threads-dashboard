@@ -1,41 +1,26 @@
 {
   "account": "iams",
-  "updated_at": "2026-12-30T23:46:48.103Z",
+  "updated_at": "2026-12-31T06:50:28.147Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=UwePVgZjwKYQ7kNvwFVyILI&_nc_oc=AdqSxf5NO4MN16ceE0jUD942lD1gKaPjEUMQ-X2nQxHYCYBtM9zlrvignybJLExPaVs&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=1tL4piRk2B6xrTywi2pQ9A&_nc_tpa=Q5bMBQLGtcsa-MZHh1kgldueK4nuSKMBj2adeJ-Nyw0asIedSPfGvQAlS7w-p-Djds_bpbYh22xkhUsZQQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZI1Y8IyNLttTKS2JOGn-RwGAsNKPC_vC8gmUAdrV-q6g&oe=6B3B4E9E"
+    "picture": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=UwePVgZjwKYQ7kNvwFYMobY&_nc_oc=Adr6Iq5wnpceWAQHF18CLD6yK_4M7XjHljCJivmTIT5ygmBtYCS3uZkWCOERxKX1b0o&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=pi8yvwY1ZklL9Ud4ugv19g&_nc_tpa=Q5bMBQKD04zhQr0DQuiVK6DDHuNvw9cw72H-b3z6UvId6ZmLpHdI1odvo8YKZ1e9v_e-5jnG7VghNqC4_A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQY3uw5CkmJCJMDX9v4V58bspv51_4foK9wQkzcll4ulRg&oe=6B3BBF1E"
   },
   "summary": {
     "followers_count": 1414,
-    "views": 263,
-    "likes": 1,
+    "views": 781,
+    "likes": 9,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 258,
-    "engagement_rate": 98.1,
+    "engagement_total": 91,
+    "engagement_rate": 11.65,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
-    {
-      "id": "18025788806953792",
-      "text": "I just realized Hokkaido broke my assumption that Japan is one coherent vibe.\nIt's not Tokyo's precision or Osaka's warm",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhWp9IdoNVk",
-      "timestamp": "2026-12-25T02:01:08+0000",
-      "metrics": {
-        "views": 6787,
-        "likes": 144,
-        "replies": 28,
-        "reposts": 0,
-        "quotes": 2,
-        "shares": 11
-      },
-      "engagement": 174
-    },
     {
       "id": "18123563057605914",
       "text": "Burleigh Heads Beach is my Gold Coast happy place 🏖️ Golden sand, that famous right-hand point break rolling in, and Bu",
@@ -95,16 +80,61 @@
         "shares": 0
       },
       "engagement": 7
+    },
+    {
+      "id": "17921337579563739",
+      "text": "There's a stretch along Currumbin Creek — not the beach side, the inland bit — where it gets so quiet you forget the hig",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhmiMtZkYl-",
+      "timestamp": "2026-12-31T06:01:13+0000",
+      "metrics": {
+        "views": 127,
+        "likes": 4,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 5
     }
   ],
   "recent_posts": [
+    {
+      "id": "17921337579563739",
+      "text": "There's a stretch along Currumbin Creek — not the beach side, the inland bit — where it gets so quiet you forget the hig",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhmiMtZkYl-",
+      "timestamp": "2026-12-31T06:01:13+0000",
+      "metrics": {
+        "views": 127,
+        "likes": 4,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 5
+    },
+    {
+      "id": "17920239117472530",
+      "text": "Dinner in Tokyo: omakase counter, chef placing each piece like it was a ceremony.\nLunch the next day: standing at a conv",
+      "permalink": "https://www.threads.com/@iams_ichi/post/DhmGu1PpXvF",
+      "timestamp": "2026-12-31T02:01:12+0000",
+      "metrics": {
+        "views": 285,
+        "likes": 3,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 3
+    },
     {
       "id": "18113201458962128",
       "text": "Everyone talks about the Gold Coast coastline like it's a workout route.\nIt's not. It's where you go to think without tr",
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhk0VeikViA",
       "timestamp": "2026-12-30T14:01:13+0000",
       "metrics": {
-        "views": 29,
+        "views": 34,
         "likes": 1,
         "replies": 1,
         "reposts": 0,
@@ -119,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhkY4oSFc9H",
       "timestamp": "2026-12-30T10:01:20+0000",
       "metrics": {
-        "views": 182,
+        "views": 185,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -134,14 +164,14 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhj9Zp4kQt7",
       "timestamp": "2026-12-30T06:01:11+0000",
       "metrics": {
-        "views": 83,
-        "likes": 0,
+        "views": 88,
+        "likes": 1,
         "replies": 1,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 1
+      "engagement": 2
     },
     {
       "id": "17930339424451454",
@@ -149,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhjh8DIFQFX",
       "timestamp": "2026-12-30T02:01:15+0000",
       "metrics": {
-        "views": 314,
+        "views": 316,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -217,36 +247,6 @@
         "shares": 0
       },
       "engagement": 1
-    },
-    {
-      "id": "18139712161667658",
-      "text": "The Hinterland has this thing where you drive up thinking it's just a quick escape — then you hit the Springbrook platea",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhfqvrJoDO-",
-      "timestamp": "2026-12-28T14:01:12+0000",
-      "metrics": {
-        "views": 54,
-        "likes": 1,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 2
-    },
-    {
-      "id": "18025298042734758",
-      "text": "Solo Europe travel tip nobody tells you: build in one completely unscheduled afternoon per city.\nNot to explore. Just to",
-      "permalink": "https://www.threads.com/@iams_ichi/post/DhfPR3doHqC",
-      "timestamp": "2026-12-28T10:01:12+0000",
-      "metrics": {
-        "views": 341,
-        "likes": 1,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 4
     }
   ]
 }
