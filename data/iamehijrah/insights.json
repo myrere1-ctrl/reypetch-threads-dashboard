@@ -1,21 +1,21 @@
 {
   "account": "iamehijrah",
-  "updated_at": "2026-12-31T15:28:49.962Z",
+  "updated_at": "2026-12-31T21:58:26.823Z",
   "profile": {
     "username": "_iame.hijrah",
     "biography": "Hijrah Journey \nInbox ➡️Akses Safar AI",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=mtx_Nc_je5QQ7kNvwFiNkkt&_nc_oc=AdqGRY5krhs7X2lNFrSi9KgVGH-Razfe-ak_qr6iVxAyXkgHuY6ybAQ5LKPt66srHAw&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=08_bQSq4u3EcvrY6OBIt_Q&_nc_tpa=Q5bMBQIz4hovqXRRvr5AbUBfmTXg0NNpH64BHXS6YcH2u8zYtHkQNyWR65BChl4Fgczzi5GUt7BUff9MPA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZAPGDSidOC3uNmPTrKBukeptcRU6TehiDBJJZ5NhPoOQ&oe=6B3C5953"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/748088947_18073572698361158_7429584962433378218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHPulixGDYKQ0TVAAKrnbOIoMBtnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=mtx_Nc_je5QQ7kNvwGP4XDA&_nc_oc=AdopN-mkRpHNpIJtJZxvzrEf1hzHQ79lXEEzOgCTWy9QOvhUCdJGIux7ZU1E-WHhADw&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=oVSltHIaISmEhKZv5wnGIA&_nc_tpa=Q5bMBQLMa5SEMs4EH-jljwDiEZZ0fgRxzJUDFYwn-arU0zOvRMebnLoPB0J4mNvA2bS7nvZmJni6vYHyIg&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYDi8QfII3d0k2sUcmqNPQNIbwQ3zKUGAKEG_cUXLK1MQ&oe=6B3C9193"
   },
   "summary": {
     "followers_count": 11,
-    "views": 6,
+    "views": 14,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 2,
-    "engagement_rate": 33.33,
+    "engagement_rate": 14.29,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -51,12 +51,27 @@
       "engagement": 1
     },
     {
+      "id": "18019581047764020",
+      "text": "Kapan terakhir kali kamu baca Al-Waqiah bukan karena takut — tapi karena rindu?\nAku nyadar malem ini, sempat lama banget",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhnm5twG2Wt",
+      "timestamp": "2026-12-31T16:01:33+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18344885875263498",
       "text": "Niat umroh udah ada, tapi hati rasanya belum siap — siapakah aku sampai mau ke sana?\nAku stuck di situ lama banget. Nger",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhncmEDkbHZ",
       "timestamp": "2026-12-31T14:31:29+0000",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18139552570781749",
-      "text": "Ikhlas itu... ternyata bukan soal nggak ngerasa apa-apa.\nAku pikir kalau udah lillahi ta'ala, harusnya ga sakit, ga mint",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/DhnH_Omlsvg",
-      "timestamp": "2026-12-31T11:31:25+0000",
+      "id": "18019581047764020",
+      "text": "Kapan terakhir kali kamu baca Al-Waqiah bukan karena takut — tapi karena rindu?\nAku nyadar malem ini, sempat lama banget",
+      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhnm5twG2Wt",
+      "timestamp": "2026-12-31T16:01:33+0000",
       "metrics": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,16 +111,14 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "18344885875263498",
       "text": "Niat umroh udah ada, tapi hati rasanya belum siap — siapakah aku sampai mau ke sana?\nAku stuck di situ lama banget. Nger",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/DhncmEDkbHZ",
       "timestamp": "2026-12-31T14:31:29+0000",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -178,7 +193,7 @@
       "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhl_6XUCfk1",
       "timestamp": "2026-12-31T01:01:37+0000",
       "metrics": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -222,21 +237,6 @@
       "text": "Pernah ngerasa takdir yang kamu minta beda banget sama yang datang — tapi ujungnya lebih baik?\nAku habis Subuh tadi dudu",
       "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhk316Um2yd",
       "timestamp": "2026-12-30T14:31:52+0000",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18158262799539451",
-      "text": "Tau ga, ada satu amalan yang aku lakuin tiap kali doa rasanya \"menggantung\" — belum dikabul, tapi juga belum tau kapan.\n",
-      "permalink": "https://www.threads.com/@_iame.hijrah/post/Dhktiy1Gx3i",
-      "timestamp": "2026-12-30T13:01:52+0000",
       "metrics": {
         "views": 0,
         "likes": 0,
