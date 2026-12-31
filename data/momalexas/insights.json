@@ -1,21 +1,21 @@
 {
   "account": "momalexas",
-  "updated_at": "2026-12-31T06:51:41.864Z",
+  "updated_at": "2026-12-31T15:29:16.556Z",
   "profile": {
     "username": "momalexas",
     "biography": "Mom of Alexa | Little Chic\nFREE ABC WORKSHEETS! \n💗 A–Z letter tracing and handwriting practice for preschoolers. ⤵️",
-    "picture": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=yO5q-MpLcmEQ7kNvwGmbL-M&_nc_oc=AdoeLjfCqAoBIurE_BNX6wKN23CSx7zBMJ4Vw6LKeH_0gjvgid4Y1PsgkMT58wai7x8&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=j6UEYe4z28851-flzwkxqw&_nc_tpa=Q5bMBQJrzvg4JaF1ecz7Smh2smCeB-x9FtwvRnrz5zFaEzK5tbHLjm-TBSlJdUAv9tiU_llwAbw-XIZOVA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYQ8d5ixgjnZKPxg9dh0z9ETCsQ0xeDWvawX7dyN16g4A&oe=6B3BBA5D"
+    "picture": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/863909215_18139653901622407_2117382295371030649_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GF81fjOHnCdL63FAAHmgSrH6c2IdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=yO5q-MpLcmEQ7kNvwEYitIE&_nc_oc=Ado2mozwTZxG5jR_uhZHAOeU2OyKx6Z7El_26Cm5OsYZ_VWYkDl-vpd2Fdlk8Q0t8lA&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=nEvwNRxMY4cV28nyVHIFWw&_nc_tpa=Q5bMBQLazLSEHaMcPhm-01u2FwgTFzapFtvwtZJnuD9i7RmntrMgMvUufoK1gdRpetXvNG6HW7293RtNXQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZO606WYscLHNIqXgB3yBxADbo47jUnHqFhdpSo84ITkg&oe=6B3C631D"
   },
   "summary": {
     "followers_count": 106,
-    "views": 22,
+    "views": 2,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
     "engagement_total": 5,
-    "engagement_rate": 22.73,
+    "engagement_rate": 250,
     "curiosity_score": null,
     "post_count": 25
   },
@@ -51,6 +51,21 @@
       "engagement": 2
     },
     {
+      "id": "18659508169022769",
+      "text": "My middle daughter once came to me with a decision she clearly already knew the answer to.\nShe just wanted me to say it ",
+      "permalink": "https://www.threads.com/@momalexas/post/DhnZK7xEYOU",
+      "timestamp": "2026-12-31T14:01:35+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "17924665152500519",
       "text": "She used to ask me which choice was better before she'd even finished thinking.\nI started saying: what do you think?\nNot",
       "permalink": "https://www.threads.com/@momalexas/post/DhlI9wGFAtK",
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18125890433046988",
-      "text": "One of my daughters would only open up when it was just the two of us — no sisters around, no audience.\nSame feelings, c",
-      "permalink": "https://www.threads.com/@momalexas/post/DhikK9hoKbl",
-      "timestamp": "2026-12-29T17:01:30+0000",
+      "id": "18659508169022769",
+      "text": "My middle daughter once came to me with a decision she clearly already knew the answer to.\nShe just wanted me to say it ",
+      "permalink": "https://www.threads.com/@momalexas/post/DhnZK7xEYOU",
+      "timestamp": "2026-12-31T14:01:35+0000",
       "metrics": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "17924665152500519",
       "text": "She used to ask me which choice was better before she'd even finished thinking.\nI started saying: what do you think?\nNot",
@@ -231,21 +246,6 @@
         "shares": 0
       },
       "engagement": 2
-    },
-    {
-      "id": "18233184292331314",
-      "text": "Before kindergarten, I stopped correcting every little decision my youngest made and just watched what she did with the ",
-      "permalink": "https://www.threads.com/@momalexas/post/Dha1x-_CVNJ",
-      "timestamp": "2026-12-26T17:01:27+0000",
-      "metrics": {
-        "views": 11,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
     }
   ]
 }
