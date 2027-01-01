@@ -1,39 +1,39 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2026-12-31T21:59:18.842Z",
+  "updated_at": "2027-01-01T02:54:08.708Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kdapIiQkmFUQ7kNvwFoPr8A&_nc_oc=AdpRwPSYN1NCr8jKGPwCzv_dRvMD5HhiYExcuDu5WCRU0W-YuPH3FaI6TALBwHa8h3E&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=usvn3gFJCtJBTPg2ESh8nA&_nc_tpa=Q5bMBQIVuM5ao2HIJ6AeJzmps7sQbK5nOvswXtrtgYYm8RBNAfWtTQ7YpVyqy8sfGsAFLIbk5rFptudZ7g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQawHJ9XhwGSWNj6dp0EtLIqRQb2whxjAMHxtlG19zUv9A&oe=6B3CB5CA"
+    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kdapIiQkmFUQ7kNvwGiJNlD&_nc_oc=AdqQWjYN2KJZE1MIub5Ne891H_a8sJxhlww_hAmKImeCx7QQXf2rbMB1aUCZ1M9e0bM&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=O5IhF9lZ8ryETaIaVZfKMQ&_nc_tpa=Q5bMBQI2VRu8YXbiXvx5HK5WmSsDcpEi1Qbyq-PLjR1l7FeyFn5oeCFHrBmHXH9_-bEPI4gCmPnmBK6imw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbfKwdlBvZWToWLsjTHUXhL4PiFBtAc27zxqcD_3zmamA&oe=6B3CEE0A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 162,
+    "views": 177,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 1,
-    "engagement_rate": 0.62,
+    "engagement_total": 0,
+    "engagement_rate": 0,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
     {
-      "id": "18090628946527682",
-      "text": "When a kid freezes up before even trying to write a sentence, the instinct is to push through it.\nBut sometimes that fre",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhdvK5wnZnx",
-      "timestamp": "2026-12-27T20:01:24+0000",
+      "id": "17972277762237591",
+      "text": "Pick a word from anywhere — a cereal box, a street sign, a book spine.\nKid's job: use it in a sentence about their week.",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhoW8pwEcqD",
+      "timestamp": "2026-12-31T23:01:24+0000",
       "metrics": {
-        "views": 12,
-        "likes": 1,
+        "views": 4,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 1
+      "engagement": 0
     },
     {
       "id": "18014957414778184",
@@ -41,7 +41,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhoCXEvFOjN",
       "timestamp": "2026-12-31T20:01:29+0000",
       "metrics": {
-        "views": 146,
+        "views": 156,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -98,12 +98,27 @@
   ],
   "recent_posts": [
     {
+      "id": "17972277762237591",
+      "text": "Pick a word from anywhere — a cereal box, a street sign, a book spine.\nKid's job: use it in a sentence about their week.",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhoW8pwEcqD",
+      "timestamp": "2026-12-31T23:01:24+0000",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18014957414778184",
       "text": "A kid who cries when they make a mistake isn't being dramatic.\nThey're telling you exactly how much they care — and how ",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhoCXEvFOjN",
       "timestamp": "2026-12-31T20:01:29+0000",
       "metrics": {
-        "views": 146,
+        "views": 156,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -163,7 +178,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/Dhmv95wHAl5",
       "timestamp": "2026-12-31T08:01:32+0000",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-30T14:01:30+0000",
       "metrics": {
         "views": 7,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17923420584507421",
-      "text": "When a kid shuts down mid-task and stares at the wall — that's not defiance.\nSometimes they've just hit an emotional cei",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhkmpHZmwkn",
-      "timestamp": "2026-12-30T12:01:34+0000",
-      "metrics": {
-        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
