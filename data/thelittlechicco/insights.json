@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2027-01-01T02:54:08.708Z",
+  "updated_at": "2027-01-01T11:27:49.777Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kdapIiQkmFUQ7kNvwGiJNlD&_nc_oc=AdqQWjYN2KJZE1MIub5Ne891H_a8sJxhlww_hAmKImeCx7QQXf2rbMB1aUCZ1M9e0bM&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=O5IhF9lZ8ryETaIaVZfKMQ&_nc_tpa=Q5bMBQI2VRu8YXbiXvx5HK5WmSsDcpEi1Qbyq-PLjR1l7FeyFn5oeCFHrBmHXH9_-bEPI4gCmPnmBK6imw&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbfKwdlBvZWToWLsjTHUXhL4PiFBtAc27zxqcD_3zmamA&oe=6B3CEE0A"
+    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kdapIiQkmFUQ7kNvwEXYEat&_nc_oc=Adq19LoA-hs1p8S6mq1Zs51MSMtisjiTqb36WlZu5_i-XTdHWR8Qa1pMOWSeBSGKd00&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=CdxVMi68S-_TrYoF7_8gfg&_nc_tpa=Q5bMBQLd1Y6mHiDk_7S0PQON2awjXKX0r2a0BswI4ZYhQfmeN8AL7Nrdzebvl7iSwfERR3vgMJk7FdEMZQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbVpQddRczrJMunx08GlQwwTsPleeux8km-810NzP0Zuw&oe=6B3D5E8A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 177,
+    "views": 6,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -20,6 +20,21 @@
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18071221943519348",
+      "text": "Pick a grammar rule — any one. Write it on a sticky note in the kid's own words, not textbook words.\nStick it somewhere ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhpUwJJpbqD",
+      "timestamp": "2027-01-01T08:01:27+0000",
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
     {
       "id": "17972277762237591",
       "text": "Pick a word from anywhere — a cereal box, a street sign, a book spine.\nKid's job: use it in a sentence about their week.",
@@ -41,7 +56,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhoCXEvFOjN",
       "timestamp": "2026-12-31T20:01:29+0000",
       "metrics": {
-        "views": 156,
+        "views": 168,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -79,14 +94,16 @@
         "shares": 0
       },
       "engagement": 0
-    },
+    }
+  ],
+  "recent_posts": [
     {
-      "id": "18010913106008564",
-      "text": "Grammar notes have a layout problem — most of them feel like a wall of information you'd never voluntarily return to.\nTh",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhnLbHtoHPv",
-      "timestamp": "2026-12-31T12:01:27+0000",
+      "id": "18071221943519348",
+      "text": "Pick a grammar rule — any one. Write it on a sticky note in the kid's own words, not textbook words.\nStick it somewhere ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhpUwJJpbqD",
+      "timestamp": "2027-01-01T08:01:27+0000",
       "metrics": {
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -94,9 +111,7 @@
         "shares": 0
       },
       "engagement": 0
-    }
-  ],
-  "recent_posts": [
+    },
     {
       "id": "17972277762237591",
       "text": "Pick a word from anywhere — a cereal box, a street sign, a book spine.\nKid's job: use it in a sentence about their week.",
@@ -118,7 +133,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhoCXEvFOjN",
       "timestamp": "2026-12-31T20:01:29+0000",
       "metrics": {
-        "views": 156,
+        "views": 168,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -224,21 +239,6 @@
       "timestamp": "2026-12-30T17:01:25+0000",
       "metrics": {
         "views": 2,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17953779759066396",
-      "text": "Grammar notes only work if kids actually return to them — which means the layout has to invite that, not just dump infor",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhk0XlJllIr",
-      "timestamp": "2026-12-30T14:01:30+0000",
-      "metrics": {
-        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
