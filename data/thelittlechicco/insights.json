@@ -1,14 +1,14 @@
 {
   "account": "thelittlechicco",
-  "updated_at": "2027-01-01T11:27:49.777Z",
+  "updated_at": "2027-01-01T20:04:53.375Z",
   "profile": {
     "username": "thelittlechicco",
     "biography": "The Little Chic Co. \nYou don’t need to be a teacher to explore English with your child. \n💛 Grab my FREE illustrated parent guide and activity PDF ⬇️",
-    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kdapIiQkmFUQ7kNvwEXYEat&_nc_oc=Adq19LoA-hs1p8S6mq1Zs51MSMtisjiTqb36WlZu5_i-XTdHWR8Qa1pMOWSeBSGKd00&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=CdxVMi68S-_TrYoF7_8gfg&_nc_tpa=Q5bMBQLd1Y6mHiDk_7S0PQON2awjXKX0r2a0BswI4ZYhQfmeN8AL7Nrdzebvl7iSwfERR3vgMJk7FdEMZQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbVpQddRczrJMunx08GlQwwTsPleeux8km-810NzP0Zuw&oe=6B3D5E8A"
+    "picture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/910384646_18119299813951330_5086466759080467333_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GAZeQzZiR-08aF9AAIXb0nCRwpZGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=kdapIiQkmFUQ7kNvwGql1uu&_nc_oc=Adrsg2aHJR07RK5qaxXa2TMXLDNAOu8p8nsOyIRR6fCMtJqNKXz-VN1xioWivl8i5_w&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=lr4BJbHjzhCeOSe_b27jIg&_nc_tpa=Q5bMBQKSMl0nQSWE389t0qsarQABiPoDeqS2ehm-_jkzNuiG7N2tUTCgDVSD7Urkx86ImZTyD3HvN01v7g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZFuyycDe9myvvL_waMDOArmjLhU_Hh6PCV7oz_a8nGlQ&oe=6B3DCF0A"
   },
   "summary": {
     "followers_count": 3,
-    "views": 6,
+    "views": 21,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -21,10 +21,40 @@
   },
   "top_posts": [
     {
-      "id": "18071221943519348",
-      "text": "Pick a grammar rule — any one. Write it on a sticky note in the kid's own words, not textbook words.\nStick it somewhere ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhpUwJJpbqD",
-      "timestamp": "2027-01-01T08:01:27+0000",
+      "id": "18388372396300514",
+      "text": "When a kid shuts down mid-lesson, it usually isn't frustration with the material.\nIt's frustration with feeling stuck — ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhqnINrmmYU",
+      "timestamp": "2027-01-01T20:01:15+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17960295930296707",
+      "text": "The tricky part of designing sentence-building practice for young learners: it has to feel completable, not overwhelming",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhqSkE2Gvwo",
+      "timestamp": "2027-01-01T17:01:33+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18080131364685593",
+      "text": "Young kids learning a new language aren't studying it — they're absorbing it.\nThey catch patterns before they can name t",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhp98HYFh_D",
+      "timestamp": "2027-01-01T14:01:21+0000",
       "metrics": {
         "views": 5,
         "likes": 0,
@@ -36,40 +66,10 @@
       "engagement": 0
     },
     {
-      "id": "17972277762237591",
-      "text": "Pick a word from anywhere — a cereal box, a street sign, a book spine.\nKid's job: use it in a sentence about their week.",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhoW8pwEcqD",
-      "timestamp": "2026-12-31T23:01:24+0000",
-      "metrics": {
-        "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18014957414778184",
-      "text": "A kid who cries when they make a mistake isn't being dramatic.\nThey're telling you exactly how much they care — and how ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhoCXEvFOjN",
-      "timestamp": "2026-12-31T20:01:29+0000",
-      "metrics": {
-        "views": 168,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18125567819520688",
-      "text": "Say a word out loud — any word. Kid's job: use it in the strangest sentence possible.\nStranger = better. It makes them t",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhntxNBINCX",
-      "timestamp": "2026-12-31T17:01:33+0000",
+      "id": "18104323283402381",
+      "text": "Tutoring sessions don't have to start with a worksheet.\nTry this first: say a sentence out loud, then ask the kid to say",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhpwNdrmzLT",
+      "timestamp": "2027-01-01T12:01:23+0000",
       "metrics": {
         "views": 2,
         "likes": 0,
@@ -81,12 +81,12 @@
       "engagement": 0
     },
     {
-      "id": "18081918461592222",
-      "text": "Give a kid a blank strip of paper and one crayon — just one.\nTheir job: write the weirdest sentence they can think of.\nW",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhnZJqCoD4I",
-      "timestamp": "2026-12-31T14:01:24+0000",
+      "id": "18071221943519348",
+      "text": "Pick a grammar rule — any one. Write it on a sticky note in the kid's own words, not textbook words.\nStick it somewhere ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhpUwJJpbqD",
+      "timestamp": "2027-01-01T08:01:27+0000",
       "metrics": {
-        "views": 2,
+        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -98,12 +98,72 @@
   ],
   "recent_posts": [
     {
+      "id": "18388372396300514",
+      "text": "When a kid shuts down mid-lesson, it usually isn't frustration with the material.\nIt's frustration with feeling stuck — ",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhqnINrmmYU",
+      "timestamp": "2027-01-01T20:01:15+0000",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "17960295930296707",
+      "text": "The tricky part of designing sentence-building practice for young learners: it has to feel completable, not overwhelming",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhqSkE2Gvwo",
+      "timestamp": "2027-01-01T17:01:33+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18080131364685593",
+      "text": "Young kids learning a new language aren't studying it — they're absorbing it.\nThey catch patterns before they can name t",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhp98HYFh_D",
+      "timestamp": "2027-01-01T14:01:21+0000",
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
+      "id": "18104323283402381",
+      "text": "Tutoring sessions don't have to start with a worksheet.\nTry this first: say a sentence out loud, then ask the kid to say",
+      "permalink": "https://www.threads.com/@thelittlechicco/post/DhpwNdrmzLT",
+      "timestamp": "2027-01-01T12:01:23+0000",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 0
+    },
+    {
       "id": "18071221943519348",
       "text": "Pick a grammar rule — any one. Write it on a sticky note in the kid's own words, not textbook words.\nStick it somewhere ",
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhpUwJJpbqD",
       "timestamp": "2027-01-01T08:01:27+0000",
       "metrics": {
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -133,7 +193,7 @@
       "permalink": "https://www.threads.com/@thelittlechicco/post/DhoCXEvFOjN",
       "timestamp": "2026-12-31T20:01:29+0000",
       "metrics": {
-        "views": 168,
+        "views": 169,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -179,66 +239,6 @@
       "timestamp": "2026-12-31T12:01:27+0000",
       "metrics": {
         "views": 4,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "17934732927432356",
-      "text": "Pick a room, pick a category — things that are soft, things that are red, things you can eat.\nKid walks around, finds fi",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhmv95wHAl5",
-      "timestamp": "2026-12-31T08:01:32+0000",
-      "metrics": {
-        "views": 7,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18345956614274406",
-      "text": "Write a silly sentence on a strip of paper — something absurd works best.\nFold it up, hide it somewhere in the room, giv",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhlyK85FaEb",
-      "timestamp": "2026-12-30T23:01:32+0000",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18028499342941046",
-      "text": "Write one sentence on a strip of paper — something silly works best.\nCut it into words, scramble them on the table, and ",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/Dhldkb3D3aa",
-      "timestamp": "2026-12-30T20:01:32+0000",
-      "metrics": {
-        "views": 5,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 0
-    },
-    {
-      "id": "18009087273046023",
-      "text": "Summer break doesn't turn off the feelings that made learning hard in the first place.\nA kid who cried over getting some",
-      "permalink": "https://www.threads.com/@thelittlechicco/post/DhlI9QeFaHQ",
-      "timestamp": "2026-12-30T17:01:25+0000",
-      "metrics": {
-        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
