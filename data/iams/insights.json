@@ -1,33 +1,48 @@
 {
   "account": "iams",
-  "updated_at": "2027-01-01T20:03:30.465Z",
+  "updated_at": "2027-01-02T01:18:26.543Z",
   "profile": {
     "username": "iams_ichi",
     "name": "I.petch",
     "biography": "🇦🇺\nCMO at COA.AU &\nNo-Code App Builder\nOnly Positive Vibes\nIt’s about the vibe and the feeling. \nThe names of the places? 🤔",
-    "picture": "https://scontent-hkg1-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=UwePVgZjwKYQ7kNvwEAYGaN&_nc_oc=Adqq4G75OSYH7ct9btmZbUYu-LDxyFWWt_w5UMhYj-UFfVx0zc08E_UqgTim-jzd5UE&_nc_zt=24&_nc_ht=scontent-hkg1-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=xFuLZBcP9o1XEt5LaFjp1Q&_nc_tpa=Q5bMBQJ54AxFDoAsi6lIVoNko-3hJsWCLkBrZAUPiDwiN7jVYceRxga8znkI19r14H2DlY-6pVZyIWweUQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbd1cAxdWm-OAvql0wc0bnLggFZL_taiMSAx9CitGdEKg&oe=6B3DF19E"
+    "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/760734718_17907497781449426_8647796023723313344_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GP7jVy3SUhQ8xp4-AMBIEGSqJAN4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=UwePVgZjwKYQ7kNvwHEghUJ&_nc_oc=AdrrWCKrvboE0cvRXU4VjLZ09m1UE2Y9M5AK_aBLyU-zhNv51yX7nq3xB0_8O3-klvg&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=xXmd8XdjbKg51uRhOkeVgQ&_nc_tpa=Q5bMBQKDH75PVotFTfNqhLJw9eyrqvzkpVXphpYrOh_ZjMUMEBQXEdoIiE6Lh7XDoRsUMavIlwQMrCDpaQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYHtfkdkw1dK4pjgv3YtyqI4-Nwc9GAhSU_1KOVlICtOA&oe=6B3E29DE"
   },
   "summary": {
     "followers_count": 1412,
-    "views": 240,
-    "likes": 7,
+    "views": 483,
+    "likes": 22,
     "replies": 0,
-    "reposts": 0,
+    "reposts": 1,
     "quotes": 0,
     "profile_views": null,
-    "engagement_total": 81,
-    "engagement_rate": 33.75,
+    "engagement_total": 95,
+    "engagement_rate": 19.67,
     "curiosity_score": null,
     "post_count": 25
   },
   "top_posts": [
+    {
+      "id": "18492621130117729",
+      "text": "Melbourne hit different as an introvert — not because it's quieter, but because it gives you *permission* to be alone in",
+      "permalink": "https://www.threads.com/@iams_ichi/post/Dhp96pMG_8e",
+      "timestamp": "2027-01-01T14:01:07+0000",
+      "metrics": {
+        "views": 293,
+        "likes": 18,
+        "replies": 1,
+        "reposts": 1,
+        "quotes": 0,
+        "shares": 0
+      },
+      "engagement": 20
+    },
     {
       "id": "18124303604322888",
       "text": "Pulled over on a dirt road somewhere past Barcaldine right now.\nThe sky is doing something I genuinely don't have words ",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhhYmpxgFdI",
       "timestamp": "2026-12-29T06:01:10+0000",
       "metrics": {
-        "views": 2415,
+        "views": 2416,
         "likes": 7,
         "replies": 12,
         "reposts": 0,
@@ -42,7 +57,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhmiMtZkYl-",
       "timestamp": "2026-12-31T06:01:13+0000",
       "metrics": {
-        "views": 510,
+        "views": 512,
         "likes": 9,
         "replies": 3,
         "reposts": 0,
@@ -57,7 +72,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhh0qijm55o",
       "timestamp": "2026-12-29T10:06:21+0000",
       "metrics": {
-        "views": 227,
+        "views": 228,
         "likes": 5,
         "replies": 3,
         "reposts": 0,
@@ -67,27 +82,12 @@
       "engagement": 8
     },
     {
-      "id": "18492621130117729",
-      "text": "Melbourne hit different as an introvert — not because it's quieter, but because it gives you *permission* to be alone in",
-      "permalink": "https://www.threads.com/@iams_ichi/post/Dhp96pMG_8e",
-      "timestamp": "2027-01-01T14:01:07+0000",
-      "metrics": {
-        "views": 140,
-        "likes": 5,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      "engagement": 6
-    },
-    {
       "id": "17921455419520227",
       "text": "People think the hinterland is just a day trip for tourists doing a waterfall walk.\nIt's actually where locals go to res",
       "permalink": "https://www.threads.com/@iams_ichi/post/DhpG_fTkWXu",
       "timestamp": "2027-01-01T06:01:11+0000",
       "metrics": {
-        "views": 269,
+        "views": 279,
         "likes": 3,
         "replies": 2,
         "reposts": 0,
@@ -104,14 +104,14 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhp96pMG_8e",
       "timestamp": "2027-01-01T14:01:07+0000",
       "metrics": {
-        "views": 140,
-        "likes": 5,
+        "views": 293,
+        "likes": 18,
         "replies": 1,
-        "reposts": 0,
+        "reposts": 1,
         "quotes": 0,
         "shares": 0
       },
-      "engagement": 6
+      "engagement": 20
     },
     {
       "id": "18114301829346663",
@@ -119,7 +119,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhpiew6G6XG",
       "timestamp": "2027-01-01T10:01:23+0000",
       "metrics": {
-        "views": 38,
+        "views": 41,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -134,7 +134,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhpG_fTkWXu",
       "timestamp": "2027-01-01T06:01:11+0000",
       "metrics": {
-        "views": 269,
+        "views": 279,
         "likes": 3,
         "replies": 2,
         "reposts": 0,
@@ -149,7 +149,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhorhGqDSds",
       "timestamp": "2027-01-01T02:01:08+0000",
       "metrics": {
-        "views": 147,
+        "views": 151,
         "likes": 4,
         "replies": 0,
         "reposts": 0,
@@ -164,7 +164,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhnZJFdm-XR",
       "timestamp": "2026-12-31T14:01:18+0000",
       "metrics": {
-        "views": 19,
+        "views": 21,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -179,7 +179,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhm9rv3lvcT",
       "timestamp": "2026-12-31T10:01:22+0000",
       "metrics": {
-        "views": 374,
+        "views": 376,
         "likes": 2,
         "replies": 0,
         "reposts": 0,
@@ -194,7 +194,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhmiMtZkYl-",
       "timestamp": "2026-12-31T06:01:13+0000",
       "metrics": {
-        "views": 510,
+        "views": 512,
         "likes": 9,
         "replies": 3,
         "reposts": 0,
@@ -209,7 +209,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhmGu1PpXvF",
       "timestamp": "2026-12-31T02:01:12+0000",
       "metrics": {
-        "views": 300,
+        "views": 302,
         "likes": 3,
         "replies": 0,
         "reposts": 0,
@@ -224,7 +224,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/Dhk0VeikViA",
       "timestamp": "2026-12-30T14:01:13+0000",
       "metrics": {
-        "views": 37,
+        "views": 38,
         "likes": 1,
         "replies": 1,
         "reposts": 0,
@@ -239,7 +239,7 @@
       "permalink": "https://www.threads.com/@iams_ichi/post/DhkY4oSFc9H",
       "timestamp": "2026-12-30T10:01:20+0000",
       "metrics": {
-        "views": 190,
+        "views": 191,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
